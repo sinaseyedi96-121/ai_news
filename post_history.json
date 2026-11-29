@@ -68242,8 +68242,8 @@
   "_digest_state": {
     "daily_digest_date": "2026-11-28",
     "daily_digest_date_fa": "2026-11-28",
-    "weekly_digest_date": "2026-11-22",
-    "weekly_digest_date_fa": "2026-11-22"
+    "weekly_digest_date": "2026-11-29",
+    "weekly_digest_date_fa": "2026-11-29"
   },
   "_meta": {
     "date": "2026-11-29",
@@ -68251,7 +68251,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-11-29-18"
+    "last_slot": "2026-11-29-20"
   },
   "_queue": [],
   "a00100ca2b78e7c7b8e696ef9b200e1e752b777ba26012e3020aad5c0153ca46": {
@@ -89622,6 +89622,14 @@
     "title": "When VLMs 'Fix' Students: Identifying and Penalizing Over-Correction in the Evaluation of Multi-line Handwritten Math OCR",
     "title_norm": "when vlms fix students identifying and penalizing overcorrection in the evaluation of multiline handwritten math ocr"
   },
+  "d08af9f81f26e42b3f3aac85262542d67d2199b9b62c5f19be963c85aa049eae": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-11-29T19:09:26.021591+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Why I can't sell you a \u20ac1 email inbox",
+    "title_norm": "why i cant sell you a 1 email inbox"
+  },
   "d0923a9bc12806766f81948138e973277568f85d2d33efe6c4de1f9ef7acae1b": {
     "category": "tech_news",
     "posted": false,
@@ -104013,6 +104021,14 @@
     "source": "Hacker News Frontpage",
     "title": "Microsoft Status: \"We are re-routing the protocols\"",
     "title_norm": "microsoft status we are rerouting the protocols"
+  },
+  "f2e06f79d1050eea005d7658564538ce93c601ffff4886e03ef4fa3f7f46f359": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-11-29T19:09:26.021656+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Vercel applies for .vercel TLD in ICANN 2026 \u2013 the namespace for AI slop begins",
+    "title_norm": "vercel applies for vercel tld in icann 2026 the namespace for ai slop begins"
   },
   "f2e0e504895b9fb3da932c89076199530362516c018728f589609ea191324712": {
     "category": "tech_news",
