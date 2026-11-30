@@ -68643,7 +68643,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-11-30-10"
+    "last_slot": "2026-11-30-12"
   },
   "_queue": [],
   "a00100ca2b78e7c7b8e696ef9b200e1e752b777ba26012e3020aad5c0153ca46": {
@@ -97189,6 +97189,14 @@
     "source": "arXiv cs.AI",
     "title": "Architecture-Agnostic Feature Synergy for Universal Defense Against Heterogeneous Generative Threats",
     "title_norm": "architectureagnostic feature synergy for universal defense against heterogeneous generative threats"
+  },
+  "e157217053c2a817f04f8cf7043fc211388142bf896bbd3f962b25335130aa56": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-11-30T11:12:35.565303+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: FinShield \u2013 Windows AppContainer sandboxing for mainstream AI agents",
+    "title_norm": "show hn finshield windows appcontainer sandboxing for mainstream ai agents"
   },
   "e15ad1aff9095fa03055f6be7e714db926d6580a15d911bb74e3fd21f1047cff": {
     "category": "research",
