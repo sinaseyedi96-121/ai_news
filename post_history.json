@@ -783,6 +783,14 @@
     "title": "Debian APT to drop legacy features, citing advances in AI security research",
     "title_norm": "debian apt to drop legacy features citing advances in ai security research"
   },
+  "019edb616369c3322f4c44a55e04677f77bd523e681eb1a6308bc4ebad0c1377": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-03T20:43:37.946240+00:00",
+    "source": "OpenAI News",
+    "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
+    "title_norm": "openai appoints jill hazelbaker as chief corporate affairs officer"
+  },
   "01a058410eff8a92cdc300fbe9ff7e2c5b1c4ec9d1b6fa19ca7cb4faa8cd6870": {
     "category": "community_signal",
     "posted": false,
@@ -15367,6 +15375,14 @@
     "title": "US companies are seeking fewer foreign developers, and more \"AI engineers\"",
     "title_norm": "us companies are seeking fewer foreign developers and more ai engineers"
   },
+  "23c4f130369cb97228de41513e9312b1e0dc594d86d03dc60f268cab647b367c": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-03T20:43:37.946322+00:00",
+    "source": "Google DeepMind Blog",
+    "title": "Agentic cheminformatics with Google Antigravity",
+    "title_norm": "agentic cheminformatics with google antigravity"
+  },
   "23c53c61ddf7289b1a508e63e70bf8cc35f09402b5a194d686c0fc7a187a2118": {
     "category": "community_signal",
     "posted": false,
@@ -16142,6 +16158,14 @@
     "source": "arXiv cs.AI",
     "title": "When Does Learned Constraint Selection Pay in Security-Constrained Optimisation? A Boundary Map from SCOPF to Unit Commitment",
     "title_norm": "when does learned constraint selection pay in securityconstrained optimisation a boundary map from scopf to unit commitment"
+  },
+  "25493a43cba550c7fe81484acae2a066a0e92a0ab7396a9764a18c9bb949ba12": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-03T20:43:37.946141+00:00",
+    "source": "OpenAI News",
+    "title": "Accelerating engineering for the physical world",
+    "title_norm": "accelerating engineering for the physical world"
   },
   "254acb16148e5f1fa03881b89c434785baa7c85dc3bd237e0a987961a2a1473b": {
     "category": "research",
@@ -23102,6 +23126,14 @@
     "source": "OpenAI News",
     "title": "The Hugging Face incident and the road ahead",
     "title_norm": "the hugging face incident and the road ahead"
+  },
+  "34e7d62615202d0de65fe802c6c6ca14703e67df603d58e71ec501e575fe9eda": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-03T20:43:37.946212+00:00",
+    "source": "OpenAI News",
+    "title": "How Cisco defends at machine speed with OpenAI",
+    "title_norm": "how cisco defends at machine speed with openai"
   },
   "34e8911fbe02509f77fe579c8e6c6b8744dd11035f1bb1e9da1309ed352b1ca5": {
     "category": "community_signal",
@@ -32263,6 +32295,14 @@
     "title": "We tested Qwen3.6 27B, Qwen3.8 27B and GLM-5.3 Flash on real tasks in Elixir, OCaml, Haskell and 10 other less common languages",
     "title_norm": "we tested qwen36 27b qwen38 27b and glm53 flash on real tasks in elixir ocaml haskell and 10 other less common languages"
   },
+  "4a9b73e77846b899c80a1aedb22971ace82ebcc3d3b85836ae454a41eb1c3e86": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-03T20:43:37.946263+00:00",
+    "source": "OpenAI News",
+    "title": "Apple is getting this wrong",
+    "title_norm": "apple is getting this wrong"
+  },
   "4aa489ee2a12fc5985d1fa90b74d3d2fd242e93da118374fbed03511d800f5ff": {
     "category": "tech_news",
     "posted": false,
@@ -32935,6 +32975,14 @@
     "title": "Learning Soft Robotic Dynamics with Active Exploration",
     "title_norm": "learning soft robotic dynamics with active exploration"
   },
+  "4c446152dc18ca79e5de2a1fadadcb8b18b6e7671b49be3b0cf0a48f01f131fb": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-03T20:43:37.946512+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Fingerprinting Chess Players by Their Move Timings",
+    "title_norm": "fingerprinting chess players by their move timings"
+  },
   "4c45a1b921c19a9705e6ae383fbf725e1b097d5ec2ab702ae3142da734a07381": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
     "posted": false,
@@ -33342,6 +33390,14 @@
     "source": "arXiv cs.AI",
     "title": "Neural Network Path Optimization for Finding Transition States on a Machine Learned Potential",
     "title_norm": "neural network path optimization for finding transition states on a machine learned potential"
+  },
+  "4d3938441f216409a8f1b94cf7b0fdb4871145e54a0ab57799f0fbd11992bc85": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-03T20:43:37.946362+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Palette: teaching a small model to build decks in your design language",
+    "title_norm": "palette teaching a small model to build decks in your design language"
   },
   "4d3b17a749f42c957e926aa5ecda3aa5c4eeeaa5ba6fc6a0122239385ec004be": {
     "category": "official_labs",
@@ -40791,6 +40847,14 @@
     "title": "Phantom Consensus: Measuring Social Reasoning in Multi-Agent LLM Decision-Making",
     "title_norm": "phantom consensus measuring social reasoning in multiagent llm decisionmaking"
   },
+  "5db8e32bd802019121cb365818a2b829dacb39dc5de67ea015c23b4a9238d180": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-03T20:43:37.946479+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)",
+    "title_norm": "baremetal c llm engine for a 2006 ps3 1507 toks 137x llamacpp"
+  },
   "5dc2b4309a7101cb5b42da86ee2c791122ac7540d8b0136af3657b1d28246af3": {
     "category": "community_signal",
     "posted": false,
@@ -41158,6 +41222,14 @@
     "source": "arXiv cs.AI",
     "title": "Conditional Flow Models Convert Epistemic Uncertainty into Apparent Aleatoric Variance",
     "title_norm": "conditional flow models convert epistemic uncertainty into apparent aleatoric variance"
+  },
+  "5ed257b754ba86597b165c9e5cf26ce6b6ac70ee383ff612f1a6b632017457cd": {
+    "category": "unofficial_lab_mirrors_VERIFY_FIRST",
+    "posted": false,
+    "seen_at": "2026-12-03T20:43:37.946458+00:00",
+    "source": "Cohere Blog (unofficial)",
+    "title": "The world's leading open models, fully under your control",
+    "title_norm": "the worlds leading open models fully under your control"
   },
   "5ed6f187d3e0163497bf8a503a67070033ce2ae050768d84592950b4d1d24835": {
     "category": "research",
@@ -43390,6 +43462,14 @@
     "source": "Hacker News AI keyword",
     "title": "New research suggests AI bubble bursting and to expect major market collapse",
     "title_norm": "new research suggests ai bubble bursting and to expect major market collapse"
+  },
+  "63945bc794809749828fed7a75412a51f17402e819c90a409ec9b785e40cb075": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-03T20:43:37.946382+00:00",
+    "source": "Hugging Face Blog",
+    "title": "CWE-bench v2: More coverage, quality, and transparency",
+    "title_norm": "cwebench v2 more coverage quality and transparency"
   },
   "6394645bd5105adc5435eb92d86f0a9234c4d9608ebffb6215783e8187d812db": {
     "category": "official_labs",
@@ -66407,6 +66487,14 @@
     "title": "Introducing Model Vault: Your private platform for secure and scalable model inference",
     "title_norm": "introducing model vault your private platform for secure and scalable model inference"
   },
+  "97e92714d577da88c6e3099e0cf9afb3cc981105dadc42fff6bf30703b8cd73b": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-03T20:43:37.946304+00:00",
+    "source": "OpenAI News",
+    "title": "Circles powers telco personalization with OpenAI technology",
+    "title_norm": "circles powers telco personalization with openai technology"
+  },
   "97ea41c58c6d7a34362dbab57e3ad76fd36c465f9664a2217e43057410ff84dd": {
     "category": "community_signal",
     "posted": false,
@@ -70181,6 +70269,14 @@
     "source": "Hugging Face Blog",
     "title": "Hugging Face Reads, Feb. 2021 - Long-range Transformers",
     "title_norm": "hugging face reads feb 2021 longrange transformers"
+  },
+  "a139f80b159295ada71d0ef039c73160eae68aeaf5d134012254faf54b7cc66b": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-03T20:43:37.946439+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Fine-tuning a 350M Model for Better Structured Outputs in 100 GRPO Steps",
+    "title_norm": "finetuning a 350m model for better structured outputs in 100 grpo steps"
   },
   "a13f5a8cbd27e264fd6258f8e473e853f86bdfd009a40b2a9474b1783d4ce5a1": {
     "category": "community_signal",
@@ -82758,6 +82854,14 @@
     "title": "Do Occupancy World Models Really Follow Actions?",
     "title_norm": "do occupancy world models really follow actions"
   },
+  "bd1136d0fcfd6f1357de280adaee84cea07cc88c30626783f53af728070f9fc3": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-03T20:43:37.946401+00:00",
+    "source": "Hugging Face Blog",
+    "title": "The Agent Said It Was Done. The Database Disagreed.",
+    "title_norm": "the agent said it was done the database disagreed"
+  },
   "bd1177d36c8b8ef7a859fc96fba0f4abd72938cfa0fb2a13ab0f669f29eb957d": {
     "category": "community_signal",
     "posted": false,
@@ -93502,6 +93606,14 @@
     "title": "Frontier models need only one text to unmask its human or AI author",
     "title_norm": "frontier models need only one text to unmask its human or ai author"
   },
+  "d5ea4bcadd66b1af0f565c097e81f897caf5e494dd83ff15e5bb2162da35ceca": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-03T20:43:37.946340+00:00",
+    "source": "Google DeepMind Blog",
+    "title": "Introducing WeatherNext 3, our most advanced and accurate global weather AI model",
+    "title_norm": "introducing weathernext 3 our most advanced and accurate global weather ai model"
+  },
   "d5eecd06151a76634490f07c178ef72e5cb4ec2ccbcce8b3f4c2a43a35d210dd": {
     "category": "community_signal",
     "posted": false,
@@ -97453,6 +97565,14 @@
     "source": "arXiv cs.CL",
     "title": "The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation",
     "title_norm": "the platonic representation hypothesis in jacobianspace language and vision models agree approximately up to a rotation"
+  },
+  "deec56a13e2b9b57f5b59222a713843e545d12e56c5cfa7a8c4462845968c02e": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-03T20:43:37.946282+00:00",
+    "source": "OpenAI News",
+    "title": "How we built a realtime system for responsive voice AI in six months",
+    "title_norm": "how we built a realtime system for responsive voice ai in six months"
   },
   "def03886e0234e141b0383eb223e12d5e3515ffaebdcd6f41d8117a0288800e7": {
     "category": "research",
@@ -103957,6 +104077,14 @@
     "source": "Hacker News AI keyword",
     "title": "LA schools block Google's AI features, consider dropping tech giant's products",
     "title_norm": "la schools block googles ai features consider dropping tech giants products"
+  },
+  "ee0c339dad6de95234b79cfb69b1893c40a2b57a4f0a6217dfd111869f601076": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-03T20:43:37.946495+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency",
+    "title_norm": "vitalik buterin 2024 how to hardfork to save most funds in a quantum emergency"
   },
   "ee0c37c9f54e9dd450f2654d76c838af101f450b72b9ca4ad58874b102627567": {
     "category": "research",
@@ -111765,6 +111893,14 @@
     "source": "arXiv cs.AI",
     "title": "Understanding Mixture-of-Experts Language Models Beyond Expert Boundaries",
     "title_norm": "understanding mixtureofexperts language models beyond expert boundaries"
+  },
+  "fffbcba03b0b217e48932bf108f9544d9d15dfe90cc71dd430d68dae9df9e2d9": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-03T20:43:37.946420+00:00",
+    "source": "Hugging Face Blog",
+    "title": "NeoMME: an efficient Multimodal-native and Multilingual Encoder",
+    "title_norm": "neomme an efficient multimodalnative and multilingual encoder"
   },
   "fffd2ee1ba5a387dc6fbafd1916d782b250f2d502af8352b29bbc223f24cfbbc": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
