@@ -72499,7 +72499,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-05-12"
+    "last_slot": "2026-12-05-14"
   },
   "_queue": [],
   "a00100ca2b78e7c7b8e696ef9b200e1e752b777ba26012e3020aad5c0153ca46": {
@@ -90845,6 +90845,14 @@
     "source": "Hacker News Frontpage",
     "title": "Diablo II",
     "title_norm": "diablo ii"
+  },
+  "c6e82fbcc6d7c04d34a74af804d7d630c3f0fcf46a9f3c1cc93c6166ce25c4e2": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-05T13:10:54.281078+00:00",
+    "source": "Wired AI",
+    "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+    "title_norm": "vagueposting is fueling airelated encryption panic"
   },
   "c6f1fe4250ff5382af9d0e23f1eb4945bb424dc08aa241484d2fc27e30925e1b": {
     "category": "community_signal",
