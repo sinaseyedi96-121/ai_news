@@ -70251,7 +70251,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-08-14"
+    "last_slot": "2026-12-08-16"
   },
   "_queue": [],
   "a00100ca2b78e7c7b8e696ef9b200e1e752b777ba26012e3020aad5c0153ca46": {
@@ -73701,6 +73701,14 @@
     "source": "Hacker News AI keyword",
     "title": "Raku AI-Agent Skill",
     "title_norm": "raku aiagent skill"
+  },
+  "a80bc6c7fcfcdcd328607d113a80ef9f20230e681207642bdfa7e4b2d4765d79": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-08T15:12:24.820592+00:00",
+    "source": "TechCrunch AI",
+    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "title_norm": "the new york times sues spacexai for allegedly training grok on its copyrighted work"
   },
   "a80f0b7fcfaf73bbf295f4162447c959b59b27c881ed454349e1d406b3992b58": {
     "category": "community_signal",
@@ -96333,6 +96341,14 @@
     "source": "arXiv cs.AI",
     "title": "Three-Dimensional Wake Reconstruction and Cross-Scale Transfer for Floating Offshore Wind Turbines via Physics-Informed Fourier Neural Operators",
     "title_norm": "threedimensional wake reconstruction and crossscale transfer for floating offshore wind turbines via physicsinformed fourier neural operators"
+  },
+  "dacd3cb9b5f4e576568d3291693a491fd2831a5fc03bbc4e91541e5a7ae78bbc": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-08T15:12:24.820653+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Clanker-mail \u2013 Self hosted email inboxes for AI agents on Cloudflare",
+    "title_norm": "show hn clankermail self hosted email inboxes for ai agents on cloudflare"
   },
   "dad1a0527b4c51843b44675114a27c3bc1ff74153de1e7cbf2a6cce20d3174e2": {
     "category": "community_signal",
