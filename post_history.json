@@ -70195,7 +70195,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-08-08"
+    "last_slot": "2026-12-08-10"
   },
   "_queue": [],
   "a00100ca2b78e7c7b8e696ef9b200e1e752b777ba26012e3020aad5c0153ca46": {
@@ -88341,6 +88341,14 @@
     "source": "OpenAI News",
     "title": "BBVA and OpenAI collaborate to transform global banking",
     "title_norm": "bbva and openai collaborate to transform global banking"
+  },
+  "c82667bcc54d0621fa342785f45957150fa950ef5bf4a3bd6e9dfab6af262f22": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-08T09:13:55.067246+00:00",
+    "source": "Wired AI",
+    "title": "An Ex-Anthropic Researcher Wants to Fix AI\u2019s Broken Safety Testing",
+    "title_norm": "an exanthropic researcher wants to fix ais broken safety testing"
   },
   "c82aee8f36e4b334f168e223395fb23863225c1ca660f291561b0df34892bb5b": {
     "category": "research",
