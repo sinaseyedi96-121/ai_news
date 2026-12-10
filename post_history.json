@@ -5623,6 +5623,14 @@
     "title": "AWS Launches Quick Docs, Sheets and Slides",
     "title_norm": "aws launches quick docs sheets and slides"
   },
+  "0bb946f0c421538942e425649beb92ebcc573674a0f10cbfe699bb79671506eb": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T18:43:05.423415+00:00",
+    "source": "OpenAI News",
+    "title": "Introducing ChatGPT for Financial Services",
+    "title_norm": "introducing chatgpt for financial services"
+  },
   "0bbe37e74cfc2e4d39236b12dbc65559fa126c846638625949dfcf43d698feb9": {
     "category": "community_signal",
     "posted": false,
@@ -12207,14 +12215,6 @@
     "title": "Sample-Efficient Self-Training and Self-Play for Large Language Models",
     "title_norm": "sampleefficient selftraining and selfplay for large language models"
   },
-  "1a47031691f67d8124ca4aa4aaeae367a3f39f8efea0d6c9bee6e114208ef561": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T18:24:22.273728+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Process Explorer for macOS",
-    "title_norm": "process explorer for macos"
-  },
   "1a4998e5118f8fc4e83140faeb5984c323b93b64f77d8fe99684a66cfa20984b": {
     "category": "community_signal",
     "posted": false,
@@ -14958,14 +14958,6 @@
     "source": "arXiv cs.CL",
     "title": "Weight-Space Programming Writes In-Context Learning and Matches Fine-Tuning in Language Models",
     "title_norm": "weightspace programming writes incontext learning and matches finetuning in language models"
-  },
-  "200100facb4700b7012f4ee63eb5e67802ab8a3e1853646b00439502d00ea6ad": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T18:24:22.273757+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI R&D Is Accelerating Towards Potential RSI in 2027",
-    "title_norm": "ai rd is accelerating towards potential rsi in 2027"
   },
   "200523ad9b3342c1341a7868d154b5b7f1228983c4e96086d76f837cf3a670d1": {
     "category": "tech_news",
@@ -24639,6 +24631,14 @@
     "title": "Tokens in Orbit: Collaborative Large AI Inference across Space, Aerial, and Ground Networks",
     "title_norm": "tokens in orbit collaborative large ai inference across space aerial and ground networks"
   },
+  "331b90ad74b24329baa95c8d20be8fb5d6d7010fcb28a175845bff6d7c9199e8": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T18:43:05.423563+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Private equity is making pet care worse, vets and owners say",
+    "title_norm": "private equity is making pet care worse vets and owners say"
+  },
   "331ffdabb353df5b456cb1aeddafc50890d39c6fb9b4c7707be111ab22e939a2": {
     "category": "research",
     "posted": false,
@@ -32607,6 +32607,14 @@
     "title": "Can Language Models Learn When to Draw Scalar Implicatures?",
     "title_norm": "can language models learn when to draw scalar implicatures"
   },
+  "44738311e4a3a2a1095482323b24c4c7daa4e36a189997afab5f197ecce21744": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T18:43:05.423797+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "AI Recursive Self-ImprovementI:From Bounded Self-Refinement to Autonomous Loops",
+    "title_norm": "ai recursive selfimprovementifrom bounded selfrefinement to autonomous loops"
+  },
   "447724e254f71a7ff3fb8f72940c59a3cb37f9d7c9da5c7db0b98c21120126f1": {
     "category": "community_signal",
     "posted": false,
@@ -36855,14 +36863,6 @@
     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
     "title_norm": "joint statement from anthropic and openai on recent advances in cryptography"
   },
-  "4dc324bc8eafac49ee78bd5e1314bf392a2e394edd99ace1abeaead6e4c3d4c6": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T18:36:58.529483+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: Fix Gate \u2013 verifies security-fix PRs, incl. AI-written ones",
-    "title_norm": "show hn fix gate verifies securityfix prs incl aiwritten ones"
-  },
   "4dc3b8ca01872459c4bffeb12d4e5898995a3c7ce0b01a1b57381ce43face355": {
     "category": "research",
     "posted": false,
@@ -39070,14 +39070,6 @@
     "source": "arXiv cs.CL",
     "title": "CoMPASS: A Multi-Turn Benchmark for Measuring LLM Reinforcement of Parasocial Behavior",
     "title_norm": "compass a multiturn benchmark for measuring llm reinforcement of parasocial behavior"
-  },
-  "527dc58b347ebe62a3ed9a99a574db3441581bf9c93a6f541d1ad22b48b91dec": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T18:24:22.273782+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Building AI tools for institutional trading",
-    "title_norm": "building ai tools for institutional trading"
   },
   "527f911ba08453b2f1c4803cafcea1e5c006dd295f6772512d6c4fa19bdee752": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
@@ -49158,6 +49150,14 @@
     "source": "Reddit r/LocalLLaMA",
     "title": "MoE and expert offloading on llama, exllamav3, strata on 9070XT",
     "title_norm": "moe and expert offloading on llama exllamav3 strata on 9070xt"
+  },
+  "66e3763e1e9c90cbfe92cb4b8376656cfaec664cd39a675e26ec276ac3be5a35": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T18:43:05.423680+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world",
+    "title_norm": "the creator of pok\u00e9mon go has built an ai model that mirrors the real world"
   },
   "66e5f8f34cffa75c96d0f269125c69f82b7132c4ae39c4f1c06a93a431985110": {
     "category": "official_labs",
@@ -64407,14 +64407,6 @@
     "title": "How should an LLM see a computer?",
     "title_norm": "how should an llm see a computer"
   },
-  "86eadbab0d2e1b36bae6e12e5e9dc10b7ac88f71546c377dd6f9756bdd5e51b0": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T18:24:22.273669+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Val Town is winding down",
-    "title_norm": "val town is winding down"
-  },
   "86ee63d7dfe108efe88d0d09fe45e57c61e5a53b39f6e9d909f788e5f127d87a": {
     "category": "community_signal",
     "posted": false,
@@ -68199,6 +68191,14 @@
     "title": "Training Language Models via Neural Cellular Automata",
     "title_norm": "training language models via neural cellular automata"
   },
+  "8f12f1fdb04e21509c129d8c4dba5d825935c4b371a2d742ea0d02dff888b11c": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T18:43:05.423747+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Missing Technology for Unhobbling AI",
+    "title_norm": "missing technology for unhobbling ai"
+  },
   "8f1465854a4d8b4f152747b62296f72eecd15df2a629e96d77ef21fd5e0a8d55": {
     "category": "research",
     "posted": false,
@@ -70014,6 +70014,14 @@
     "source": "arXiv cs.CL",
     "title": "Student-Aware Distillation for Retrieval-Augmented Generation via Joint Fine-Tuning",
     "title_norm": "studentaware distillation for retrievalaugmented generation via joint finetuning"
+  },
+  "92fdd5ed646387a99f645ca15f1bd33a6a57c7a57be848be9d003b30de31c41b": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T18:43:05.423655+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Vibe research: An unedited specimen of persuasive AI bullshit",
+    "title_norm": "vibe research an unedited specimen of persuasive ai bullshit"
   },
   "930db1279c58769e3d9b9f08e9badf6ec6416a054ef72d1380899d01b0bf57ae": {
     "category": "community_signal",
@@ -77886,14 +77894,6 @@
     "title": "StreamST: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models",
     "title_norm": "streamst realtime streaming spacetime video superresolution with diffusion models"
   },
-  "a377d628449e50ac9469d1f271d23cd5e5ab09852ab6a78f3cd9127c9d4b22bd": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T18:36:58.529398+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Synaptics patent claims stop work on DisplayLink drivers",
-    "title_norm": "synaptics patent claims stop work on displaylink drivers"
-  },
   "a37c9c6a58981c3b07ea3eb30d4a79781ce336ddf6a673804963c054915ca9d6": {
     "category": "community_signal",
     "posted": false,
@@ -78381,14 +78381,6 @@
     "source": "Hacker News Frontpage",
     "title": "How to Intercept HTTP/3 Traffic: QUIC and Qpack",
     "title_norm": "how to intercept http3 traffic quic and qpack"
-  },
-  "a4978faa7e166cdb12b818c5397aad221fe34e5d74e2dc0c479fe886ef474c07": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T18:36:58.529463+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
-    "title_norm": "show hn get your coding agent off 2019 javascript onto modern web primitives"
   },
   "a49babc1bd6f53c5dadd7a0a04261e4f7dee72d60ad15268ba6788096cd89ce8": {
     "category": "research",
@@ -85222,6 +85214,14 @@
     "title": "I posted in \"Who wants to be hired?\" and a recruiter sent me a RAT and a stealer",
     "title_norm": "i posted in who wants to be hired and a recruiter sent me a rat and a stealer"
   },
+  "b32e9b847135398762b9f07d35cf91524321a4ec5b7684b5ff2392213918b73a": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T18:43:05.423490+00:00",
+    "source": "OpenAI News",
+    "title": "Introducing the Agents API",
+    "title_norm": "introducing the agents api"
+  },
   "b331a244d62b8fc86861046633ad76d8e32516e460890db2b238b2db45f8d9c6": {
     "category": "tech_news",
     "posted": false,
@@ -87070,6 +87070,14 @@
     "title": "Introducing the SQL Console on Datasets",
     "title_norm": "introducing the sql console on datasets"
   },
+  "b790650d688e45a2e37b68598c6080254324f9ded18c94191f3232c6590c13f8": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T18:43:05.423776+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Report evaluates manipulation risks by AI models",
+    "title_norm": "report evaluates manipulation risks by ai models"
+  },
   "b790ef257fc3d1721f2b1f333776088dd30c0c26fbcf944edd315686a965a3f6": {
     "category": "tech_news",
     "posted": false,
@@ -88310,14 +88318,6 @@
     "title": "The transition to post-quantum cryptography is urgent but confusing",
     "title_norm": "the transition to postquantum cryptography is urgent but confusing"
   },
-  "b9e4857ef8ebba31b0d2b7afb31cf76a976572e8ed68b6f4fbeec8acb9b9c520": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T18:36:58.529565+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: Qitt \u2013 A proactive AI chief of staff built on T3 Code",
-    "title_norm": "show hn qitt a proactive ai chief of staff built on t3 code"
-  },
   "b9e66ce76570df77a64deec23d1dca4376aa4ca9cf82cd6038f25b21f6fe11bf": {
     "category": "research",
     "posted": false,
@@ -89013,14 +89013,6 @@
     "source": "arXiv cs.AI",
     "title": "Agent One Technical Report",
     "title_norm": "agent one technical report"
-  },
-  "bb5f1512516a6df86f14421dcee3d1d91835e472014b963cd81ec06998744097": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T18:36:58.529542+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI and the Art of Work",
-    "title_norm": "ai and the art of work"
   },
   "bb607fc3b57e0682a94ea146e83cf9eaf03ef96c4bc1a9fecad358fbf18b2e77": {
     "category": "community_signal",
@@ -91654,6 +91646,14 @@
     "title": "prompt2adapter: From a Task Description to a System 1.5 Adapter",
     "title_norm": "prompt2adapter from a task description to a system 15 adapter"
   },
+  "c05a1d888af441237f5c486cbf5aef479353e7d6c640fa5aea33171a4392d286": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T18:43:05.423589+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Anypush \u2013 Approve AI agent actions via push notifications",
+    "title_norm": "show hn anypush approve ai agent actions via push notifications"
+  },
   "c05bf82f363d6526180d1659af54b3ffd0aab2230cbfd844ae42c28355a0eb88": {
     "category": "community_signal",
     "posted": false,
@@ -92718,14 +92718,6 @@
     "title": "Evaluating Jev on Arabic: Comparing Decision Models and LLMs Across Arabic Tasks and Dialects",
     "title_norm": "evaluating jev on arabic comparing decision models and llms across arabic tasks and dialects"
   },
-  "c22856ac22019e930be23c896fcb3f17e5b43daa28b8e032992d1d663e073891": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T18:36:58.529503+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Anthropic's IPO: A close look at AI frontrunner's rapid growth, spiraling costs",
-    "title_norm": "anthropics ipo a close look at ai frontrunners rapid growth spiraling costs"
-  },
   "c235607dda73debefa0f42176cb90f43495d7f05e5d210058f13f4fe50a4aab4": {
     "category": "research",
     "posted": false,
@@ -93781,14 +93773,6 @@
     "source": "arXiv cs.AI",
     "title": "AgentLens: Revealing The Lucky Pass Problem in SWE-Agent Evaluation",
     "title_norm": "agentlens revealing the lucky pass problem in sweagent evaluation"
-  },
-  "c4615063a1d23e70bae67cbd7125cff852ee84710e19cca20011b6a5d08d536d": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T18:36:58.529529+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: Relay \u2013 A multi-agent pipeline for AI-assisted front end engineering",
-    "title_norm": "show hn relay a multiagent pipeline for aiassisted front end engineering"
   },
   "c46379fad31c3ecc84c950aea5f86e4a26e063f83c96d9416f41f835d884e140": {
     "category": "research",
@@ -96781,14 +96765,6 @@
     "source": "Hacker News AI keyword",
     "title": "AI Goes Mainstream [pdf]",
     "title_norm": "ai goes mainstream pdf"
-  },
-  "caf64c29ad4e46ab5d66987d5b061176c2a30594e420daf532e74286071bfffb": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T18:36:58.529518+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Thoughts on AI Coding",
-    "title_norm": "thoughts on ai coding"
   },
   "cafc87444fd3659fca60652019b5b715b7fed32d95371e390fc9bccb5d84d4b2": {
     "category": "official_labs",
@@ -107262,6 +107238,14 @@
     "title": "Libreagi \u2013 Save OSS Models",
     "title_norm": "libreagi save oss models"
   },
+  "e1af7dfe69f003fe74f85b676c0a4d627e9f9abf8c5c3de6e1ce1cbdc64e76d1": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T18:43:05.423528+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Why Open Models Matter, and When Should Teams Customize Them",
+    "title_norm": "why open models matter and when should teams customize them"
+  },
   "e1bbed8f481dc30e2407dd1d0d16da06d3d1ad633998bc7fa5668e196f5fdcfe": {
     "category": "community_signal",
     "posted": false,
@@ -109069,6 +109053,14 @@
     "source": "OpenAI News",
     "title": "Introducing the SWE-Lancer benchmark",
     "title_norm": "introducing the swelancer benchmark"
+  },
+  "e5a1d2173a7d0511dbf1db3ed50f2e34596462004db806143f4de218a820c809": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T18:43:05.423616+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Autonomous AI agent pitches news story to CBC",
+    "title_norm": "autonomous ai agent pitches news story to cbc"
   },
   "e5a71f7bbafb53e99fd45f0811a964e96faed1c3d1d8f9c72fdea037938bf425": {
     "category": "community_signal",
@@ -115109,14 +115101,6 @@
     "source": "arXiv cs.AI",
     "title": "Third Eye: Beyond Immediate Gains in Recursive Self-Improvement",
     "title_norm": "third eye beyond immediate gains in recursive selfimprovement"
-  },
-  "f2b82fd93d65087f36aa106bc60bdf79366a7d363317417534fd28f6a52b1163": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T18:36:58.529553+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: Mitra MCP lets AI agents make calls from your phone number",
-    "title_norm": "show hn mitra mcp lets ai agents make calls from your phone number"
   },
   "f2bd5c350988f052b0590d0baa4fd07743f8f91894a05499a104f40c30e10f20": {
     "category": "research",
