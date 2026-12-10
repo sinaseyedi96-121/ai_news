@@ -6951,6 +6951,14 @@
     "title": "What Do Code Judges Add Beyond Public Tests and Generator Priors?",
     "title_norm": "what do code judges add beyond public tests and generator priors"
   },
+  "0e9fb0eb84f13acffdc59012e1c88f7c2f202f69132c55eacdf5e3a2b2ad057d": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T12:47:02.147391+00:00",
+    "source": "Google DeepMind Blog",
+    "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+    "title_norm": "introducing alphaproof code a breakthrough in verifying complex software at depth"
+  },
   "0ea18be67147dd20caf814d849165efcd5d29fc4db472e2b84e19c5c835e25ea": {
     "category": "research",
     "posted": false,
@@ -7126,14 +7134,6 @@
     "source": "arXiv cs.AI",
     "title": "Making the World React Realistically: A Closed-Loop Interactive World Model for Autonomous Driving",
     "title_norm": "making the world react realistically a closedloop interactive world model for autonomous driving"
-  },
-  "0f0020abcf733229d29f4d40e095eae692bb4a4c21852ac4cbeb6daf98f1617e": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T12:36:34.818648+00:00",
-    "source": "OpenAI News",
-    "title": "Helping caregivers use AI in everyday life",
-    "title_norm": "helping caregivers use ai in everyday life"
   },
   "0f01adb2acab0a67ba71c0b077a856b8d5e6ddb0aecdbfc3051cca05fba1e4d6": {
     "category": "official_labs",
@@ -16734,14 +16734,6 @@
     "source": "Google DeepMind Blog",
     "title": "Gemini 3.1 Flash-Lite: Built for intelligence at scale",
     "title_norm": "gemini 31 flashlite built for intelligence at scale"
-  },
-  "235b51c95810c4d86b4283b8a982581f5bd349b391a30a92f977ed28fa4c4d41": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T12:36:34.818836+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Nobody wondering why the US takes Nvidia CEO affair public?",
-    "title_norm": "nobody wondering why the us takes nvidia ceo affair public"
   },
   "2362245b3edefabecbef9d39db502af199137214f98ff38f483488c1cf69796e": {
     "category": "official_labs",
@@ -27526,6 +27518,14 @@
     "source": "OpenAI News",
     "title": "Why language models hallucinate",
     "title_norm": "why language models hallucinate"
+  },
+  "393131f4ab00fc07a608cdd4168e9ebf27722665ce3c5f39fc37a71e3c340455": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T12:47:02.147545+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "New Zealand Bans AI-Generated Music from Charts",
+    "title_norm": "new zealand bans aigenerated music from charts"
   },
   "393c5699009c12b4922df3c95c1e007a527d9cdce0e43024a33190d20cfe35e4": {
     "category": "official_labs",
@@ -40455,14 +40455,6 @@
     "title": "Show HN: Tweakable \u2013 malleable desktop apps you reshape with their built-in AI",
     "title_norm": "show hn tweakable malleable desktop apps you reshape with their builtin ai"
   },
-  "54d52c462866221392493b2970a0529d009095cb8ad6c631572dfe0b856ca357": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T12:36:34.818766+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Ask HN: How do you keep secrets out of your AI agents' context?",
-    "title_norm": "ask hn how do you keep secrets out of your ai agents context"
-  },
   "54d5f4a2e0155b40da3460428b86fdf8597afc20bc6fddc34e9aa94c550ce46a": {
     "category": "research",
     "posted": false,
@@ -52758,6 +52750,14 @@
     "source": "OpenAI News",
     "title": "Introducing upgrades to Codex",
     "title_norm": "introducing upgrades to codex"
+  },
+  "6df434c20b7cffc2b476dc11f346efa2890bc186aa8d292af6bc50b5b3989bc1": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T12:47:02.147508+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Benchmarking LLM monitors that guard an AI agent's payments",
+    "title_norm": "show hn benchmarking llm monitors that guard an ai agents payments"
   },
   "6df4799500be9b875beea3e8fd8792d50853a52915685e0767c17aa084d38b3e": {
     "category": "research",
@@ -66079,14 +66079,6 @@
     "title": "Yes, you should panic about AI",
     "title_norm": "yes you should panic about ai"
   },
-  "8a15e7caf83138dbd4d9261aece064a47d6f7f676df26d8ffe6b04a1020967aa": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T12:36:34.818812+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Software selection is now hard, because of AI flood of projects",
-    "title_norm": "software selection is now hard because of ai flood of projects"
-  },
   "8a1892d616db33e5c78a50472b77d6cc29e9c52850820190ed4a80077e5c0eaf": {
     "category": "community_signal",
     "posted": false,
@@ -71918,6 +71910,14 @@
     "source": "Hacker News AI keyword",
     "title": "Show HN: Plumes \u2013 AI-text detector and rewriter",
     "title_norm": "show hn plumes aitext detector and rewriter"
+  },
+  "9652407e7e0c585e40641a878f18a4a421f78c673e77dbb123604c14b6296ee4": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T12:47:02.147464+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+    "title_norm": "github sponsors took a 1k fee on a 1k donation"
   },
   "96537f9acc12bc3d68e6b6fb2d661a65772f583697352d4f1c191b91c0ae113e": {
     "category": "official_labs",
@@ -98270,6 +98270,14 @@
     "title": "Measuring the impact of learning with AI in Sierra Leone and beyond",
     "title_norm": "measuring the impact of learning with ai in sierra leone and beyond"
   },
+  "cda83b3c5b259147c281aef4de16bdfcf993acae6b4ef0e13b2dd1c964c5fb28": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T12:47:02.147486+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Motion SDK \u2013 a 3D engine for AI agents, written in Rust",
+    "title_norm": "show hn motion sdk a 3d engine for ai agents written in rust"
+  },
   "cda8651342361709122a9dc1cdd909bac4a578b453afd08c1248f7ac65a5797f": {
     "category": "research",
     "posted": false,
@@ -120749,14 +120757,6 @@
     "source": "Hacker News AI keyword",
     "title": "Show HN: Akshauhini \u2013 Watch your AI agents work and see why they fail",
     "title_norm": "show hn akshauhini watch your ai agents work and see why they fail"
-  },
-  "fdddb4d27de0bc2d3028e0e0648d38f65c4e425248241e4a92b98190ea835bdf": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T12:36:34.818739+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Merz: Google Cloud is sovereign enough for intelligence agencies",
-    "title_norm": "merz google cloud is sovereign enough for intelligence agencies"
   },
   "fddf6372c89ae70db1efc4343b33386a8b77f9d915482ee9443ad09030cb8b38": {
     "category": "community_signal",
