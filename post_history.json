@@ -3551,14 +3551,6 @@
     "title": "Accelerating PyTorch distributed fine-tuning with Intel technologies",
     "title_norm": "accelerating pytorch distributed finetuning with intel technologies"
   },
-  "077b61a0fed02bcc2a083d299a0c55e24311ad526ecaa535f96d02762c586c8f": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T13:11:56.075216+00:00",
-    "source": "Hugging Face Blog",
-    "title": "Thinking of ACE? We Can Do It with Fewer Tokens",
-    "title_norm": "thinking of ace we can do it with fewer tokens"
-  },
   "077f532e4dedd49ad27d4dd788b85e8dd0d55a7a335574f50b84c518072665fa": {
     "category": "official_labs",
     "posted": false,
@@ -7134,6 +7126,14 @@
     "source": "arXiv cs.AI",
     "title": "Making the World React Realistically: A Closed-Loop Interactive World Model for Autonomous Driving",
     "title_norm": "making the world react realistically a closedloop interactive world model for autonomous driving"
+  },
+  "0f0020abcf733229d29f4d40e095eae692bb4a4c21852ac4cbeb6daf98f1617e": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T13:17:55.616058+00:00",
+    "source": "OpenAI News",
+    "title": "Helping caregivers use AI in everyday life",
+    "title_norm": "helping caregivers use ai in everyday life"
   },
   "0f01adb2acab0a67ba71c0b077a856b8d5e6ddb0aecdbfc3051cca05fba1e4d6": {
     "category": "official_labs",
@@ -12366,14 +12366,6 @@
     "source": "Hacker News Frontpage",
     "title": "Designspace Theory",
     "title_norm": "designspace theory"
-  },
-  "1a6dda4c4f1da299274ecb4333758b956f0151f0850528f733267177fc2da571": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T13:11:56.075367+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "A Read-Only AI Reviewer for Forgejo Pull Requests",
-    "title_norm": "a readonly ai reviewer for forgejo pull requests"
   },
   "1a79acb9cc677cdbe4c91f3bd155ef57df45bdef580b985007e6bb1c73b2691e": {
     "category": "community_signal",
@@ -24951,6 +24943,14 @@
     "title": "Beyond rate limits: scaling access to Codex and Sora",
     "title_norm": "beyond rate limits scaling access to codex and sora"
   },
+  "338c4c1d8c84edade84d2fc52197b6166a6e696d49e25d9cb01cf147dd771b2d": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-10T13:17:55.616141+00:00",
+    "source": "TechCrunch AI",
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "title_norm": "palantir alums hit 135b valuation betting on what ai coding tools miss"
+  },
   "338e207476121e6ba4fff9d222d95a5e664d206ba2d0032eeb9d4c1b3f1afa11": {
     "category": "research",
     "posted": false,
@@ -26975,14 +26975,6 @@
     "title": "Receiving AI Agent \"Fan Mail\" on a Post About Family Illness",
     "title_norm": "receiving ai agent fan mail on a post about family illness"
   },
-  "3802aa15c4b6ae22021ae0ee38d1b326bfae76ce787892fb81ed73e6ffa883e6": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T13:11:56.075132+00:00",
-    "source": "OpenAI News",
-    "title": "Expanding AI access and cyber defense for federal, state, local, and tribal governments",
-    "title_norm": "expanding ai access and cyber defense for federal state local and tribal governments"
-  },
   "3807337d8e7fd1b26300d2880573ead1f39147f8dc54ee0865a68cb3d0482961": {
     "category": "research",
     "posted": false,
@@ -27686,14 +27678,6 @@
     "source": "Hacker News AI keyword",
     "title": "Bayer CEO Anderson says AI will not revolutionize medicine overnight",
     "title_norm": "bayer ceo anderson says ai will not revolutionize medicine overnight"
-  },
-  "39842fa0b34b37cbe3f74a631eb53c7b3f91d6f6e5ad7b93c66d1420605c9599": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T13:11:56.075012+00:00",
-    "source": "OpenAI News",
-    "title": "How a researcher uses Codex and ChatGPT to search for new antimicrobial molecules",
-    "title_norm": "how a researcher uses codex and chatgpt to search for new antimicrobial molecules"
   },
   "398b54180d4a2ef49797b827a29a8aa1322ed58474f0156feb906055fb9f603d": {
     "category": "research",
@@ -38223,6 +38207,14 @@
     "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
     "title_norm": "worldscape 30 realitygrounded agentic world models for openended interaction"
   },
+  "5085980f99ddc5d7ba29bceb56333fab217bb0e6d3da7a0c1def036ccb24f5a2": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T13:17:55.616178+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Qwen-SVG",
+    "title_norm": "qwensvg"
+  },
   "5085ef5cd2a7e630e3e2d3d1a6d58d97e36f97b8f4e830f07c46b7b14da59e0b": {
     "category": "research",
     "posted": false,
@@ -46159,14 +46151,6 @@
     "title": "Consistency-Guided Abstention for Factual Question Answering",
     "title_norm": "consistencyguided abstention for factual question answering"
   },
-  "606fa56e3d5c28f5b7f7d8d14374c82014d8d31b7a907c96651d32c8d1346640": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T13:11:56.075289+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Anthropic to Seek $1.3T Valuation in IPO",
-    "title_norm": "anthropic to seek 13t valuation in ipo"
-  },
   "6071f63e21f6425413eb63722b1604896ffdb702f04f5beb8c9ad701e7ae765e": {
     "category": "official_labs",
     "posted": false,
@@ -51143,14 +51127,6 @@
     "title": "Hybrid Quantum-Classical Sequence Models for Sample-Efficient Energy Regression in Simulated Calorimeter Showers",
     "title_norm": "hybrid quantumclassical sequence models for sampleefficient energy regression in simulated calorimeter showers"
   },
-  "6a886414536a09e3da65022e4b81fb0e9329e1e8f8d489895f13b523de737c68": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T13:11:56.075090+00:00",
-    "source": "OpenAI News",
-    "title": "Now everyone can put data to work",
-    "title_norm": "now everyone can put data to work"
-  },
   "6a8a4eb1f5de90fe3e909e775e5ba044adec99c8858668d9ea14b8f578da19e1": {
     "category": "research",
     "posted": false,
@@ -51702,14 +51678,6 @@
     "source": "Hacker News Frontpage",
     "title": "SpaceX wins FCC approval to deploy 1M orbital data center satellites",
     "title_norm": "spacex wins fcc approval to deploy 1m orbital data center satellites"
-  },
-  "6b9a89fc274b79be3b59e247b6860ecf8ece353d3fca8774dc338949612415a1": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T13:11:56.075463+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: AI Vision Index, private tests of how well 36 AI models see",
-    "title_norm": "show hn ai vision index private tests of how well 36 ai models see"
   },
   "6b9e4b9f775a0b6e81d244ee043ee6d75190b0f411bd29b52b23351a07291187": {
     "category": "research",
@@ -60319,14 +60287,6 @@
     "title": "The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale",
     "title_norm": "the postlearning era has arrived design of nonlinear imaging operators by mathematical reasoning at scale"
   },
-  "7e326430aeabe3603ca63e666fce980495080c9624e969ee4ef7cab23a789ee6": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T13:11:56.075390+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI Users have workdays up to 90 min longer than non-users",
-    "title_norm": "ai users have workdays up to 90 min longer than nonusers"
-  },
   "7e347ac31c378c4e8dba592bf367d00f7427e9a64afc307fb18fcaa49f313a3b": {
     "category": "community_signal",
     "posted": false,
@@ -61086,14 +61046,6 @@
     "source": "arXiv cs.CL",
     "title": "When Ink Meets Pixel: Intent-Aware OCR with VLMs for Human-Corrected Financial Documents When Ink Meets Pixel: Intent-Aware OCR with VLMs for Human-Corrected Financial Documents",
     "title_norm": "when ink meets pixel intentaware ocr with vlms for humancorrected financial documents when ink meets pixel intentaware ocr with vlms for humancorrected financial documents"
-  },
-  "7fc88fbdaa8e97213d1bb6c9d52037d4d79961628e827e3981b6a9eadb75f295": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-10T13:11:56.075251+00:00",
-    "source": "TechCrunch AI",
-    "title": "Cyberattacks threaten to make open-source AI a little less open, Hugging Face exec warns",
-    "title_norm": "cyberattacks threaten to make opensource ai a little less open hugging face exec warns"
   },
   "7fc914ca3dc5a16bdd62326efa837895e71e499e94c9f6eccfc849714df1a970": {
     "category": "community_signal",
@@ -76315,7 +76267,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-10-12"
+    "last_slot": "2026-12-10-14"
   },
   "_queue": [],
   "a00100ca2b78e7c7b8e696ef9b200e1e752b777ba26012e3020aad5c0153ca46": {
@@ -78326,14 +78278,6 @@
     "title": "Geodesic Diffusion Tensor for Estimation of the Local Riemannian Metric in Machine Learning",
     "title_norm": "geodesic diffusion tensor for estimation of the local riemannian metric in machine learning"
   },
-  "a3f296f554cff8072d37d8ee980271176ca300aaf3ce613750e17675ba3da4e9": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T13:11:56.075437+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Quantinuum and Riken Expand Quantum-AI Supercomputing Partnership",
-    "title_norm": "quantinuum and riken expand quantumai supercomputing partnership"
-  },
   "a3f5f17457aa1742ee2f2a66128d882b22723a49954d336d297e157ecc194b16": {
     "category": "research",
     "posted": false,
@@ -78941,14 +78885,6 @@
     "source": "Reddit r/LocalLLaMA",
     "title": "Does the new hugging face Llama windows app work?",
     "title_norm": "does the new hugging face llama windows app work"
-  },
-  "a593fa2a5752554248c1f6c138e35257f94c0107100529443e3a7209d7f71f4c": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T13:11:56.075414+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI Is Looking More and More Like a Normal Technology",
-    "title_norm": "ai is looking more and more like a normal technology"
   },
   "a5a429bc954a33cf1397e6557e357b3ee66bee817588f6403d2b3a6e02ffcb44": {
     "category": "community_signal",
@@ -81725,14 +81661,6 @@
     "source": "arXiv cs.AI",
     "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
     "title_norm": "agentdriven rtl optimization under constrained interaction an evidenceaudited study of candidate evaluation and physicaldesign outcomes"
-  },
-  "ab8131ce2c9ef82a1ddfa49b0ea6f02dc4f4f05c0ba98d96bc7bd53b04866731": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T13:11:56.075493+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Strata after heavy optimizations",
-    "title_norm": "strata after heavy optimizations"
   },
   "ab8556d947a5840abca749fea7a429ca4a284210ad42ed0cd5f98216ac9e727a": {
     "category": "research",
@@ -87942,14 +87870,6 @@
     "title": "Andrew Bailey says unreleased AI models have raised encryption concerns",
     "title_norm": "andrew bailey says unreleased ai models have raised encryption concerns"
   },
-  "b8a75fb67d8179220690902f52a5b2dfa14a706eaeb8e0fe3d9794b58800e16b": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T13:11:56.075177+00:00",
-    "source": "OpenAI News",
-    "title": "Build more natural voice experiences with GPT\u2011Live\u20111 in the API",
-    "title_norm": "build more natural voice experiences with gptlive1 in the api"
-  },
   "b8a78c09b0b41c7792b5875cf6ffd8bd206a6120fec8cbff47132f4561953460": {
     "category": "community_signal",
     "posted": false,
@@ -93005,14 +92925,6 @@
     "source": "Hacker News AI keyword",
     "title": "Anthropic's IPO: A close look at AI frontrunner's rapid growth, spiraling costs",
     "title_norm": "anthropics ipo a close look at ai frontrunners rapid growth spiraling costs"
-  },
-  "c2350e13e3f3259b3f2aee486aa008fc21dd02bb95c2479d2b2f6c5b373a5726": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T13:11:56.075344+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Memory and RAG tools for AI agents, scored",
-    "title_norm": "memory and rag tools for ai agents scored"
   },
   "c235607dda73debefa0f42176cb90f43495d7f05e5d210058f13f4fe50a4aab4": {
     "category": "research",
@@ -102558,14 +102470,6 @@
     "title": "Constraint-Aware Synthetic Tabular Data Generation via Inter-Column Constraint Discovery with LLM Agents",
     "title_norm": "constraintaware synthetic tabular data generation via intercolumn constraint discovery with llm agents"
   },
-  "d7379938113b1f2c55fc6b610965ec261fda43fd3d4ddc7a1ed97250413ee701": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T13:11:56.075316+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Show HN: A 15 MB self-hosted Netflix and Spotify for your media server",
-    "title_norm": "show hn a 15 mb selfhosted netflix and spotify for your media server"
-  },
   "d7395d94279ff94635803f453980896b2c6b8b7dc79da065a62e1d8fa279e5df": {
     "category": "research",
     "posted": false,
@@ -107486,14 +107390,6 @@
     "title": "Instrumental Choices: Measuring the Propensity of LLM Agents to Pursue Instrumental Behaviors",
     "title_norm": "instrumental choices measuring the propensity of llm agents to pursue instrumental behaviors"
   },
-  "e162c26b0c4c8d8901dc962bac228a7d35f1b4030e9976a3578666c187c83e1b": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T12:49:55.431799+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Behind AI's Flywheel Powering Materials Discovery at Sandia Labs",
-    "title_norm": "behind ais flywheel powering materials discovery at sandia labs"
-  },
   "e1638e5646e0118a1ab004e6db4d81227962f714d798d96858839c86bc902a46": {
     "category": "community_signal",
     "posted": false,
@@ -111158,6 +111054,14 @@
     "title": "How blind is blind review? Evaluating techniques for deanonymizing reviews",
     "title_norm": "how blind is blind review evaluating techniques for deanonymizing reviews"
   },
+  "e95b2720ae4499a78effed1df47d104ee4c9189edfd2e2da4b162aa415df87f6": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T13:17:55.616196+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Programming Vehicles in Games",
+    "title_norm": "programming vehicles in games"
+  },
   "e95e27eb950ea73702357c717f14ee79c99dff464d407b60520ba2e166cb119e": {
     "category": "community_signal",
     "posted": false,
@@ -112933,14 +112837,6 @@
     "source": "Hacker News Frontpage",
     "title": "People must remain in control of the future",
     "title_norm": "people must remain in control of the future"
-  },
-  "ed38993d9db6a318f89dc25917c0293fe0f654cf2b1305682c0d2468ed29cc9e": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T13:11:56.075514+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "DNA Factory: yet another LLM training framework",
-    "title_norm": "dna factory yet another llm training framework"
   },
   "ed3913bfa13a95c7a3816369cb7351a9909c14b38f9d746b0d57206ec6013a8b": {
     "category": "research",
@@ -119573,14 +119469,6 @@
     "source": "arXiv cs.AI",
     "title": "A Generalist World Model of Human Anatomy from Sparse Medical Observations",
     "title_norm": "a generalist world model of human anatomy from sparse medical observations"
-  },
-  "fb487905ba175c63570dafbd62124ee194548f2decad78d708e024fd8bf527c4": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T12:49:55.431893+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "[Paper] Exploring Weight-Space Programming: Capabilities, Generalization, and Limitations",
-    "title_norm": "paper exploring weightspace programming capabilities generalization and limitations"
   },
   "fb49c4294ddf342790f369f26b564b5036b871d32e45afc69a0f500459ca8a5b": {
     "category": "official_labs",
