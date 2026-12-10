@@ -6239,14 +6239,6 @@
     "title": "Don't Discard Your Rollouts: Reusing Teacher RL Traces for Student Distillation",
     "title_norm": "dont discard your rollouts reusing teacher rl traces for student distillation"
   },
-  "0dad2b2aa3fdfbe28ee126ad51c1eff68177923ee848a1382f69ae22d4b278c1": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T10:36:31.013044+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Ask HN: How has AI changed your project estimates and team composition?",
-    "title_norm": "ask hn how has ai changed your project estimates and team composition"
-  },
   "0db3b4bdf59c14e4c5f17d9bcbc056c674d7dbff7b19e418aef5b0aab2cdf1f3": {
     "category": "tech_news",
     "posted": false,
@@ -11902,6 +11894,14 @@
     "source": "arXiv cs.AI",
     "title": "Actor, Judge, or Teacher? Understanding Decision Models in Long-Horizon Agents",
     "title_norm": "actor judge or teacher understanding decision models in longhorizon agents"
+  },
+  "1a5204b835d8c8b147f6ae7ddb5c9bdadf533e3794ce7033771352bbd54d6341": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T10:38:54.724587+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+    "title_norm": "unbricking six google wifi pucks for 7 by rubberducking claude past every wall"
   },
   "1a543055a02f9816518cc03996b6a0ed89e5e65a847f479103d96112c902ed21": {
     "category": "official_labs",
@@ -37023,6 +37023,14 @@
     "title": "The history of civilization is the history of wheat",
     "title_norm": "the history of civilization is the history of wheat"
   },
+  "502c49f05771c71837a91ca7d180e0dcf2af9e1d2aa4567670c45af93fb947b1": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T10:38:54.724540+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Apple tests locking iPhone apps over missed device payments",
+    "title_norm": "apple tests locking iphone apps over missed device payments"
+  },
   "50348a6df286177fa16a3149962393cd170743685de0f48d6c0da750bf28ca63": {
     "category": "community_signal",
     "posted": false,
@@ -39278,14 +39286,6 @@
     "source": "arXiv cs.AI",
     "title": "Training-Free Acceleration of Multi-View 3D Transformers via Regime-Aware Attention Approximation",
     "title_norm": "trainingfree acceleration of multiview 3d transformers via regimeaware attention approximation"
-  },
-  "54c152aca1a8dca961502ac4f9d933dcacfc1cc1269b0053ee1c153d343de29f": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T10:36:31.013082+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Fable 5.2 not only has guardrails against AI acceleration, its capabilities were capped in training too",
-    "title_norm": "fable 52 not only has guardrails against ai acceleration its capabilities were capped in training too"
   },
   "54c57840d8084c2b889cdc296dee3a42f1fa3147d2576b8d8fd587b464d26fbb": {
     "category": "research",
@@ -43743,6 +43743,14 @@
     "title": "Create on-brand visuals with image generation",
     "title_norm": "create onbrand visuals with image generation"
   },
+  "5e0b216dc87fdbe288247264025719eb6b0c7f6c6ca676ffbce2f050a22d5c95": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T10:38:54.724566+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Stolen ebike recovery, the FLIT way",
+    "title_norm": "stolen ebike recovery the flit way"
+  },
   "5e0df4537ab280597caa22bcf3af442f7f827380aa81421a6c0cbc9375f096ab": {
     "category": "research",
     "posted": false,
@@ -47006,14 +47014,6 @@
     "source": "Hacker News AI keyword",
     "title": "Written decision records help our engineers and our AI tools move faster",
     "title_norm": "written decision records help our engineers and our ai tools move faster"
-  },
-  "64ed397591d99d686793aa9426f6a38955ce12471d539fba4d30247a46c8860e": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T10:23:14.263592+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "I found this gem when searching Qwen stuff, a Qwen \"character song\"",
-    "title_norm": "i found this gem when searching qwen stuff a qwen character song"
   },
   "64ee08e7394dacf5b826dfb0aac8c1594cc3cc1af025a7ec910ade462cdef1e6": {
     "category": "research",
@@ -54190,6 +54190,14 @@
     "source": "Hugging Face Blog",
     "title": "Hugging Face on PyTorch / XLA TPUs",
     "title_norm": "hugging face on pytorch xla tpus"
+  },
+  "7421282d21c4bc208082a2865a6a2a33f208d0f24cd1efcb536686c4652ca51b": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T10:38:54.724429+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+    "title_norm": "cloudflares forced withdrawal of 1111 from belgium"
   },
   "74228d10bb4918422ee07496f67d5f391676c978854dc09d0cbbb7b57969d01e": {
     "category": "community_signal",
@@ -70670,6 +70678,14 @@
     "source": "Hugging Face Blog",
     "title": "SmolLM - blazingly fast and remarkably powerful",
     "title_norm": "smollm blazingly fast and remarkably powerful"
+  },
+  "97fe6cfcdb64042e6af77fd8597250f965566b9f84de36c41934f5df6f223a36": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T10:38:54.724510+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+    "title_norm": "why postgres synchronous replication doesnt have to cost 3x"
   },
   "97fe87747440b71c119191f72ace6a76d30477dd2f50fc8897ae51f30fe660b7": {
     "category": "research",
@@ -101582,14 +101598,6 @@
     "title": "Trustworthy Retrosynthesis: Eliminating Hallucinations with a Diverse Ensemble of Reaction Scorers",
     "title_norm": "trustworthy retrosynthesis eliminating hallucinations with a diverse ensemble of reaction scorers"
   },
-  "db8fc494992101409f7d5d089792e86aefc39f9265a19a9833f05297bbce1ae2": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T10:36:31.012958+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI usage generates a fragile codebase",
-    "title_norm": "ai usage generates a fragile codebase"
-  },
   "db9792e954d447010915e606e8fdb998d92778fb38af9f5ff78336a8db2d0092": {
     "category": "official_labs",
     "posted": false,
@@ -104709,14 +104717,6 @@
     "source": "Hugging Face Blog",
     "title": "Introducing the Hugging Face LLM Inference Container for Amazon SageMaker",
     "title_norm": "introducing the hugging face llm inference container for amazon sagemaker"
-  },
-  "e2976b7a70bf42f47c18c5c5060dc20f7c8b46ab19abc43b5ed5a81b029e4867": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T10:36:31.013017+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI and Irontown",
-    "title_norm": "ai and irontown"
   },
   "e2994f5b590136c4eedd4a5d3bff0a0c09d54123f38adfad29413365724b0d62": {
     "category": "research",
@@ -108245,6 +108245,14 @@
     "source": "arXiv cs.CL",
     "title": "Localizing Cross-Lingual Generalization in Parameter Space",
     "title_norm": "localizing crosslingual generalization in parameter space"
+  },
+  "ea32a66182ab829ab6bdba18f6e38e5988670d53f40cb1c092c824f68c7b6912": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T10:38:54.724610+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Europe's AI Opportunity Is the Plumbing",
+    "title_norm": "europes ai opportunity is the plumbing"
   },
   "ea39f8a43a60b7b5db52809f3f79e9dfe28345396880641ba3dfa237f7201b22": {
     "category": "tech_news",
