@@ -255,14 +255,6 @@
     "title": "CASEL: Consequence-Aware Selective Execution for Reliable Long-Horizon Tool-Using Agents",
     "title_norm": "casel consequenceaware selective execution for reliable longhorizon toolusing agents"
   },
-  "00824ebcd8896845c55819fd9b98e5718a7ccdbcd47b3328ba6e433a371aff20": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-10T15:36:14.431156+00:00",
-    "source": "TechCrunch AI",
-    "title": "Meta\u2019s AI agent Muse lands on Apple Watch and Android Wear OS",
-    "title_norm": "metas ai agent muse lands on apple watch and android wear os"
-  },
   "00842872f5924f65cd3f82b33053dfee26304a014b4314362492589d6b3edb75": {
     "category": "research",
     "posted": false,
@@ -3655,14 +3647,6 @@
     "title": "GPT-5.5 Bio Bug Bounty",
     "title_norm": "gpt55 bio bug bounty"
   },
-  "07abc360420ea0ddaeb7f71a810ccee29b200b61328db0f75837248cc5906bb3": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T15:36:14.431233+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "The Hardest Tarball?",
-    "title_norm": "the hardest tarball"
-  },
   "07b098aa9652e687f953da67c9445e774aebacab117be36b505e4e78d0ac8065": {
     "category": "community_signal",
     "posted": false,
@@ -4974,14 +4958,6 @@
     "source": "Hacker News AI keyword",
     "title": "Post-AI Economics",
     "title_norm": "postai economics"
-  },
-  "0a1b45559022b6cdaa25da75356c2e644b1fadb5691ae1c9cd48f966417b7083": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T15:36:14.431285+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI Companies Crack Down on the Coolest Thing People Were Doing with AI",
-    "title_norm": "ai companies crack down on the coolest thing people were doing with ai"
   },
   "0a21424a5bec0547d0aa1f165892239dd875836f5b0073fd6d55e2bef6a06afb": {
     "category": "research",
@@ -7270,14 +7246,6 @@
     "source": "Hacker News AI keyword",
     "title": "Opami Protect, a model that hides private data before an AI reads it",
     "title_norm": "opami protect a model that hides private data before an ai reads it"
-  },
-  "0f51b725b82de31c62caba6d62e472ba807fe428c00e2670d1ffef7b0b110088": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T15:36:14.431251+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Ask HN: Is misaligned AI less dangerous than AI controlled by a bad actor",
-    "title_norm": "ask hn is misaligned ai less dangerous than ai controlled by a bad actor"
   },
   "0f525672fc51aba072c31b5c4bef3d20195ef4a3d72b0ec8801b5f798d3f3459": {
     "category": "research",
@@ -24478,6 +24446,14 @@
     "source": "TechCrunch AI",
     "title": "Palmer Luckey warns AI-powered cyberattacks are outpacing defenses: \u2018It\u2019s time to start running\u2019",
     "title_norm": "palmer luckey warns aipowered cyberattacks are outpacing defenses its time to start running"
+  },
+  "32862f55b034ae5ab0ed6efe0ca1ead0d2dfa90d465a5ac7fd6080465a8caa35": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-10T15:38:22.243902+00:00",
+    "source": "The Verge AI",
+    "title": "Meet the man who designed Anthropic\u2019s wild corporate structure",
+    "title_norm": "meet the man who designed anthropics wild corporate structure"
   },
   "328701be57ddc19e3f4494965f5ea5304df099acc9b03b5c9572cbf877793447": {
     "category": "research",
@@ -96030,14 +96006,6 @@
     "title": "Show HN: Agent Buddies \u2013 Swappable animated characters for AI agents",
     "title_norm": "show hn agent buddies swappable animated characters for ai agents"
   },
-  "c94990b58d97cead9c464c5637c50e13d48904560d47cb9cd9ab84ae8ea50622": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T15:36:14.431304+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Maybe Be Careful: What games like RuneScape, Clocktower teach us about AI trust",
-    "title_norm": "maybe be careful what games like runescape clocktower teach us about ai trust"
-  },
   "c94cbf97a76fcc5c0b5de8b09d1379dc772a6864b9b7a089a9d47c6972646f13": {
     "category": "official_labs",
     "posted": false,
@@ -99005,6 +98973,14 @@
     "source": "Hacker News Frontpage",
     "title": "Drone Maps of Salvage Yards",
     "title_norm": "drone maps of salvage yards"
+  },
+  "cfa192dac0f252fe3815cdc3f90e805e593e67aceba4b2af22ce374aedbcf7ad": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T15:38:22.243830+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Phonon TTS now speaks 15 languages",
+    "title_norm": "phonon tts now speaks 15 languages"
   },
   "cfa274d9613269badabb09a105f3023726980ebfee06e5f72de0e73c668fa0d1": {
     "category": "research",
@@ -104533,14 +104509,6 @@
     "source": "Hugging Face Blog",
     "title": "SOTA OCR with Core ML and dots.ocr",
     "title_norm": "sota ocr with core ml and dotsocr"
-  },
-  "db84a34c6adc238d2c6c254923a56ccf3b20c29abfbfb479dc17ef426fd0230a": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T15:36:14.431322+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "adventists-ai/Sophon-Realtime-v1 \u00b7 Hugging Face",
-    "title_norm": "adventistsaisophonrealtimev1 hugging face"
   },
   "db88335d47b78956311dca47599e15d570ed65a55482508d6f2791563fa9d361": {
     "category": "research",
