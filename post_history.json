@@ -751,6 +751,14 @@
     "title": "Secure AI agents with hazmat suits, not self-defense classes",
     "title_norm": "secure ai agents with hazmat suits not selfdefense classes"
   },
+  "017bc2e4c51cb5d3b2f059eb8d9153b1aafb388965a9012dfd3584543915b3fb": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T21:12:51.473681+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Nethanyahu Ousted from Power",
+    "title_norm": "nethanyahu ousted from power"
+  },
   "018c0e048315c82d22debb8d11c27e93abeeba7f386c6ea456e6f8ac809bcb90": {
     "category": "research",
     "posted": false,
@@ -2454,14 +2462,6 @@
     "source": "OpenAI News",
     "title": "Join us for OpenAI\u2019s first developer conference on November 6 in San Francisco",
     "title_norm": "join us for openais first developer conference on november 6 in san francisco"
-  },
-  "05301dbd32e595761cb5f4460ca31a77604983224bc64fc7bc05ae6798c9cf64": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T21:10:42.316210+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Does Strata like projects trade accuracy for speed?",
-    "title_norm": "does strata like projects trade accuracy for speed"
   },
   "05386b1cc33d076bf0c28b89769e132a784e3fd386808f2984ade8b31e4f316d": {
     "category": "community_signal",
@@ -13999,14 +13999,6 @@
     "title": "Google is pushing OEMs against GrapheneOS and bootloader unlocking",
     "title_norm": "google is pushing oems against grapheneos and bootloader unlocking"
   },
-  "1dff38ef9c16ec973d59a36aaa282600451dadf1bf3e5b2b2dcec99b72d3c753": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T21:10:42.316180+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "In open-weight AI, America is the one playing catch-up",
-    "title_norm": "in openweight ai america is the one playing catchup"
-  },
   "1e04458e4f49abb1ad9e22753b29fe4ffbd7110681a82054598d4d2141dfed2d": {
     "category": "research",
     "posted": false,
@@ -18166,6 +18158,14 @@
     "source": "Hacker News AI keyword",
     "title": "AI Systems Engineering",
     "title_norm": "ai systems engineering"
+  },
+  "262bf506e3e1dae9622e476fb7031c3d2c8c25cde59e426baece687562b392ab": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T21:12:51.473564+00:00",
+    "source": "OpenAI News",
+    "title": "Additional privacy information for Australian users",
+    "title_norm": "additional privacy information for australian users"
   },
   "262cbb41f07a11d497326ee1d2be2a320dc407d07b787dc6f0713eeaa060c69c": {
     "category": "community_signal",
@@ -23791,6 +23791,14 @@
     "title": "Automatic Occupational Coding through Retrieval-Augmented Generation",
     "title_norm": "automatic occupational coding through retrievalaugmented generation"
   },
+  "3168bd75ffc47141ac013ae9dae00934c61ec1009a9172a30fa51e385d979eda": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T21:12:51.473713+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Horsemen of the Attention Economy Apocalypse Want You Hooked on Endless AI Slop",
+    "title_norm": "horsemen of the attention economy apocalypse want you hooked on endless ai slop"
+  },
   "31699ba3bf57a08cdbcf704919c3735af1609c96ed95344c9817c0fc0988d370": {
     "category": "community_signal",
     "posted": false,
@@ -24126,14 +24134,6 @@
     "source": "arXiv cs.AI",
     "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
     "title_norm": "zeta towards realtime agi in the frontier aaa game with zeroth embodied task agent"
-  },
-  "3202e55a3db84158e3faa57ceb06d8821bb6b5c12a03f583bb28bf17a9938116": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T21:10:42.315980+00:00",
-    "source": "OpenAI News",
-    "title": "Blue J\u2019s approach for scaling fast in complex, regulated domains",
-    "title_norm": "blue js approach for scaling fast in complex regulated domains"
   },
   "32052e34245212e98713b2e2c8e5b3d7fd47901ac8ea843130b1e01907a5a0ad": {
     "category": "research",
@@ -25590,14 +25590,6 @@
     "source": "arXiv cs.AI",
     "title": "Denoising Diffusion with Progressive Posterior Sampling",
     "title_norm": "denoising diffusion with progressive posterior sampling"
-  },
-  "351eb5c97057aee374161156c82892a4459465e0af7ddc8e8ca3ec8d4ff6fd2d": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T21:10:42.316195+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Tim O'Reilly \u2013 The New Knowledge Artifacts of the AI Economy",
-    "title_norm": "tim oreilly the new knowledge artifacts of the ai economy"
   },
   "352406c8438924d9b53f35bd2b2e9329cf04b013ca6e09a128458dca0d237bbf": {
     "category": "official_labs",
@@ -28543,14 +28535,6 @@
     "title": "Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock",
     "title_norm": "introducing the stateful runtime environment for agents in amazon bedrock"
   },
-  "3b53bf6090ab9868ec4d537392370a44237352182f157d7fbf6dbb11f5afeda3": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-10T21:10:42.316137+00:00",
-    "source": "TechCrunch AI",
-    "title": "OpenAI Acquires Odessia, travel startup created by Sonder founder",
-    "title_norm": "openai acquires odessia travel startup created by sonder founder"
-  },
   "3b5a2a6a27ab5490f80a687648b2065a68ce67e05adc25593f1750ad9e5136e3": {
     "category": "official_labs",
     "posted": false,
@@ -30582,6 +30566,14 @@
     "source": "Hacker News AI keyword",
     "title": "AXI Framework: The Cure for the Cost Crisis in AI",
     "title_norm": "axi framework the cure for the cost crisis in ai"
+  },
+  "4009cd96dd72937025034d39b617c46eaeb7f660099f62532cbcb24464ecd96f": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T21:12:51.473637+00:00",
+    "source": "OpenAI News",
+    "title": "Reconstructing molecular structures with AI",
+    "title_norm": "reconstructing molecular structures with ai"
   },
   "400c8653c5003f6b1cdadcaab1332ff4fdb0e19ccf8a04ce74b6f321c3d8454a": {
     "category": "community_signal",
@@ -48263,6 +48255,14 @@
     "title": "PhysLoop: Harnessing LLMs' Physics Awareness for Self-Improving Video Generation Models",
     "title_norm": "physloop harnessing llms physics awareness for selfimproving video generation models"
   },
+  "64f2a83b6da9abbf611721a8378b8f277a0c5138893caec9755b290113ccc4f8": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T21:12:51.473665+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Bring Back Netbooks Please",
+    "title_norm": "bring back netbooks please"
+  },
   "64f6f2a31dfccc61fc43e3f4ed31d73a1be24037f6a012744b75a97bf00e9d88": {
     "category": "official_labs",
     "posted": false,
@@ -63359,14 +63359,6 @@
     "title": "\"Prosaic AI alignment\": 10 years later",
     "title_norm": "prosaic ai alignment 10 years later"
   },
-  "84d16901341528e860b520a9a618cdea104526d11eae4b4486c75ae7ec0e6943": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T21:10:42.316090+00:00",
-    "source": "OpenAI News",
-    "title": "New in ChatGPT for Business: March 2025",
-    "title_norm": "new in chatgpt for business march 2025"
-  },
   "84d1ef091ee37f773c86e77389c06c37a8e0037dd82faef7e34bfc9f1e94f64b": {
     "category": "research",
     "posted": false,
@@ -74847,14 +74839,6 @@
     "title": "C# NATS: C# AI and distributed computing",
     "title_norm": "c nats c ai and distributed computing"
   },
-  "9d0f08594276bc74e4f52a6d6a8ac66e6b8a36b318497c60c4306d993fe61eab": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T21:10:42.316052+00:00",
-    "source": "OpenAI News",
-    "title": "New in ChatGPT for Business: April 2025",
-    "title_norm": "new in chatgpt for business april 2025"
-  },
   "9d12a074e7540670cd097aa5c1df101f729e34dee9a2b656d225846e47ca90f5": {
     "category": "research",
     "posted": false,
@@ -76179,7 +76163,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-10-20"
+    "last_slot": "2026-12-10-22"
   },
   "_queue": [],
   "a00100ca2b78e7c7b8e696ef9b200e1e752b777ba26012e3020aad5c0153ca46": {
@@ -82901,14 +82885,6 @@
     "source": "Hacker News AI keyword",
     "title": "Fraud Arena, a benchmark for AI on financial fraud",
     "title_norm": "fraud arena a benchmark for ai on financial fraud"
-  },
-  "ae543fdc68f7cb2628d45a55c199eeb47a35ef107aee7762fe758549590216b8": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-10T21:10:42.316157+00:00",
-    "source": "TechCrunch AI",
-    "title": "OpenAI, Anthropic face new oversight as New York\u2019s AI safety law takes effect",
-    "title_norm": "openai anthropic face new oversight as new yorks ai safety law takes effect"
   },
   "ae57f3e72e10b89d393ed8197da4209ff4b60bc53d96332d078f48e9ffc63777": {
     "category": "research",
@@ -106094,14 +106070,6 @@
     "title": "Creativity and Hallucinations Share Mechanisms in LLMs",
     "title_norm": "creativity and hallucinations share mechanisms in llms"
   },
-  "df3375b05c339b06718f4fa2e11a6579babc1737227f8e419d6a8ae665d77c33": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T21:10:42.316115+00:00",
-    "source": "OpenAI News",
-    "title": "Using GPT-4 to deliver a new customer service standard",
-    "title_norm": "using gpt4 to deliver a new customer service standard"
-  },
   "df35ddb6b90de5c2f640dd79092dcb3dfd61add6c06b35120eeee3ea16449669": {
     "category": "research",
     "posted": false,
@@ -110573,6 +110541,14 @@
     "source": "Hacker News AI keyword",
     "title": "Are all of these outages a coincidence \u2013 or a glimpse of our AI future?",
     "title_norm": "are all of these outages a coincidence or a glimpse of our ai future"
+  },
+  "e8e04eaf96d9e222322c77ec9d7ac2ae6c7f1e5aa42de7b4ae46066830f47a8a": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T21:12:51.473695+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Let AI intro you to ppl going to the same Luma events",
+    "title_norm": "show hn let ai intro you to ppl going to the same luma events"
   },
   "e8e47e42b67ce836355c2cb10622d2224521549a5eea32db8fe0af92d6327733": {
     "category": "research",
