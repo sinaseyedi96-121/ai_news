@@ -927,6 +927,14 @@
     "title": "Meet the winners of our first-ever LlamaCon Hackathon",
     "title_norm": "meet the winners of our firstever llamacon hackathon"
   },
+  "01f30fd1ba60d71269c022d0fa9bb6b90ca0e05784ff3cb25c059a6ed2af6615": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868335+00:00",
+    "source": "OpenAI News",
+    "title": "Inside GPT-5 for Work",
+    "title_norm": "inside gpt5 for work"
+  },
   "01fe33361f385404d4fb699f032234ebfa0eece2c8e3faf85d46f96639e7529e": {
     "category": "community_signal",
     "posted": false,
@@ -1446,6 +1454,14 @@
     "source": "arXiv cs.CL",
     "title": "Safe Inference-Time Alignment via Lagrangian Reward Augmentation",
     "title_norm": "safe inferencetime alignment via lagrangian reward augmentation"
+  },
+  "02e9abf47eaf3fa01f98fe0d8703230a8e6faa4dd4f2fb401bd0d8381c4ff554": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868069+00:00",
+    "source": "OpenAI News",
+    "title": "CodeRabbit scales agentic software development and ships 20x more",
+    "title_norm": "coderabbit scales agentic software development and ships 20x more"
   },
   "0303ada4a529724d5db5684a1871b62296da20bb460b622161148543b46e57e1": {
     "category": "community_signal",
@@ -3367,14 +3383,6 @@
     "title": "QuickManga AI Manga Translator",
     "title_norm": "quickmanga ai manga translator"
   },
-  "075fed980e67c694db46cedaac3bb03714e2e805b3a4b8d5ecbdb92fb4704bd4": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.010793+00:00",
-    "source": "Hugging Face Blog",
-    "title": "Rebuilding AUTOMATIC1111 with Gradio Workflow",
-    "title_norm": "rebuilding automatic1111 with gradio workflow"
-  },
   "0765deb144589280c16b6c389f4ff0fb7d519b5edcb7c4cad6d5247ca7a27572": {
     "category": "official_labs",
     "posted": false,
@@ -3663,14 +3671,6 @@
     "title": "Show HN: Open-source ESP32 desk body for a local AI assistant",
     "title_norm": "show hn opensource esp32 desk body for a local ai assistant"
   },
-  "07f683ca61fcbcaa8a822ec74b447d53d61fba61d743b9b754ca19ae070b9bd0": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.011454+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Australian Finetunes",
-    "title_norm": "australian finetunes"
-  },
   "07f6ca2e5f24cc79a442875ada62a42a42d7ce64a6dde298c018e3e80edc468d": {
     "category": "community_signal",
     "posted": false,
@@ -3766,14 +3766,6 @@
     "source": "arXiv cs.AI",
     "title": "Text-to-CAD Evaluation with CADTests",
     "title_norm": "texttocad evaluation with cadtests"
-  },
-  "081601c279be28d3ef5aa58c1540b9bc9f0ea3d8209b55f9f8aeb4a2083ecf36": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.010656+00:00",
-    "source": "OpenAI News",
-    "title": "Expanding Daybreak as the Cyber Defense Window Narrows",
-    "title_norm": "expanding daybreak as the cyber defense window narrows"
   },
   "081de994540a84f5bf34acab4c57843deda9865576ff23ad283a24f24d350d57": {
     "category": "research",
@@ -3942,6 +3934,14 @@
     "source": "Hacker News AI keyword",
     "title": "Understanding and Building an AI Agent",
     "title_norm": "understanding and building an ai agent"
+  },
+  "086eb057df4745d84c70fdf06fc1eda0d843f1f754a3095f4132695406a1ead9": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868352+00:00",
+    "source": "OpenAI News",
+    "title": "Using Codex across the software development lifecycle",
+    "title_norm": "using codex across the software development lifecycle"
   },
   "087387dbcb427fbcaeda12465fe92a8f56705b3bad5adf3ea9b27594827da19f": {
     "category": "official_labs",
@@ -5070,14 +5070,6 @@
     "source": "The Verge AI",
     "title": "Claude\u2019s Duet agent is a little neurotic and surprisingly helpful",
     "title_norm": "claudes duet agent is a little neurotic and surprisingly helpful"
-  },
-  "0acd63d06b18fcc33f72a5857c8af17a017844201feac38b9839adf74cc579d7": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.011056+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Qwen3.8-Flash-Next: Have you tried swapping the ngrams as per their latest version?",
-    "title_norm": "qwen38flashnext have you tried swapping the ngrams as per their latest version"
   },
   "0ad2cbec059a5002a1421438092b3320c2c1f7c7c90c15737a191ae71de16b85": {
     "category": "official_labs",
@@ -6623,14 +6615,6 @@
     "title": "Show HN: AI News Agg \u2013 Know what's trending in AI news",
     "title_norm": "show hn ai news agg know whats trending in ai news"
   },
-  "0e82d8998833621ad9c9d4a868b3fa853ac8b7bff6ddfee6c0a999eed463befc": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.010726+00:00",
-    "source": "OpenAI News",
-    "title": "Virgin Atlantic sharpens customer journeys with ChatGPT Work",
-    "title_norm": "virgin atlantic sharpens customer journeys with chatgpt work"
-  },
   "0e849b5d4259167af2af79862c2384da95e381eed70ea34f5d6c4c88fb64323b": {
     "category": "community_signal",
     "posted": false,
@@ -6926,14 +6910,6 @@
     "source": "arXiv cs.AI",
     "title": "FaceRiff: Data-Efficient Unified Text-to-3D Face Asset Synthesis via Geometric Conditioning",
     "title_norm": "faceriff dataefficient unified textto3d face asset synthesis via geometric conditioning"
-  },
-  "0f192bba36f64bb6ee3d0329ba71c795e80a590bce284e58dd1b089b1731c81d": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-10T07:36:36.601284+00:00",
-    "source": "TechCrunch AI",
-    "title": "Otter AI can now follow conversations across 30+ languages",
-    "title_norm": "otter ai can now follow conversations across 30 languages"
   },
   "0f22e8b6ca2ae4aefc5911a3cac9086d9377c1971f648767cf309b2c7921ba60": {
     "category": "community_signal",
@@ -7271,6 +7247,14 @@
     "title": "Rox goes \u201call in\u201d on OpenAI",
     "title_norm": "rox goes all in on openai"
   },
+  "0feb5f006066733fcb17143d4a643eee05fe1473a536572c3d5b63f64a79ba94": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868741+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
+    "title_norm": "macos golden gate appears to send analytics despite share mac analytics disabled"
+  },
   "0ff2a2fccf062eff2bb172b72063ee7784cbc53d2c46ab1a4b0badec5f71f61d": {
     "category": "research",
     "posted": false,
@@ -7494,6 +7478,14 @@
     "source": "TechCrunch AI",
     "title": "Google joins the tech outage trend by announcing it\u2019s not having one",
     "title_norm": "google joins the tech outage trend by announcing its not having one"
+  },
+  "10495d0e64701fb311783fce996be7b59568d15cd9c20695db7b1aa8140f8ccf": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868369+00:00",
+    "source": "OpenAI News",
+    "title": "How OpenAI uses ChatGPT Atlas at work",
+    "title_norm": "how openai uses chatgpt atlas at work"
   },
   "10533d6e2e65c2267f7324f13b83e01307eabb4abd47e415b954facbd5314d1a": {
     "category": "community_signal",
@@ -7878,6 +7870,14 @@
     "source": "TechCrunch AI",
     "title": "New AI-driven chemistry discovery points the way to \u2018alien science\u2019",
     "title_norm": "new aidriven chemistry discovery points the way to alien science"
+  },
+  "10fe9d0c673254a4bd77f93f7d0e7d0737d110e7550478b9e9572a3b82967282": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868567+00:00",
+    "source": "OpenAI News",
+    "title": "Writing with canvas in ChatGPT",
+    "title_norm": "writing with canvas in chatgpt"
   },
   "110c2ac90f91f7bbc4e2d5d1eb1b9c596142c11f9470b506dc5e5f690ef0b79e": {
     "category": "research",
@@ -13487,6 +13487,14 @@
     "title": "Securing Multi-Agent Systems by Design",
     "title_norm": "securing multiagent systems by design"
   },
+  "1dcbe1dc4097af7ed488b9e772a0481032a4d40bf01d2b9ee8b75a317203d40d": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868630+00:00",
+    "source": "OpenAI News",
+    "title": "Solving complex problems with OpenAI o1 models",
+    "title_norm": "solving complex problems with openai o1 models"
+  },
   "1dcdc41633964ccb39b6dd3bc87731996bb61f33358829f0097f2652d4a9da92": {
     "category": "research",
     "posted": false,
@@ -16455,14 +16463,6 @@
     "title": "Run a Chatgpt-like Chatbot on a Single GPU with ROCm",
     "title_norm": "run a chatgptlike chatbot on a single gpu with rocm"
   },
-  "23bd1c39fda6e306d09728a37f7db40c1efb3e65dc486ab22baa4cfe3187a3fb": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.010891+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Is ArtificialAnalysis biased against open weight models?",
-    "title_norm": "is artificialanalysis biased against open weight models"
-  },
   "23bddd3db1c6feac5bd087ed20a1ae9509405dffc53fdc7f7666a7221e07a0fa": {
     "category": "community_signal",
     "posted": false,
@@ -17503,6 +17503,14 @@
     "title": "AI watermarks arn't for us to protect, it for those corporation",
     "title_norm": "ai watermarks arnt for us to protect it for those corporation"
   },
+  "25b33fecf05b4e543a47c0cc1240b7d396d1ac3592d002f41f33874bb559b1e7": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868518+00:00",
+    "source": "OpenAI News",
+    "title": "Market research with ChatGPT",
+    "title_norm": "market research with chatgpt"
+  },
   "25b5dfac7e31c25d67e96ff5b3801d19b8697f98a9b5ef1a4b06895daed6a528": {
     "category": "community_signal",
     "posted": false,
@@ -17718,14 +17726,6 @@
     "source": "Hacker News AI keyword",
     "title": "AI Systems Engineering",
     "title_norm": "ai systems engineering"
-  },
-  "2622a6b5538404d6d61911c2b7988550e3cbf76185039fd1f9b61ac84f21d2cf": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.011473+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Dialectic, Requirements, and Verifiable tests will drastically increase your model's code output quality",
-    "title_norm": "dialectic requirements and verifiable tests will drastically increase your models code output quality"
   },
   "262cbb41f07a11d497326ee1d2be2a320dc407d07b787dc6f0713eeaa060c69c": {
     "category": "community_signal",
@@ -18639,14 +18639,6 @@
     "title": "Show HN: CheyX \u2013 six AI models answer the same question and grade each other",
     "title_norm": "show hn cheyx six ai models answer the same question and grade each other"
   },
-  "2829e9620c2eccaf2c92e6576fc42ca668e96bee3add8d68d42a71e010e319dd": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.011109+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "How to mess around with neurons... a short guide",
-    "title_norm": "how to mess around with neurons a short guide"
-  },
   "282df205597a8a736fd0747016d47bdb637c885cfca072ab63a5b7caab6cbccc": {
     "category": "community_signal",
     "posted": false,
@@ -19359,14 +19351,6 @@
     "title": "Linux sandboxes from S3. 93-99% cheaper than always on for AI Agents.",
     "title_norm": "linux sandboxes from s3 9399 cheaper than always on for ai agents"
   },
-  "29b0e61ec6cd1ed38342bd3f0d233e41901ac8706bcd8411d89efe21c8f9b7d6": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.010620+00:00",
-    "source": "OpenAI News",
-    "title": "Putting frontier cyber models in more trusted hands",
-    "title_norm": "putting frontier cyber models in more trusted hands"
-  },
   "29b339756c33fac1d683782af68e166840742bdbd1a40519cc7a9d43101959d0": {
     "category": "research",
     "posted": false,
@@ -19726,14 +19710,6 @@
     "source": "Hacker News AI keyword",
     "title": "Show HN: Fewer AI tokens. Better context. No silent information loss",
     "title_norm": "show hn fewer ai tokens better context no silent information loss"
-  },
-  "2a5c0cad5d8b2f9d8e4a65a1f9a6b8a448a2a46b92e808a3d233f6af6db02405": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.010761+00:00",
-    "source": "OpenAI News",
-    "title": "Premium seats are coming to ChatGPT Business",
-    "title_norm": "premium seats are coming to chatgpt business"
   },
   "2a5ea62a6f879d4bc02edde7c674dabfabdab06ddf650ff5a37a70bff2b2b3bc": {
     "category": "research",
@@ -21535,6 +21511,14 @@
     "title": "Recoverable but Unused: Cross-Script Jailbreaks Are a Failure to Act on Meaning the Model Can Recover",
     "title_norm": "recoverable but unused crossscript jailbreaks are a failure to act on meaning the model can recover"
   },
+  "2e34e84f0999c607fcd026638ba274edf1639ff07c6ab06d851f57d1a6442eba": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868103+00:00",
+    "source": "OpenAI News",
+    "title": "Kuken Industries searches 70 years of drawings in minutes",
+    "title_norm": "kuken industries searches 70 years of drawings in minutes"
+  },
   "2e353e5b3ff103e5a630bf2089b52770c7c7dd0b3b6924478205b632736c17a6": {
     "category": "community_signal",
     "posted": false,
@@ -23327,6 +23311,14 @@
     "title": "OpenAI mcpfs: MCP Filesystem Tools",
     "title_norm": "openai mcpfs mcp filesystem tools"
   },
+  "31ac460c075a1fd1fc149ced479d08891c2dbe2e41853c0775b0baedbe49b8e5": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868418+00:00",
+    "source": "OpenAI News",
+    "title": "Personalize ChatGPT with custom instructions",
+    "title_norm": "personalize chatgpt with custom instructions"
+  },
   "31ac987cf9c0adae1a3ad872018078378abdc2352dbf3335143aa9dc5b309111": {
     "category": "community_signal",
     "posted": false,
@@ -24046,14 +24038,6 @@
     "source": "Cohere Blog (unofficial)",
     "title": "A comprehensive guide to reinforcement learning",
     "title_norm": "a comprehensive guide to reinforcement learning"
-  },
-  "333ccaae81484d3a4e17f3d07427086a4f15c586f13019420a43c3e347dda8d9": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.010506+00:00",
-    "source": "OpenAI News",
-    "title": "GPT-6 Astra: The next generation in intelligence for work",
-    "title_norm": "gpt6 astra the next generation in intelligence for work"
   },
   "3342c0c5fcf44a74abecbdb7567b5e7ce8bbcb73efb27856b721ce79cf42bd65": {
     "category": "community_signal",
@@ -28535,6 +28519,14 @@
     "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
     "title_norm": "how meta uses ai agents to scale ml innovations across ads ranking models"
   },
+  "3d196224ab27a2df369cbcf0994d8b85125e1e44f774a26b897579f4f210801c": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868240+00:00",
+    "source": "OpenAI News",
+    "title": "OpenAI\u2019s letter to Governor Abbott on responsible AI infrastructure in Texas",
+    "title_norm": "openais letter to governor abbott on responsible ai infrastructure in texas"
+  },
   "3d1b6a15121f3d6c39c5c97bae50520599cdcfaed594d84751766b46be921f49": {
     "category": "community_signal",
     "posted": false,
@@ -29182,6 +29174,14 @@
     "source": "arXiv cs.AI",
     "title": "EmoRSS: Mitigating Emotion-Induced Over-Refusal in Large Language Models",
     "title_norm": "emorss mitigating emotioninduced overrefusal in large language models"
+  },
+  "3eb3e9557eb7038ef8ad3df076aa5e92d0cbd3c59ac0c798d17083acd964491d": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868170+00:00",
+    "source": "OpenAI News",
+    "title": "Paul Christiano joins OpenAI Foundation Board",
+    "title_norm": "paul christiano joins openai foundation board"
   },
   "3eb42e37997e0e5e2c9b9d3f1625a89a8a8c9cf431e5833c70377e12b477e4bf": {
     "category": "community_signal",
@@ -30334,14 +30334,6 @@
     "source": "OpenAI News",
     "title": "OpenAI\u2019s letter to Governor Newsom on harmonized regulation",
     "title_norm": "openais letter to governor newsom on harmonized regulation"
-  },
-  "414ae9ca17c98144dd3c914498bcca61f63fcad53680ae2e054cd13385a336a1": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.011162+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Omni Voice is the fastest and best voice clone TTS out there. I've tested them all.",
-    "title_norm": "omni voice is the fastest and best voice clone tts out there ive tested them all"
   },
   "414c5417ac2def338b7764c92b96f19364869a1962dd868dfb6a253e74912e68": {
     "category": "research",
@@ -32591,6 +32583,14 @@
     "title": "Antelog \u2013 stops AI coding agents from running dangerous commands",
     "title_norm": "antelog stops ai coding agents from running dangerous commands"
   },
+  "466447842229de9e16d10dbd481375b0acbbd0c1f7a3d65c66880e63f72a9153": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868502+00:00",
+    "source": "OpenAI News",
+    "title": "Prototyping with canvas in ChatGPT",
+    "title_norm": "prototyping with canvas in chatgpt"
+  },
   "466a2e279786d3d27f43784cece5aad765675804279f5746ca604f3510b0a86a": {
     "category": "community_signal",
     "posted": false,
@@ -33407,14 +33407,6 @@
     "title": "Show HN: Nvidia Nemotron 3 Diarization on Apple Core AI (Open Source)",
     "title_norm": "show hn nvidia nemotron 3 diarization on apple core ai open source"
   },
-  "485bd5b24a1b0e984382d173ef7c0a4ed68c80330aeab406d4e045b2f80bc797": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.011273+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "I made a 400M model for NPC judgement calls in games (Apache-2.0, ~0.1s on a 3060 Ti)",
-    "title_norm": "i made a 400m model for npc judgement calls in games apache20 01s on a 3060 ti"
-  },
   "485d769b2c614227a1d142a7f2964861e90e023f6f31a35e02c9f3df5333353e": {
     "category": "community_signal",
     "posted": false,
@@ -34102,6 +34094,14 @@
     "source": "Hacker News Frontpage",
     "title": "Who in Washington owns and trades Nvidia stock",
     "title_norm": "who in washington owns and trades nvidia stock"
+  },
+  "49dac87288ed5897cd4b7afd808ef3ef47c4333390007cea88c9577069a76e39": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868756+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+    "title_norm": "simplefold2 efficient biomolecular cofolding with transformers"
   },
   "49dad86ebcb24aae187e32c75390a032d744891c1fbd5488fd7dbd74a945bb20": {
     "category": "community_signal",
@@ -36967,6 +36967,14 @@
     "title": "M Science \u2013 AI-Ready Market Intelligence",
     "title_norm": "m science aiready market intelligence"
   },
+  "503e9c2326e78f3e54698b505fc7f3dd73547fa559154576a0082b0cd2cdb79c": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868190+00:00",
+    "source": "OpenAI News",
+    "title": "How GPT-5.6 Sol helps run quantum computing experiments",
+    "title_norm": "how gpt56 sol helps run quantum computing experiments"
+  },
   "5040769c64f443f782701bf6d92ff89bb349beb60b54ddd758a1fdeb36980ced": {
     "category": "community_signal",
     "posted": false,
@@ -38462,14 +38470,6 @@
     "source": "arXiv cs.AI",
     "title": "Computing Weighted Set Covers with Heterogeneous Stochastic Oracles: Deadline-Constrained Token Complexity",
     "title_norm": "computing weighted set covers with heterogeneous stochastic oracles deadlineconstrained token complexity"
-  },
-  "5367cc95a8fd98172eb15540985f3472c41b6f393d6d65c9bf889b4f9238cbc1": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.010579+00:00",
-    "source": "OpenAI News",
-    "title": "What building an AI-native finance function taught me",
-    "title_norm": "what building an ainative finance function taught me"
   },
   "5368e2b9e672dbbc3582049a3f7f6b8f31e742cc9fa0eb28a204dbba598dd9fb": {
     "category": "research",
@@ -40223,14 +40223,6 @@
     "title": "vSV-ViT: Variable-size SuperVertex Vision Transformer for Cortical Surface Learning in Alzheimer's Disease",
     "title_norm": "vsvvit variablesize supervertex vision transformer for cortical surface learning in alzheimers disease"
   },
-  "56e9c0488e1f24f2ab9d0743587d23c2f80edc4ec6c8b94a72bbf55cce72a1c0": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.011398+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Audio embeddings inference in C++/GGML with clap.cpp",
-    "title_norm": "audio embeddings inference in cggml with clapcpp"
-  },
   "56ecd1765267312aa42ab5327eb995c3a9d510b5c0f1c2a8eb185fe7811470c7": {
     "category": "community_signal",
     "posted": false,
@@ -41070,14 +41062,6 @@
     "source": "Hacker News Frontpage",
     "title": "OverTheWire War Games",
     "title_norm": "overthewire war games"
-  },
-  "5890b1cfd4cc38aa3885e02e9fc3010d881da63d5d8b82ee82ae0ed7c4531d58": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.010825+00:00",
-    "source": "Hugging Face Blog",
-    "title": "Build Low-Latency Multilingual Voice Agents: Open Weights & Full Deployment Control with NVIDIA Magpie TTS",
-    "title_norm": "build lowlatency multilingual voice agents open weights full deployment control with nvidia magpie tts"
   },
   "58915181f77d67d9589c9b70e112c951b5c8dc28c950754af6711320d656bd9e": {
     "category": "community_signal",
@@ -43679,6 +43663,14 @@
     "title": "Quad9 Is Leaving France: Why DNS Resolvers Are the Wrong Place to Fight Piracy",
     "title_norm": "quad9 is leaving france why dns resolvers are the wrong place to fight piracy"
   },
+  "5e08b55168f5b9e06d9215f31eaa88ecaa08523e1f37dc793995beb6eaf0fa3f": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868451+00:00",
+    "source": "OpenAI News",
+    "title": "Create on-brand visuals with image generation",
+    "title_norm": "create onbrand visuals with image generation"
+  },
   "5e0df4537ab280597caa22bcf3af442f7f827380aa81421a6c0cbc9375f096ab": {
     "category": "research",
     "posted": false,
@@ -44334,14 +44326,6 @@
     "source": "Hacker News Frontpage",
     "title": "DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy",
     "title_norm": "doordash reduced llm search costs by 98 without losing accuracy"
-  },
-  "5f8b7f84e6096cc9e6482d2efa2c397ea09f794607c020d552a556656403fe64": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.011246+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "ConceptCountry/qwen-concept-27b \u00b7 Hugging Face",
-    "title_norm": "conceptcountryqwenconcept27b hugging face"
   },
   "5f8c65472f86a28bde360d9a77a57c1d5128be154b331043e3adab42b8b94bf7": {
     "category": "research",
@@ -46727,14 +46711,6 @@
     "title": "Introducing OpenAI o3 and o4-mini",
     "title_norm": "introducing openai o3 and o4mini"
   },
-  "6476741ad7bd8e8e5ea0fb928bdcb77743ddeeb67c37e2872fd06e087ad2deef": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.010691+00:00",
-    "source": "OpenAI News",
-    "title": "How Zapier transformed core marketing processes with ChatGPT Work",
-    "title_norm": "how zapier transformed core marketing processes with chatgpt work"
-  },
   "647a4f1948ddd8020293d7c040d5b2137305c7b2d341877b03cae374689ddc0f": {
     "category": "research",
     "posted": false,
@@ -48678,6 +48654,14 @@
     "source": "Hacker News Frontpage",
     "title": "Farewell",
     "title_norm": "farewell"
+  },
+  "6883843c228001e0fc629cadc9f011c37c6aa02f6092be10305c3ba82ee77508": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868434+00:00",
+    "source": "OpenAI News",
+    "title": "Collaborate and write with GPT-4o",
+    "title_norm": "collaborate and write with gpt4o"
   },
   "688ff8204c1e7b4c7b4843751a0b8bed7feb6fc939c0f0c3d7ddb1290afe9d9f": {
     "category": "research",
@@ -53655,14 +53639,6 @@
     "title": "Learning Reusable Actions from Demonstrations via Sparse Coding",
     "title_norm": "learning reusable actions from demonstrations via sparse coding"
   },
-  "733763a71073d205f75fd8c1af0a5959d8ef33afa2e32f222663a54ff749ae57": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.011337+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "CUDA+ROCm dual-backends LLM inference for mixed-vendor GPUs (up to 48% faster)",
-    "title_norm": "cudarocm dualbackends llm inference for mixedvendor gpus up to 48 faster"
-  },
   "7339e10bcdac8587fe3c6b85bcc298813041e0787be2490cc2014f7a52f1bcad": {
     "category": "official_labs",
     "posted": false,
@@ -54215,14 +54191,6 @@
     "title": "Gaia2 and ARE: Empowering the community to study agents",
     "title_norm": "gaia2 and are empowering the community to study agents"
   },
-  "745b0d08761121f5d769976f77b9da5ec3c7e638fd4b65332fdab4d42b33819b": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.010966+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Same prompt, DeepSeek V4.1 Flash vs Qwen 3.8 FN: 94 tok/s vs 350 tok/s",
-    "title_norm": "same prompt deepseek v41 flash vs qwen 38 fn 94 toks vs 350 toks"
-  },
   "745b6788e4902e6e036ab6fa510c74698ed3d8d063c7a7ccca8bbde9a614718b": {
     "category": "community_signal",
     "posted": false,
@@ -54742,6 +54710,14 @@
     "source": "arXiv cs.AI",
     "title": "Say Less, Hallucinate Less? Diagnosing and Restoring Object Coverage in Preference-Optimized Vision-Language Models",
     "title_norm": "say less hallucinate less diagnosing and restoring object coverage in preferenceoptimized visionlanguage models"
+  },
+  "75b8249853afbebac0c779d15ac77fcac8777250ae1962dac70fd22159ea8ffe": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868468+00:00",
+    "source": "OpenAI News",
+    "title": "Automate complex workflows with OpenAI o3",
+    "title_norm": "automate complex workflows with openai o3"
   },
   "75b8dbd1e569b3d48a5271775a7560bde9a3ebbf21456914aa2418443426990a": {
     "category": "community_signal",
@@ -56583,6 +56559,14 @@
     "title": "Between Safe Boundaries: Exploiting Temporal Consistency for Jailbreaking Text-To-Video Generation Models",
     "title_norm": "between safe boundaries exploiting temporal consistency for jailbreaking texttovideo generation models"
   },
+  "799c58d6b4cf518b7be01909d03175e3d08ef7be6aedac94240d1ece759d144c": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868386+00:00",
+    "source": "OpenAI News",
+    "title": "GPT-5: Our best model for work",
+    "title_norm": "gpt5 our best model for work"
+  },
   "79a0c5e1fde210494f4fcf544d86bda45f2cf6bae9bbbabcc4ff66119e6078c2": {
     "category": "research",
     "posted": false,
@@ -57767,14 +57751,6 @@
     "title": "EMO: A Closed-Loop Test-Time Computation Framework via Alternating Context Optimization and Logits Steering",
     "title_norm": "emo a closedloop testtime computation framework via alternating context optimization and logits steering"
   },
-  "7bfe8065675893c6cd3c05d2d9444f7643729ce340cc8d0298c1e55126b0e9ec": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.011086+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Qwen 3.8 FN getting stressed from messing up",
-    "title_norm": "qwen 38 fn getting stressed from messing up"
-  },
   "7c1076c2aa096bdea8247769916876818674de4badc3819c94966d724554da73": {
     "category": "tech_news",
     "posted": false,
@@ -58806,14 +58782,6 @@
     "source": "OpenAI News",
     "title": "Introducing ChatGPT Go, now available worldwide",
     "title_norm": "introducing chatgpt go now available worldwide"
-  },
-  "7e9572136b261aab4e38e8f28106af729104c4af641a00bee662ee89f7e08d3d": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.010941+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "More interesting and unusual Qwen3.5-4B neurons",
-    "title_norm": "more interesting and unusual qwen354b neurons"
   },
   "7e9681611ae93467f99d1d3a6ec877841deddd5e69036ef45708b1e357af7e8a": {
     "category": "community_signal",
@@ -59999,6 +59967,14 @@
     "title": "Praxis AI \u2013 an AI gateway. Composable by design",
     "title_norm": "praxis ai an ai gateway composable by design"
   },
+  "815edfe6383208a72cfe7f7d043ea0afc2543b1ffb0ccb04372202c8f4eb8186": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868687+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Making Knowledge Distillation Cheap Enough to Run at Scale",
+    "title_norm": "making knowledge distillation cheap enough to run at scale"
+  },
   "8160f380f7b9c14b30200624f57923c0c1e28d5cadaf1006b042a179d0a9d069": {
     "category": "research",
     "posted": false,
@@ -60142,6 +60118,14 @@
     "source": "arXiv cs.CL",
     "title": "Same Intent, Different Actions: Request Framing as a Safety Variable in LLM Agents",
     "title_norm": "same intent different actions request framing as a safety variable in llm agents"
+  },
+  "81cd30ad3d84d73eb384045931be4ff4bb3553f074cfcffc738fa4199231f604": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868299+00:00",
+    "source": "OpenAI News",
+    "title": "A Practical Guide to Building AI Agents",
+    "title_norm": "a practical guide to building ai agents"
   },
   "81ce0296a76805368b8395132406acc9f15426711af821d61837161f6ef8cc0b": {
     "category": "research",
@@ -60686,6 +60670,14 @@
     "source": "Hacker News AI keyword",
     "title": "Big Tech Sets New AI 'Principles' with King Charles III",
     "title_norm": "big tech sets new ai principles with king charles iii"
+  },
+  "82f91c53d861c9ac0ac64e19090b06d3f2a949514f34ce69798ba07a83f1dd6d": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868484+00:00",
+    "source": "OpenAI News",
+    "title": "Connect internal knowledge from Google Drive",
+    "title_norm": "connect internal knowledge from google drive"
   },
   "82fbac2835ddfd17f87d7b456d7e042bbfa2892b15ca7fec0fbb9ea9de7de95b": {
     "category": "community_signal",
@@ -61238,14 +61230,6 @@
     "source": "Hacker News AI keyword",
     "title": "Show HN: LGTM \u2013 A Reigns-style swipe game about surviving your AI coworker",
     "title_norm": "show hn lgtm a reignsstyle swipe game about surviving your ai coworker"
-  },
-  "840879697c3b4553ce57d3ba3199c0168c865e97acf93fe5d0abd787e5c49969": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.011423+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "I fine-tuned a 2B decision model to play Doom on my Mac in 43 minutes (open source, MLX)",
-    "title_norm": "i finetuned a 2b decision model to play doom on my mac in 43 minutes open source mlx"
   },
   "840e28a9853523a9873c6e5710fc473e5f3c241336f963dd90085ad8cb361092": {
     "category": "official_labs",
@@ -62446,14 +62430,6 @@
     "source": "Hacker News AI keyword",
     "title": "AI data centers are paying up to 20x more than homebuilders for land",
     "title_norm": "ai data centers are paying up to 20x more than homebuilders for land"
-  },
-  "86708699833d3a97966600b802e469ca582767ce90cf5e85b1122261eddb89ec": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.010865+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Muse Ember: Our smallest, most efficient model",
-    "title_norm": "muse ember our smallest most efficient model"
   },
   "86755d771a8b97b2cbea7030b14e710b2a074acc41e4627f588adb4e479c4be1": {
     "category": "community_signal",
@@ -69223,6 +69199,14 @@
     "title": "Beyond Prompt Heuristics: Assessing Child Safety Alignment in LLMs",
     "title_norm": "beyond prompt heuristics assessing child safety alignment in llms"
   },
+  "952d2516af2e905436adea3bc1ec3df5f6a7559eef98c6b3c275da646bdd61ac": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868024+00:00",
+    "source": "OpenAI News",
+    "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+    "title_norm": "control room a central system to track and stop model workloads across our research infrastructure"
+  },
   "9532f5a41d744fe708eb5718891a1ae3ccfb97fd7f8ac199c3eede8dc49b28f1": {
     "category": "research",
     "posted": false,
@@ -69606,6 +69590,14 @@
     "source": "arXiv cs.AI",
     "title": "Guided Generation of Linux Kernel Semantic Patches with Small Local Language Models",
     "title_norm": "guided generation of linux kernel semantic patches with small local language models"
+  },
+  "95f74aeac90a93bb12cebd08a06d378eabf5fb66ffb6f949438941dc9bb3bdbe": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868262+00:00",
+    "source": "OpenAI News",
+    "title": "Model ML completes finance work more efficiently with GPT-5.6 Sol",
+    "title_norm": "model ml completes finance work more efficiently with gpt56 sol"
   },
   "95f98221fce2c56326b5f28b2ea90fafc800f0e007d493f0e35cdbc9c4a17c9d": {
     "category": "official_labs",
@@ -72271,6 +72263,14 @@
     "title": "Disentangling Multimodal Rotary Positional Embedding in Vision-Language Models",
     "title_norm": "disentangling multimodal rotary positional embedding in visionlanguage models"
   },
+  "9bf93d58cc35db9987f8bca45379eba94bc31d29b6afb6124531fcd7a11cbc41": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868136+00:00",
+    "source": "OpenAI News",
+    "title": "Asana cuts model costs 76x in browser tests with GPT-6.1 Sol",
+    "title_norm": "asana cuts model costs 76x in browser tests with gpt61 sol"
+  },
   "9bfc498ae94be7fd8e71a4a6e9cd00dd5ab4c85c120065e6b567247390df2e0e": {
     "category": "research",
     "posted": false,
@@ -73318,14 +73318,6 @@
     "source": "Hacker News Frontpage",
     "title": "Show HN: I built a game where you are an LLM's subagent",
     "title_norm": "show hn i built a game where you are an llms subagent"
-  },
-  "9e935f97ab6cce775ba624f109c86a50c5e4dd56dc38e1b3f1de9f9b3c60054f": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.011191+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "These names are wild, but I love them/New Model: DavidAU Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF",
-    "title_norm": "these names are wild but i love themnew model davidau qwen3840bultimatehereticuncensoredturbobrilliance50xagineogguf"
   },
   "9e9a174c0d6d3cdca4abb21ea9b31fff78bdf75bca31551ac947bf5edf350ca7": {
     "category": "research",
@@ -74797,6 +74789,14 @@
     "source": "arXiv cs.AI",
     "title": "Within-task hazards of AI agents: unidentified by time-horizon curves, identified by repeated runs",
     "title_norm": "withintask hazards of ai agents unidentified by timehorizon curves identified by repeated runs"
+  },
+  "a1b72811dd254b5043b516f3ea7a8da4d179aec7a12b38de59f64e80e43d4193": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868208+00:00",
+    "source": "OpenAI News",
+    "title": "1Password increases engineering productivity 21% with Codex",
+    "title_norm": "1password increases engineering productivity 21 with codex"
   },
   "a1bd3fd84307b2f515868b16407b2eeb3da04c4b272931366a743871ebb14d75": {
     "category": "official_labs",
@@ -77406,14 +77406,6 @@
     "title": "How To Train Your Pet LLM: Prompt Engineering",
     "title_norm": "how to train your pet llm prompt engineering"
   },
-  "a7c183de5112de4747c23486d7487a321f4ddb9d54d97fdfcde71054c47a0d6e": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.010405+00:00",
-    "source": "OpenAI News",
-    "title": "The AI policy window is open. We need to act.",
-    "title_norm": "the ai policy window is open we need to act"
-  },
   "a7caf59272b369ac7ff0cfefdfd2255d384ea4e8763e7be163a865bb206f8bf7": {
     "category": "research",
     "posted": false,
@@ -78421,6 +78413,14 @@
     "source": "arXiv cs.CL",
     "title": "Asymmetric Discourse Homogenization on Reddit Was a Text-Length Artifact: A Reanalysis",
     "title_norm": "asymmetric discourse homogenization on reddit was a textlength artifact a reanalysis"
+  },
+  "aa16940e5b4f060c83f3257ce0a7522bc251831db33021eb9aece4872992cefd": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868813+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
+    "title_norm": "fortra pulls cobalt strike licenses after suspected aipowered intrusion"
   },
   "aa1b484bf3303da90badadcf75c9211c32b92582d2573484e8e7d91129214e7b": {
     "category": "research",
@@ -81110,6 +81110,14 @@
     "title": "We are hiring interns!",
     "title_norm": "we are hiring interns"
   },
+  "af71f35d86eeb9d84515886989e5431152f3fb46e86d53a10cc3887280954df5": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868598+00:00",
+    "source": "OpenAI News",
+    "title": "Shipping code to your IDE with ChatGPT",
+    "title_norm": "shipping code to your ide with chatgpt"
+  },
   "af7a6ec1d32da74998cce1fd5cf150b273c0594bd670993210eccda501d6b56e": {
     "category": "research",
     "posted": false,
@@ -81237,6 +81245,14 @@
     "source": "OpenAI News",
     "title": "Learning dexterity",
     "title_norm": "learning dexterity"
+  },
+  "afbf3bfda829c0175e534a8f3a061dd52b3fd8516c9c4c4a08144248d8117405": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868551+00:00",
+    "source": "OpenAI News",
+    "title": "Strategic planning with ChatGPT",
+    "title_norm": "strategic planning with chatgpt"
   },
   "afc1d825c1593e410a421c085c7d482a8dc57204864a662735c7bff7f51ebd45": {
     "category": "research",
@@ -83430,14 +83446,6 @@
     "title": "Fine-tuning GPT-4o webinar",
     "title_norm": "finetuning gpt4o webinar"
   },
-  "b4e61923b251b7ac87b29da8ce709a1648ba85bfea49b7829c852baf9fd7d138": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.011134+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Multiverse Computing's Comet 60B (A12B) GGUFs with the MTP head",
-    "title_norm": "multiverse computings comet 60b a12b ggufs with the mtp head"
-  },
   "b4e82f3caf3ab1ea9ba2976a58395db6b8cf8b401ad9f2ab49a9d6d18d2c8a65": {
     "category": "community_signal",
     "posted": false,
@@ -83885,6 +83893,14 @@
     "source": "The Verge AI",
     "title": "I let Apple\u2019s always-listening AI summarize my life for two weeks",
     "title_norm": "i let apples alwayslistening ai summarize my life for two weeks"
+  },
+  "b5b36394e50a1ce9f5b402b7a6f9559ffe57cf828fcfea53f7815b421fb57d40": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868403+00:00",
+    "source": "OpenAI News",
+    "title": "Delegate work to ChatGPT agent",
+    "title_norm": "delegate work to chatgpt agent"
   },
   "b5b8d2f9cb551dda74e93b61597d96e9d6730526f713aaee9d72650f1e397531": {
     "category": "tech_news",
@@ -86014,14 +86030,6 @@
     "title": "Dario Amodei Says Cancer, Alzheimer\u2019s, Heart Disease, and Mental Illness Will Be Relics of the Past in Less Than a Decade, and That \u201cWe Can Create an Age of Miracles\u201d",
     "title_norm": "dario amodei says cancer alzheimers heart disease and mental illness will be relics of the past in less than a decade and that we can create an age of miracles"
   },
-  "ba4d2b05d53c871c28378733719b8bd69c8c90c4a6c7322e8e41bbb85171dbf8": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.010997+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "From the finest minds of our age to the dumbest monkeys on the planet",
-    "title_norm": "from the finest minds of our age to the dumbest monkeys on the planet"
-  },
   "ba4da06dd51d3d5c5402a079a61741727a14d31826968a96edfd4ee5f8aa3900": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
     "posted": false,
@@ -86213,6 +86221,14 @@
     "source": "The Verge AI",
     "title": "Samsung is testing a feature that changes the angle of photos you\u2019ve already taken",
     "title_norm": "samsung is testing a feature that changes the angle of photos youve already taken"
+  },
+  "bac63a1f98f3a85bc9831a6e1dd257afc385765d66b8fc987c0b7728be1ad28c": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868665+00:00",
+    "source": "OpenAI News",
+    "title": "Put AI to work: Lessons from hundreds of successful deployments",
+    "title_norm": "put ai to work lessons from hundreds of successful deployments"
   },
   "bac7b0b2c3e18a53cf8c90e44a9a22af9784361ceb18a38b286cc25b6ffa192c": {
     "category": "research",
@@ -88061,14 +88077,6 @@
     "source": "Hugging Face Blog",
     "title": "Direct Preference Optimization Beyond\u00a0Chatbots",
     "title_norm": "direct preference optimization beyond chatbots"
-  },
-  "be412c3c78f9db409c1c1c1229b4e6f77f9a0e846a57f41c0820df11c0b857b5": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.011306+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Unpopular opinion: LLMs without thinking are useless for agentic work because they can't follow instructions",
-    "title_norm": "unpopular opinion llms without thinking are useless for agentic work because they cant follow instructions"
   },
   "be4571cd100874439dd5e14029fc0a73a89196599d56455593e61589470ffb90": {
     "category": "community_signal",
@@ -92702,14 +92710,6 @@
     "title": "Interpreting Narrative Mechanisms in Language Models",
     "title_norm": "interpreting narrative mechanisms in language models"
   },
-  "c7d3010a8bcc401c0c2a91aa3667122b315a5c90eaeee16839139d0cede05fa3": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:36:36.601352+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Fireworks AI security breach impacts Notion and their customers",
-    "title_norm": "fireworks ai security breach impacts notion and their customers"
-  },
   "c7d5254af23914535992036a4689d8eb2093016fe3ff5d8e8059c1328b162e39": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
     "posted": false,
@@ -93950,6 +93950,14 @@
     "title": "STP: A Parameter-level Sharing CFD Surrogate Model for Steady and Transient Tasks",
     "title_norm": "stp a parameterlevel sharing cfd surrogate model for steady and transient tasks"
   },
+  "caa9073cefb43725f1a58e80c726b61b1142cf3c90f98b3ffe382a94354b7081": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.867945+00:00",
+    "source": "OpenAI News",
+    "title": "ChatGPT Enterprise now available in AWS Marketplace",
+    "title_norm": "chatgpt enterprise now available in aws marketplace"
+  },
   "caaeea3ce51f373c7b86047180b9b475fb93105f120cc592a4a13becb2c9e385": {
     "category": "research",
     "posted": false,
@@ -94069,6 +94077,14 @@
     "source": "arXiv cs.AI",
     "title": "Teacher Replay: Effective and Verifiable Auditing of Prompt Use in Distilled Language Models",
     "title_norm": "teacher replay effective and verifiable auditing of prompt use in distilled language models"
+  },
+  "cae2c4d6edd9abe350838305c1eddea46a321afd1eb9e7ea03f53e2a591b9f78": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868892+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Experimenting with agentic AI to create a new browser engine",
+    "title_norm": "show hn experimenting with agentic ai to create a new browser engine"
   },
   "cae4686da74c42be3c53c0c41555a077680774de21c4391304711a79f1a43db2": {
     "category": "official_labs",
@@ -100526,6 +100542,14 @@
     "title": "Show HN: Kuriko \u2013 AI-built internal tools in your cloud with SSO, RBAC and RLS",
     "title_norm": "show hn kuriko aibuilt internal tools in your cloud with sso rbac and rls"
   },
+  "d98e79f87911521c1f8716e71008f7804cf9976d05b9d45c1a832426e6753f0a": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868281+00:00",
+    "source": "OpenAI News",
+    "title": "Think Bigger: How Small Teams Win with ChatGPT",
+    "title_norm": "think bigger how small teams win with chatgpt"
+  },
   "d99a9cd4df4cb5623921bca2f097a7d2cf2e92e28a5b59ec8a3c77ad09ad79ba": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
     "posted": false,
@@ -102750,14 +102774,6 @@
     "title": "Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment",
     "title_norm": "where the weights are embeddingaware pruning distillation and quantization of bilstm sentiment classifiers for cpu deployment"
   },
-  "de33db3cfa888f260b4825152e1c93ad107fafbf5603081c177dfa0ea4326527": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.011366+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Prediction: more enthusiasts will get custom quantisations build by opus and Asta for their hardware and precision needs",
-    "title_norm": "prediction more enthusiasts will get custom quantisations build by opus and asta for their hardware and precision needs"
-  },
   "de3503476385d6960ddb3fac10d626f8c36661a5c1f6aa8435213b9f98626d08": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
     "posted": false,
@@ -103325,6 +103341,14 @@
     "source": "arXiv cs.CL",
     "title": "Skip-Connected Rollouts for Mid-Trajectory Rewards in GRPO",
     "title_norm": "skipconnected rollouts for midtrajectory rewards in grpo"
+  },
+  "dfb586131bf3d3cb04b45c447ddda1020a0bfabb4f918d58630b10079556383d": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868705+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Meta is back with Muse Glimmer: local, agentic, multimodal, and open source",
+    "title_norm": "meta is back with muse glimmer local agentic multimodal and open source"
   },
   "dfb8690c2423ae6634795d24b7302e089f96407ec0230aecead7bbcb798b85be": {
     "category": "research",
@@ -104557,6 +104581,14 @@
     "source": "Hacker News Frontpage",
     "title": "Caltech professor no longer grades homework's because everyone uses AI",
     "title_norm": "caltech professor no longer grades homeworks because everyone uses ai"
+  },
+  "e2681ebf4fbdce1fb545efe99d50d640160195c7a7ff958ac825ab8ec44c5c1e": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868855+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Doppel AI \u2013 Personal Branding as a Software",
+    "title_norm": "show hn doppel ai personal branding as a software"
   },
   "e2694a2a90e861dec9ba86790b326c85de38411eb1ea1f67d2dc54a04b77cb35": {
     "category": "research",
@@ -107054,14 +107086,6 @@
     "title": "I built a dice football game solo with an AI coding assistant",
     "title_norm": "i built a dice football game solo with an ai coding assistant"
   },
-  "e7fe3a9cc251c8f48e97bc1d42a5719f0d0942d166f493fa1ffa4c9c3e160c76": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.010918+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Got another good reminder why local matters today",
-    "title_norm": "got another good reminder why local matters today"
-  },
   "e80007847ac4e2bdf452d533cc824b6a9cd4e28068073bd852dd835b839fcf0a": {
     "category": "tech_news",
     "posted": false,
@@ -107533,14 +107557,6 @@
     "source": "Hacker News Frontpage",
     "title": "Royal Society Publishing Photography Competition Finalists 2026",
     "title_norm": "royal society publishing photography competition finalists 2026"
-  },
-  "e8fa0c126a20c0da2578b5d82a382760a4ca87bf3bc1aa0fe1254ef88aadfe09": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T07:23:09.011024+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Muse Ember: Zuck promised to open source muse spark 1.2 but continues to release to more closed models",
-    "title_norm": "muse ember zuck promised to open source muse spark 12 but continues to release to more closed models"
   },
   "e8faa500db65ba45ad786163221ef4f39eb61392c032d0226a6eff1ebc6465c1": {
     "category": "research",
@@ -110254,6 +110270,14 @@
     "title": "Prefill and Decode for Concurrent Requests - Optimizing LLM Performance",
     "title_norm": "prefill and decode for concurrent requests optimizing llm performance"
   },
+  "ee9f77bc7cfbdb9716b0b079419382a541516623f83d90ab7aea9693fcd322d4": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868583+00:00",
+    "source": "OpenAI News",
+    "title": "Vision and voice in ChatGPT",
+    "title_norm": "vision and voice in chatgpt"
+  },
   "eea58e4f2b8d408325278a2ae508dc74ecde8a28cb83b48ef2c144e84d3744df": {
     "category": "research",
     "posted": false,
@@ -110349,6 +110373,14 @@
     "source": "arXiv cs.AI",
     "title": "CROSS-TRACE: Cost-Sensitive Linkage Auditing for Heterogeneous Security Alerts under Uncertain Evidence",
     "title_norm": "crosstrace costsensitive linkage auditing for heterogeneous security alerts under uncertain evidence"
+  },
+  "eed116caed0195cd0325822f35ead8e38a8a6c9ac5377571736df18a6d98658c": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868534+00:00",
+    "source": "OpenAI News",
+    "title": "Creating a contextual workspace in ChatGPT",
+    "title_norm": "creating a contextual workspace in chatgpt"
   },
   "eed838b223c85b08afb1ebb952851153674a2e6acd4196137ca6d890ac004793": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
@@ -111053,6 +111085,14 @@
     "source": "arXiv cs.CL",
     "title": "Natural Language Processing: An Applied Research Practicum From Classical Text Processing to Multimodal and Agentic Systems",
     "title_norm": "natural language processing an applied research practicum from classical text processing to multimodal and agentic systems"
+  },
+  "f0bbea0e148a88b8a8311c95074407e45260e5541698091bc599f01040e3e328": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868647+00:00",
+    "source": "OpenAI News",
+    "title": "Put AI to work: Automate and scale financial operations",
+    "title_norm": "put ai to work automate and scale financial operations"
   },
   "f0c076ec13dc6f71ae433f54997c3a66a13eaeae3b3f73f66dbd4602e19b5437": {
     "category": "community_signal",
@@ -113654,6 +113694,14 @@
     "title": "Japanese Stable Diffusion",
     "title_norm": "japanese stable diffusion"
   },
+  "f64cbf7f3d1da5b7bfa9fdd1be09e675b3a3050a857326059f56a23d8675ca8d": {
+    "category": "unofficial_lab_mirrors_VERIFY_FIRST",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868724+00:00",
+    "source": "Cohere Blog (unofficial)",
+    "title": "Shared or dedicated inference for Embed & Rerank",
+    "title_norm": "shared or dedicated inference for embed rerank"
+  },
   "f64e981858fb3d083dbe72a7ab8e5674d2808435eb03a2814612188f190e1d47": {
     "category": "research",
     "posted": false,
@@ -115830,6 +115878,14 @@
     "title": "Show HN: Headwig - Run and test parallel AI agents without Git worktrees",
     "title_norm": "show hn headwig run and test parallel ai agents without git worktrees"
   },
+  "fb1bea5088a1cbe35c9e44fdd46b99d6acfea83fa6bbfab614819231174ee55e": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868615+00:00",
+    "source": "OpenAI News",
+    "title": "Put AI to work for marketing teams",
+    "title_norm": "put ai to work for marketing teams"
+  },
   "fb1ddd2a5ff741f61902c4b303837e649cc03832fef1b5ee38a4643a97c20a99": {
     "category": "tech_news",
     "posted": false,
@@ -117517,6 +117573,14 @@
     "source": "arXiv cs.CL",
     "title": "Folio: Retractable Nogoods and Shared Lemmas for Multi-Branch LLM Reasoning",
     "title_norm": "folio retractable nogoods and shared lemmas for multibranch llm reasoning"
+  },
+  "feff5c589b8ce53b1458ca90dd36623e8290f4c99f4a5e4edbdd603d778d92be": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T07:40:44.868317+00:00",
+    "source": "OpenAI News",
+    "title": "Building with the GPT-5 Model Series: A Practical Guide",
+    "title_norm": "building with the gpt5 model series a practical guide"
   },
   "ff03ecfa5f1bae01b9261fe61d28215f3888770a2318599cc676324a9bcdc18d": {
     "category": "community_signal",
