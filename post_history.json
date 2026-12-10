@@ -12607,14 +12607,6 @@
     "title": "SlicePlanner: Logic-Guided Agentic AI for Online QoS-Aware Network Slicing in Open RAN",
     "title_norm": "sliceplanner logicguided agentic ai for online qosaware network slicing in open ran"
   },
-  "1b032ff45bd005973b2c0e15efb169e5469d61f49ea5d49924c53f88e5ce701b": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T17:20:40.581898+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "I trained a 348M-active MoE on ~11B tokens. It scores 85.5% vs Qwen2.5-1.5B's 53.3% on shuffled fact chains. GGUF + eval set \u2014 please try to break it.",
-    "title_norm": "i trained a 348mactive moe on 11b tokens it scores 855 vs qwen2515bs 533 on shuffled fact chains gguf eval set please try to break it"
-  },
   "1b0ae75f65ae7cc949d70a3a16e2741162230bcb6b5a05ce9c14a9233bd23cf8": {
     "category": "research",
     "posted": false,
@@ -47375,14 +47367,6 @@
     "title": "Balancing Generality and Specialization: A Survey on AI DC Hardware Architecture",
     "title_norm": "balancing generality and specialization a survey on ai dc hardware architecture"
   },
-  "631c35fc3f811b4d48d1c63b04d8e860739c15bd6ed395c33ec9ffbe1da5b3ec": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T17:20:40.581880+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "What AI gets wrong outside software",
-    "title_norm": "what ai gets wrong outside software"
-  },
   "63219b47f6f6daa198ffaa128053a2b4b8e0b8e7429d2c1c8e73728820e4361d": {
     "category": "research",
     "posted": false,
@@ -63606,14 +63590,6 @@
     "source": "OpenAI News",
     "title": "Sora 2 System Card",
     "title_norm": "sora 2 system card"
-  },
-  "8535a4406a16c1ee5ceeaf4390919c89974ac2405a294d84394b4835894ade47": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T17:20:40.581754+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "AMD's Zen 6 Family: Feeding the Beast",
-    "title_norm": "amds zen 6 family feeding the beast"
   },
   "853847eabafaf671b47d7ac9b68e6be4c458b93f5cfd7b45ea2c2727837d53dd": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
@@ -81838,14 +81814,6 @@
     "title": "Frozen Factor or Spectral Band? In LoRA, the Factor Matters More at Low Rank",
     "title_norm": "frozen factor or spectral band in lora the factor matters more at low rank"
   },
-  "ac12d2062299c80a3b7501c3178a2c9a8be57e3daab6122f0094fa7de643fd0a": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T17:20:40.581831+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Testing AI image watermarks: C2PA and SynthID",
-    "title_norm": "testing ai image watermarks c2pa and synthid"
-  },
   "ac13280e92ff8d3d6bb9a0cb9a9724c9c0476b7780cf29939e18f7eea1d16f0b": {
     "category": "research",
     "posted": false,
@@ -89806,14 +89774,6 @@
     "title": "OpenAI named a Leader in enterprise coding agents by Gartner",
     "title_norm": "openai named a leader in enterprise coding agents by gartner"
   },
-  "bc7e0217f9c178962178507daff5a24795c33d28d513f66cc7a35901ce06196a": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T17:20:40.581857+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI agents are developing odd dialects humans struggle to follow",
-    "title_norm": "ai agents are developing odd dialects humans struggle to follow"
-  },
   "bc80ea1d57b07f21fd340d5dfbf64723e09544e20b0dddf6f381688bccec25ea": {
     "category": "research",
     "posted": false,
@@ -97141,6 +97101,14 @@
     "source": "Hacker News AI keyword",
     "title": "Advanced AI models could infer the activity of the brain",
     "title_norm": "advanced ai models could infer the activity of the brain"
+  },
+  "cb93d68b445c05b0e3dc3bb4de519fde744154508905db1326dcde436121a9ef": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T17:27:21.543929+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+    "title_norm": "pay for hugging face hub with your google cloud account"
   },
   "cb9f5ab25a5a80af14e08ccb638c2bd312da1d3cae9a4c8a9dac7d008b4d87a1": {
     "category": "community_signal",
@@ -118045,6 +118013,14 @@
     "source": "Hacker News AI keyword",
     "title": "Actors Licensing AI Likenesses: A New Frontier for Hollywood Labor",
     "title_norm": "actors licensing ai likenesses a new frontier for hollywood labor"
+  },
+  "f87567f9e04323975dfe16b05b941a95f575634e40038edfdd197dd3ad450396": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-10T17:27:21.544005+00:00",
+    "source": "Ars Technica AI",
+    "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+    "title_norm": "gemini notebook upgrade promises 93 fewer hallucinations"
   },
   "f878ab62338f7472bd88c6d51c312757da47a83fc72bb9b2abd3fadb58b9f8b5": {
     "category": "tech_news",
