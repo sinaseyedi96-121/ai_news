@@ -18007,14 +18007,6 @@
     "title": "Modernised 64-bit port of Inferno, designed for testing AI agents",
     "title_norm": "modernised 64bit port of inferno designed for testing ai agents"
   },
-  "25de9b307d30f91026dfc61c87b7a6c1212d2cc0d961336e2e064d281b0980b0": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-10T17:49:42.958594+00:00",
-    "source": "The Verge AI",
-    "title": "Anthropic has its own AI-powered office suite now",
-    "title_norm": "anthropic has its own aipowered office suite now"
-  },
   "25e141fd02c9e561491c18b9df711bb3d007f7860ad7e5be10b091ecfd78f50b": {
     "category": "official_labs",
     "posted": false,
@@ -19430,14 +19422,6 @@
     "source": "arXiv cs.AI",
     "title": "Windchime: an Audiovisual Installation with Audio-Language Model implementations",
     "title_norm": "windchime an audiovisual installation with audiolanguage model implementations"
-  },
-  "28bf876f9ce28451f5c1c77d4f0d83c9403a77c5e753f9f875dea009ab914c76": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T17:49:42.958676+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: AI Gude - Personal Podcast News Aggregator",
-    "title_norm": "show hn ai gude personal podcast news aggregator"
   },
   "28c764e2cf8a36efd027dea031ee6d3d87104c6d9c827e15c2d038df19795afa": {
     "category": "tech_news",
@@ -34359,14 +34343,6 @@
     "title": "Automated Safety Analysis for Agentic Workflows",
     "title_norm": "automated safety analysis for agentic workflows"
   },
-  "484ce542de34ae0bffc5eec8b8a624d67fa36d2644fcc6e642bcaf925364aa22": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T17:49:42.958692+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Terence Tao on AI in mathematics (and beyond)",
-    "title_norm": "terence tao on ai in mathematics and beyond"
-  },
   "484e4b7f9cf2a478f06e7c528a503493b62b4d1e0ab8b1b7b24dba63a74c2f5f": {
     "category": "community_signal",
     "posted": false,
@@ -40799,14 +40775,6 @@
     "title": "Scenarios as Modelling Unit for Grammar-Constrained Model Generation with Large Language Models",
     "title_norm": "scenarios as modelling unit for grammarconstrained model generation with large language models"
   },
-  "55a7066defe8b2334d60945e697d74913e781d293769032b72c3fb8cdf81b999": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T17:49:42.958643+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "New York governor launches nation's first state AI testing program",
-    "title_norm": "new york governor launches nations first state ai testing program"
-  },
   "55ac8d413e784dec429c326099124cf034e7feecc33be450cba9e14da3183ccc": {
     "category": "research",
     "posted": false,
@@ -40902,6 +40870,14 @@
     "source": "Hugging Face Blog",
     "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
     "title_norm": "your experts have partners theres hope for keeping them together"
+  },
+  "55d706f750158f2118a6e890b31c030721c3c79a323a2c61f4cad8545679b1f5": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T17:51:00.800804+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "The EU AI Act Doesn't Compile",
+    "title_norm": "the eu ai act doesnt compile"
   },
   "55da04f42e321f995dadb2709df6e827d8ebf32c8132c77c485ccac70f6bc6bd": {
     "category": "official_labs",
@@ -58814,6 +58790,14 @@
     "source": "arXiv cs.AI",
     "title": "Reconciling Conflicting Signals in LLM Post-Training",
     "title_norm": "reconciling conflicting signals in llm posttraining"
+  },
+  "7ae3cd31d896fc30007240883a8924ad461cc5aceed83f0c5c798ab8a187cd31": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T17:51:00.800739+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "What half a million people want from AI",
+    "title_norm": "what half a million people want from ai"
   },
   "7ae57e3e98b1324bc5a26e2e83b1978a239659466f1f4fc103af8fe4b8e4dfed": {
     "category": "research",
@@ -92286,14 +92270,6 @@
     "title": "VelServe: Taming Decode Jitters in LLM Inference with Tail-Calibrated Scheduling",
     "title_norm": "velserve taming decode jitters in llm inference with tailcalibrated scheduling"
   },
-  "c15e459367a113a2461b7183639768fe064a2c773e363b04b7b6571d009bc2d9": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T17:49:42.958659+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI assisted theoretical physics paper intercepted by \"shepherding committee.\"",
-    "title_norm": "ai assisted theoretical physics paper intercepted by shepherding committee"
-  },
   "c15e62e8799c6409baca2dac8ca4d88bd3b20b5ec4fbe9e4031e7f8f5eebaa7f": {
     "category": "research",
     "posted": false,
@@ -94629,14 +94605,6 @@
     "source": "arXiv cs.CL",
     "title": "Recall Before You Rank: Similarity-Guided Top-$K$ Reuse for Efficient Long-Context Attention",
     "title_norm": "recall before you rank similarityguided topk reuse for efficient longcontext attention"
-  },
-  "c619bb88505937dcdf397de95a5ee875cb69f18016ed0ed8c7787eeddb7321c4": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-10T17:49:42.958506+00:00",
-    "source": "The Verge AI",
-    "title": "The indie game community is in disarray over AI and Big Walk",
-    "title_norm": "the indie game community is in disarray over ai and big walk"
   },
   "c62718cda560a806684334e7d692aa2dda9d27581030bbb6a23ee23f9f837d42": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
@@ -113813,14 +113781,6 @@
     "source": "arXiv cs.CL",
     "title": "Dual Task Vector Merging: Leveraging Emotion and ASR Knowledge for Low-Resource Alzheimer's Disease Detection",
     "title_norm": "dual task vector merging leveraging emotion and asr knowledge for lowresource alzheimers disease detection"
-  },
-  "ef854284638663beff7af4990753d3d6bae267b4622bdfc58bec191af3a06e03": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T17:49:42.958624+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "U.S. highways have 878 stretches of 50+ miles with no fast EV charger (map)",
-    "title_norm": "us highways have 878 stretches of 50 miles with no fast ev charger map"
   },
   "ef85fa0e9e1c44298c774d2a48c5c445f4b618cb23e65755313759f44d03472a": {
     "category": "community_signal",
