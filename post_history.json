@@ -47,14 +47,6 @@
     "title": "Mortgage Our House to Slow Down AI?",
     "title_norm": "mortgage our house to slow down ai"
   },
-  "001cd33c965241bc733395330dc1002dceba1895316b2079b3357cff11fd774d": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T19:20:31.934865+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Claude Whiteboards, Claude Sheets, and Claude Data",
-    "title_norm": "claude whiteboards claude sheets and claude data"
-  },
   "001e20945eceeac01202b337dcfe3841fe16077e67998980788081e5f7d070b0": {
     "category": "tech_news",
     "posted": false,
@@ -3326,14 +3318,6 @@
     "source": "arXiv cs.CL",
     "title": "Two Timescales of Forgetting in Fine-tuning of Language Models: Fast Behavioral Suppression and Slow Representational Drift",
     "title_norm": "two timescales of forgetting in finetuning of language models fast behavioral suppression and slow representational drift"
-  },
-  "07142794a6374702a4ca47ee36cc42fd79e08277d2570004e1178bbace98932f": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T19:20:31.935001+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Woolly, a local memory shared by all your AI tools",
-    "title_norm": "woolly a local memory shared by all your ai tools"
   },
   "071d48002d8a1e5e156227ae48272ab4e35154eda46da907f45278c2a3882228": {
     "category": "official_labs",
@@ -10943,6 +10927,14 @@
     "title": "FCC signs off on SpaceX\u2019s plan to put up to 1 million data center satellites into space",
     "title_norm": "fcc signs off on spacexs plan to put up to 1 million data center satellites into space"
   },
+  "17996dc95d1d4be28f384bfd5954f9fbe91a53f0acf12f92bf2675a554a13a77": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T19:25:15.253110+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Ask HN: Separate Tab for AI Moaning?",
+    "title_norm": "ask hn separate tab for ai moaning"
+  },
   "179d29f28f933ff6c435f4ccbe1ebc6a970d6f21a7e64eac51efaa66a8f2595e": {
     "category": "official_labs",
     "posted": false,
@@ -18030,14 +18022,6 @@
     "source": "Hacker News AI keyword",
     "title": "Show HN: Hexfolk \u2013 a deterministic hex strategy game for benchmarking AI agents",
     "title_norm": "show hn hexfolk a deterministic hex strategy game for benchmarking ai agents"
-  },
-  "25ee6447936d7b16b2dac25258a3733d2496c5403c22ddf5f27b6ddd0d5c9855": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T19:20:31.935025+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI's impact will be bottlenecked by institutions more than by capabilities",
-    "title_norm": "ais impact will be bottlenecked by institutions more than by capabilities"
   },
   "25f33d1df44504de388cb9b6adda098e0d413254cb8c2f17018e64d4c26c6f1a": {
     "category": "tech_news",
@@ -31087,6 +31071,14 @@
     "title": "Fixing Gradient Accumulation",
     "title_norm": "fixing gradient accumulation"
   },
+  "413991a54afca56ae059823d72542f295994a7f6cb2ccbe7e2df2ae92b32f990": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-10T19:25:15.252952+00:00",
+    "source": "Hugging Face Blog",
+    "title": "The Open Data Behind Nemotron Models",
+    "title_norm": "the open data behind nemotron models"
+  },
   "413c1c83c426620ee80be44583a9e1bed44efd098590a13f5f3bcf3e63b77447": {
     "category": "research",
     "posted": false,
@@ -41671,6 +41663,14 @@
     "title": "AI-driven scientific progress threatened by an obsession",
     "title_norm": "aidriven scientific progress threatened by an obsession"
   },
+  "578ca265a4eda3c052cd9cd5f81b1743cd15bce9c79f86880805aa207a4c66e5": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T19:25:15.253023+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+    "title_norm": "deepseek reportedly seeks a 250b valuation in a shanghai ipo"
+  },
   "578d1a3a6d2749905304372fa3e32adba5be2c23deed9ee8b0a0152ae92bb582": {
     "category": "official_labs",
     "posted": false,
@@ -44958,14 +44958,6 @@
     "source": "arXiv cs.CL",
     "title": "From Grammar Deltas to Token Masks: Incremental Constrained Decoding under Runtime Grammar Evolution",
     "title_norm": "from grammar deltas to token masks incremental constrained decoding under runtime grammar evolution"
-  },
-  "5e369d1ee312f7cce65f510b70d0908ec5088e29b7035be73561a86df261a1e1": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-10T19:20:31.934932+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Try our new AI that was built with it's user in mind",
-    "title_norm": "try our new ai that was built with its user in mind"
   },
   "5e3725d5381f951d1235b06b3b71d0e8d73fc91dd96432c504b14d7ba8bda0ad": {
     "category": "community_signal",
@@ -55215,6 +55207,14 @@
     "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
     "title_norm": "war thunder forum famous for leaking government secrets is shutting down"
   },
+  "737153f27e81ead86e799f23551bf948ea47d158b32cad3a64095dfd84cdf80e": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T19:25:15.253140+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Reverse-Engineering the Apollo 11 Code with AI",
+    "title_norm": "reverseengineering the apollo 11 code with ai"
+  },
   "737331cbffc8a092b5afd2188884ce2a48372d771166cb07df0e7429800d54ab": {
     "category": "official_labs",
     "posted": false,
@@ -57094,6 +57094,14 @@
     "source": "Cohere Blog (unofficial)",
     "title": "AI ROI: How enterprises can measure the return on AI investments",
     "title_norm": "ai roi how enterprises can measure the return on ai investments"
+  },
+  "777930f959e8905fe1d7efc400ef44977cc28d60b809d5c5b8a9106fed1e2406": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T19:25:15.253127+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Lovescape launches Lovecut, an AI video studio for adult content",
+    "title_norm": "lovescape launches lovecut an ai video studio for adult content"
   },
   "777fad05fda821a903710fd26f3953e8c06905decd8b260ae1abd28d7d0db0c0": {
     "category": "research",
@@ -74262,6 +74270,14 @@
     "source": "Hacker News AI keyword",
     "title": "Launch HN: Maritime (YC F26) \u2013 The managed cloud for production AI agents",
     "title_norm": "launch hn maritime yc f26 the managed cloud for production ai agents"
+  },
+  "9bd185b22af5cdd7b94e35d6158bb3d20d7c7e9f6279e040363c238f33602f4b": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T19:25:15.253064+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "AI fixed my wireless internet's bufferbloat and cut lag under load nearly 8x",
+    "title_norm": "ai fixed my wireless internets bufferbloat and cut lag under load nearly 8x"
   },
   "9bd83f7e9b91aedc5907820e147bf2354bca3064541cec3f3f64a331357369ca": {
     "category": "research",
@@ -95230,6 +95246,14 @@
     "title": "Building self-improving tax agents with Codex",
     "title_norm": "building selfimproving tax agents with codex"
   },
+  "c7b220e285020ac00fb08303c5a126134ab7760fe3585172b553c5916fa0d076": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T19:25:15.253096+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Tiny Brain Challenge: the smallest AI that still passes school",
+    "title_norm": "tiny brain challenge the smallest ai that still passes school"
+  },
   "c7ba930002828afd98335de5bbc89f27c27febec48a10762fa43e2149bd10fb3": {
     "category": "community_signal",
     "posted": false,
@@ -95317,6 +95341,14 @@
     "source": "Hacker News Frontpage",
     "title": "Show HN: Frostbyte \u2013 A lightweight Linear alternative for you and Claude Code",
     "title_norm": "show hn frostbyte a lightweight linear alternative for you and claude code"
+  },
+  "c7f79b9db6b992f7e13a727a74fac92620ce529c3088e7c446b7a5821a5cde51": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-10T19:25:15.253151+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Behind the Curtain: Unsafe AI Houses",
+    "title_norm": "behind the curtain unsafe ai houses"
   },
   "c807ca21de097144218f95d9bfd4c0229a6dc389a44a16799450c5b0b58c4644": {
     "category": "community_signal",
