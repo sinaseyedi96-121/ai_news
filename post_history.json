@@ -12399,14 +12399,6 @@
     "title": "Don't Ask Agents to Do Everything: Selective Agentic Reasoning for Single-Image 3D Indoor Scene Generation",
     "title_norm": "dont ask agents to do everything selective agentic reasoning for singleimage 3d indoor scene generation"
   },
-  "1a82fe7532bdbaf87304edfa7aca7b7fd1566772de7f5ab3cb0ddadd930a9461": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-11T11:11:42.568264+00:00",
-    "source": "Wired AI",
-    "title": "A 13-Year-Old Asked AI About Suicide on Her School Laptop. It Didn\u2019t Get Flagged for Weeks",
-    "title_norm": "a 13yearold asked ai about suicide on her school laptop it didnt get flagged for weeks"
-  },
   "1a95542d46c479e42593ca331194009f2dd2554a17757c48da735900b614e22c": {
     "category": "research",
     "posted": false,
@@ -22622,6 +22614,14 @@
     "source": "arXiv cs.AI",
     "title": "Bernhard Riemann, the Imprecise Probabilist",
     "title_norm": "bernhard riemann the imprecise probabilist"
+  },
+  "2f55f9bf136e57fdea54a82e4c3cf39552da151abeefdd431172805b1246a3ba": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-11T11:13:19.622310+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Control-freak developers; how do you deal with the AI reality?",
+    "title_norm": "controlfreak developers how do you deal with the ai reality"
   },
   "2f587e86535cab911b27eacc48d07f36891d44d02ce4389bce11fe4349f832b6": {
     "category": "community_signal",
@@ -52575,6 +52575,14 @@
     "title": "I'm Peter Roberts, immigration attorney who does work for YC and startups. AMA",
     "title_norm": "im peter roberts immigration attorney who does work for yc and startups ama"
   },
+  "6de989a0d0c13a9f2c48be7b59580bf121c100327804f9ec0cc3e73b0ac98cac": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-11T11:13:19.622397+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "OverlookedTalent: Multi-Award-Winning AI Exec Is Unrecruitable Because of AI",
+    "title_norm": "overlookedtalent multiawardwinning ai exec is unrecruitable because of ai"
+  },
   "6deb03c3f7db3ae2087042edba527b84322a7a88e7b59ce8f5e3e3c5a30bba0b": {
     "category": "research",
     "posted": false,
@@ -61318,6 +61326,14 @@
     "source": "arXiv cs.AI",
     "title": "When Agent Evaluation Becomes Unreliable: An Empirical Study of Oracle Failures and Configuration-Dependent Measurement in an LLM Agent Benchmark",
     "title_norm": "when agent evaluation becomes unreliable an empirical study of oracle failures and configurationdependent measurement in an llm agent benchmark"
+  },
+  "80ad6e87431a91b0af4d8f890018cd5da9b7aae86dea57f2350ed3bc0c49a4da": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-11T11:13:19.622245+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Nvidia eyes shift to AI hardware rentals for regional clouds",
+    "title_norm": "nvidia eyes shift to ai hardware rentals for regional clouds"
   },
   "80b4f1e312f731de4cfd08b3da10169cdeebe9c8cd58a7dc188e8efa8e9c7238": {
     "category": "official_labs",
@@ -76067,7 +76083,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-11-10"
+    "last_slot": "2026-12-11-12"
   },
   "_queue": [],
   "a00100ca2b78e7c7b8e696ef9b200e1e752b777ba26012e3020aad5c0153ca46": {
@@ -108358,6 +108374,14 @@
     "title": "Beyond the Happy Path: Generalizing Robot World Models from Simulated Failures",
     "title_norm": "beyond the happy path generalizing robot world models from simulated failures"
   },
+  "e4a41d81d31f82873b98b9c3b61b176cc2dfe8b012424e746da7cebca6459655": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-11T11:13:19.622365+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "The Revenge of the Slow: Pace Layers and AI Progress",
+    "title_norm": "the revenge of the slow pace layers and ai progress"
+  },
   "e4bdda4bbf03e0fb17f62bc6690db0a36610bcc76a5c933fa743a274f3db535a": {
     "category": "community_signal",
     "posted": false,
@@ -115933,14 +115957,6 @@
     "source": "Cohere Blog (unofficial)",
     "title": "The embedding archives: Millions of Wikipedia article embeddings in many languages",
     "title_norm": "the embedding archives millions of wikipedia article embeddings in many languages"
-  },
-  "f4ceb3bd6d7711ac332d09e24820241141174e74d35764bc3dd153602743ebc2": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-11T11:11:42.568351+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Lokey \u2013 A native Android keyboard with local AI for prediction, autocorrection",
-    "title_norm": "lokey a native android keyboard with local ai for prediction autocorrection"
   },
   "f4d24d0e03527221374b51134ec568b343405441a9bc7b293ab489402cd96b63": {
     "category": "official_labs",
