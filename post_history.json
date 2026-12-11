@@ -8223,6 +8223,14 @@
     "title": "Syntheto: Optimizing the Utility of Differentially Private Synthetic Text with Pipeline Search",
     "title_norm": "syntheto optimizing the utility of differentially private synthetic text with pipeline search"
   },
+  "11568aa8dfcf9a3c07504fe25196e1495017d378dc1ddce0dd1b3a34d4b9b5b8": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-11T15:28:20.358186+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+    "title_norm": "token poolingaware training for multivector embedding models"
+  },
   "1157ce15155ee67a2c9cd7f8530e854781b6204cc98b36d4e74c110235095d87": {
     "category": "tech_news",
     "posted": false,
@@ -25255,14 +25263,6 @@
     "title": "Expanding on what we missed with sycophancy",
     "title_norm": "expanding on what we missed with sycophancy"
   },
-  "34b5b4703a4ee2901b19773531024b63f11c98502ad7b38f722ef2b919e1483a": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-11T15:20:31.240182+00:00",
-    "source": "TechCrunch AI",
-    "title": "Databricks\u2019 new AI agent tells CEO Ali Ghodsi the unvarnished truth",
-    "title_norm": "databricks new ai agent tells ceo ali ghodsi the unvarnished truth"
-  },
   "34bbde911c95a43afa9de3e6d8602f512ab67ec9b70d6f566536ebf67f3b4611": {
     "category": "research",
     "posted": false,
@@ -34630,6 +34630,14 @@
     "source": "arXiv cs.AI",
     "title": "SPLICE: Sparse Physics Library Identification and Compositional Expansion",
     "title_norm": "splice sparse physics library identification and compositional expansion"
+  },
+  "4911c94613283d0b462b054e2e7655d25c09bf9f05ebdb091c7996c9ef8fe8ab": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-11T15:28:20.358243+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Trivial MCP Plugin Studio for building strict AI memory of you and your docs",
+    "title_norm": "trivial mcp plugin studio for building strict ai memory of you and your docs"
   },
   "491ca91b1e66034e30e11ccc3b529d7096e53c15e688fa01652e67185aac498f": {
     "category": "research",
@@ -44399,14 +44407,6 @@
     "title": "Two missing pieces in the AI safety discussion",
     "title_norm": "two missing pieces in the ai safety discussion"
   },
-  "5d3aff0aba5d0b8a3f2e93df1ad39730fb85c89988a96a7dff89f13df3bf1726": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-11T15:20:31.240097+00:00",
-    "source": "OpenAI News",
-    "title": "Daybreak models are now available on AWS",
-    "title_norm": "daybreak models are now available on aws"
-  },
   "5d3cdb80692874ce88350eaef475b65ea99a55ad7a681a98c715f953f99c5a13": {
     "category": "official_labs",
     "posted": false,
@@ -53414,14 +53414,6 @@
     "source": "Hacker News Frontpage",
     "title": "ChurchTerminal \u2013 Christian News Dashboard Inspired by Hacker News",
     "title_norm": "churchterminal christian news dashboard inspired by hacker news"
-  },
-  "6ff65ca50d3e06cc5b3081959929ace5c6c3a71c34c1e7ed2241eee61cc38287": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-11T15:20:31.240234+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Hyper-Realistic Sand with WebGL2",
-    "title_norm": "hyperrealistic sand with webgl2"
   },
   "6ff7edbf32ec718a3764191b5d1e7ec62a1afb0cf1d64b4e33bd992b57199803": {
     "category": "official_labs",
@@ -63895,6 +63887,14 @@
     "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters",
     "title_norm": "epiparamagent automating systematic reviews of epidemiological parameters"
   },
+  "865fd40b101f3f8ffe5d7c0623fc7ab10239c9e45969c91ccaaadce2a7e4aec4": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-11T15:28:20.358269+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Swarm Hotline: Reporting endpoint for sandbox escapes and rogue AI swarms",
+    "title_norm": "swarm hotline reporting endpoint for sandbox escapes and rogue ai swarms"
+  },
   "86685a01860027dee20e60a45cb25bcdeb9ca725ffe4daa8835ba6c6e332ff59": {
     "category": "official_labs",
     "posted": false,
@@ -74231,6 +74231,14 @@
     "title": "Data-Driven Diagnosis Model Learning through Discretization and Dependency Extraction",
     "title_norm": "datadriven diagnosis model learning through discretization and dependency extraction"
   },
+  "9c743260f6f46f7223ce26ccd017369a70e3d99c525040205ef342bed0f6541b": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-11T15:28:20.358306+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Nvidia says it will keep ownership of AI servers sold to overseas clouds",
+    "title_norm": "nvidia says it will keep ownership of ai servers sold to overseas clouds"
+  },
   "9c7c43cb4dc2811e23cbc9bd2c782c654fef6c9b15b5d875d78790a6ae0c8f94": {
     "category": "research",
     "posted": false,
@@ -76861,6 +76869,14 @@
     "source": "OpenAI News",
     "title": "IUVM: Iran-linked influence content network",
     "title_norm": "iuvm iranlinked influence content network"
+  },
+  "a22074bb76ffca6718c42f91bdcfff6dc43c559b65fc165b489270a47bd3b22f": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-11T15:28:20.358223+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Radius",
+    "title_norm": "radius"
   },
   "a224288f5bd21caa5f406759554b7dc9a37b3132d60d2b614b64fc9f04af9458": {
     "category": "research",
@@ -88038,6 +88054,14 @@
     "title": "The five AI value models driving business reinvention",
     "title_norm": "the five ai value models driving business reinvention"
   },
+  "ba0fcf4e325b4115c73c9ef83ebd1ffebf008c30d8d75edc5ffce3b5226c5537": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-11T15:28:20.358089+00:00",
+    "source": "Google DeepMind Blog",
+    "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+    "title_norm": "alphagenome 2 deciphering how cells read dna to better understand disease"
+  },
   "ba128b991c3be121b5c7348cfcf42e9ae0022e1a5ab7db9af6b751c575e6d19d": {
     "category": "official_labs",
     "posted": false,
@@ -90941,6 +90965,14 @@
     "source": "Hacker News Frontpage",
     "title": "Qualcomm's Oryon 3 Reaches the Top",
     "title_norm": "qualcomms oryon 3 reaches the top"
+  },
+  "bfb4fcc2c974af1a5a2086229088089ce51189c2f72906122039e74cad3bf200": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-11T15:28:20.358289+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Records of employees quitting AI majors over ethical concerns",
+    "title_norm": "records of employees quitting ai majors over ethical concerns"
   },
   "bfb6bd370a2d2f88f226af3c6a5f6fd3f37af9559977cd34456571a6fe9ab5a8": {
     "category": "research",
