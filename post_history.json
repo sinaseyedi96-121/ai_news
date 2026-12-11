@@ -1399,14 +1399,6 @@
     "title": "Read and Ignore: What Self-Directed LLM Agents Do in Public Service Scenarios",
     "title_norm": "read and ignore what selfdirected llm agents do in public service scenarios"
   },
-  "02bfed5e7aa817ea9dcb99d63f8534e8e78ab10e8ae50e00c6e9b6a68bd6b403": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-11T20:12:12.917773+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Gemini Decisions API",
-    "title_norm": "gemini decisions api"
-  },
   "02c41120a9eac8971ed5743faa5969efa16beb32c1c2828ca4cbbe1cf5bb5b6f": {
     "category": "community_signal",
     "posted": false,
@@ -4366,14 +4358,6 @@
     "source": "arXiv cs.AI",
     "title": "Compare different SG-Schemes based on large least square problems",
     "title_norm": "compare different sgschemes based on large least square problems"
-  },
-  "08e529cd336e3483070805341f0a4030aa6fd428a68bcdf1c42dfc6cc06afee4": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-11T20:12:12.917834+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Discourse (forums) sees itself well positioned for the AI search era (vs Reddit)",
-    "title_norm": "discourse forums sees itself well positioned for the ai search era vs reddit"
   },
   "08e69caac4838d01bcdd78ddad04b749e176c0a1b67a5b480efa162a4da515a5": {
     "category": "research",
@@ -9639,14 +9623,6 @@
     "title": "Cory Doctorow on enshittification of AI and fixes for the tech bubble [audio]",
     "title_norm": "cory doctorow on enshittification of ai and fixes for the tech bubble audio"
   },
-  "1478d821fd303b17ad4707eb686776fb63b92d502fe0812f4593f26aaa5bc398": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-11T20:12:12.917715+00:00",
-    "source": "Wired AI",
-    "title": "I Saw the Future of Robotics in a Virtual Duck That Chases My Cat",
-    "title_norm": "i saw the future of robotics in a virtual duck that chases my cat"
-  },
   "147ed2f84bd0a06a5e0e629a3e23f01a5918bcf3d6a7afa08070ada28419c6d2": {
     "category": "research",
     "posted": false,
@@ -12678,6 +12654,14 @@
     "source": "arXiv cs.AI",
     "title": "PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery",
     "title_norm": "physcoder monocular videotosimulation via agentic algorithm discovery"
+  },
+  "1b587d17f4daef7082c9f7d886abedbd31413d19e1e8e56214badd42b1e31c6a": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-11T20:14:08.575630+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Auditing the Response Policies of AI Companions in Vulnerable Conversations",
+    "title_norm": "auditing the response policies of ai companions in vulnerable conversations"
   },
   "1b58e217dcb7e255cb9b3af037bbde54945ecc5ded71955837bdf29b28c10c3c": {
     "category": "research",
@@ -18895,14 +18879,6 @@
     "title": "Hex turns complex analysis into visual reports with GPT\u20116 Astra",
     "title_norm": "hex turns complex analysis into visual reports with gpt6 astra"
   },
-  "27ced9ec34f579c9724a513942e2fc5353e9504a50ac6995f28ca9fb01e915e7": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-11T20:12:12.917657+00:00",
-    "source": "TechCrunch AI",
-    "title": "How backlash and red tape continue to slow data centers post-Blue Wave",
-    "title_norm": "how backlash and red tape continue to slow data centers postblue wave"
-  },
   "27d1c52586bcdadd18ef681dd87b9106208aab662a2652b537cd13aded9ebde0": {
     "category": "research",
     "posted": false,
@@ -19318,14 +19294,6 @@
     "source": "OpenAI News",
     "title": "Point-E: A system for generating 3D point clouds from complex prompts",
     "title_norm": "pointe a system for generating 3d point clouds from complex prompts"
-  },
-  "28ae014d562645afb702ada7ce05748728c70329413f6f8f0d94ac16bd6c9f24": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-11T20:12:12.917818+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "The Wish Economy: Inside Starlight, the Bitcoin-Native AI App Store",
-    "title_norm": "the wish economy inside starlight the bitcoinnative ai app store"
   },
   "28b1c6dcc1879ff538abca7c6353e547bd3c5bd0e5eda6b1c2d7097cdd279986": {
     "category": "research",
@@ -30431,6 +30399,14 @@
     "title": "Inject a Turn, Not a Token: Learning Where to Redirect LLM Reasoning for Self-Correction",
     "title_norm": "inject a turn not a token learning where to redirect llm reasoning for selfcorrection"
   },
+  "3feff70d0585e33e83a1558ea3dab498109a147cbd0889466c230323d4cd5662": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-11T20:14:08.575692+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Hugur AI \u2013 Tauri and Rust Local AI Workstation with GGUF KV Physics",
+    "title_norm": "hugur ai tauri and rust local ai workstation with gguf kv physics"
+  },
   "3ff02964da6b7f4fea83906b54535d5964d43b96117d6a1ed402353b95aa89d8": {
     "category": "official_labs",
     "posted": false,
@@ -39782,14 +39758,6 @@
     "source": "Reddit r/singularity",
     "title": "AI video has come pretty far",
     "title_norm": "ai video has come pretty far"
-  },
-  "5413a692ab5366d74989e7dc7d56ebfb4e784aae1c12a1952ee15965c8ff2419": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-11T20:12:12.917690+00:00",
-    "source": "TechCrunch AI",
-    "title": "CoreWeave turns to customer prepayments, shorter contracts to fund AI growth",
-    "title_norm": "coreweave turns to customer prepayments shorter contracts to fund ai growth"
   },
   "541641926017398146a4ce2a65d0ee135b92be9e04b08e4abc7f54cfd5973d2b": {
     "category": "community_signal",
@@ -66535,14 +66503,6 @@
     "title": "Feature-Based Explainability of Transformer Scoring Models: A Fidelity-First Framework for Automated Writing Assessment",
     "title_norm": "featurebased explainability of transformer scoring models a fidelityfirst framework for automated writing assessment"
   },
-  "8c38820e491a089fc113123e3e9ef0f1f55a2e88a735e8c14a4b496c336e2cc3": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-11T20:12:12.917850+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "The answer to AI is engineering",
-    "title_norm": "the answer to ai is engineering"
-  },
   "8c3a31eb6370cdfb730ab09eac59031a9eb2a62b0696730c392e25ddae7374f4": {
     "category": "research",
     "posted": false,
@@ -72223,14 +72183,6 @@
     "title": "GPT-4",
     "title_norm": "gpt4"
   },
-  "97f080ad6e037d53c964539cad0c13c09940118678d334d7537e17e5a05f5caa": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-11T20:12:12.917740+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Why are we still working this hard?",
-    "title_norm": "why are we still working this hard"
-  },
   "97f21b1a1bb0ae2bac51eeb5919c96da84fdbd9c285e99a96f08a898205449ac": {
     "category": "tech_news",
     "posted": false,
@@ -75776,8 +75728,8 @@
     "title_norm": "what do extra llm calls buy a breakeven analysis of voting discussion and cascades in financial numerical qa"
   },
   "_digest_state": {
-    "daily_digest_date": "2026-12-10",
-    "daily_digest_date_fa": "2026-12-10",
+    "daily_digest_date": "2026-12-11",
+    "daily_digest_date_fa": "2026-12-11",
     "weekly_digest_date": "2026-12-06",
     "weekly_digest_date_fa": "2026-12-06"
   },
@@ -92966,14 +92918,6 @@
     "title": "An update on independent evaluators",
     "title_norm": "an update on independent evaluators"
   },
-  "c3fa6b6a983077561348d3dd6c5ad83f26dbe8cce9ec99204f1c31392a5daa09": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-11T20:12:12.917584+00:00",
-    "source": "TechCrunch AI",
-    "title": "Meta is losing its longtime head of  infrastructure",
-    "title_norm": "meta is losing its longtime head of infrastructure"
-  },
   "c3fb0d1801a99eda73d0c1de62845f068cf3b17c35887b3d977966fcfda227b5": {
     "category": "research",
     "posted": false,
@@ -93853,6 +93797,14 @@
     "source": "arXiv cs.AI",
     "title": "Toward Evidence-Informed LLM Selection for Generative Agent-Based Models: Evaluating Behavioral Relationships in Epidemiology",
     "title_norm": "toward evidenceinformed llm selection for generative agentbased models evaluating behavioral relationships in epidemiology"
+  },
+  "c5c2aecdb6524e268a01f6069348034723facf16f0f40248a54a03453f848e2d": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-11T20:14:08.575729+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "How do you know what done is? Porting a 1994 MUD from C to Go with AI",
+    "title_norm": "how do you know what done is porting a 1994 mud from c to go with ai"
   },
   "c5c3971a8972616617d38b775feccbc8460effc513d5eaeba9c7e1e9e64c1a6f": {
     "category": "official_labs",
@@ -98533,14 +98485,6 @@
     "source": "arXiv cs.AI",
     "title": "Reliable and grounded reporting of any computed tomography scan with FORA",
     "title_norm": "reliable and grounded reporting of any computed tomography scan with fora"
-  },
-  "d031e983d6c83397f248f83de6ffdc31d4a31ccdd1df8267f604e77be22a0ee1": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-11T20:12:12.917757+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "IBM Quantum Nighthawk Demonstrates New Levels of Speed and Quality",
-    "title_norm": "ibm quantum nighthawk demonstrates new levels of speed and quality"
   },
   "d031f391cc831d986d74e4b4db50211184dae90c4ba4dd56a32ca5e6086412d0": {
     "category": "research",
@@ -115486,14 +115430,6 @@
     "title": "1984 Hosting services are currently being brought back online",
     "title_norm": "1984 hosting services are currently being brought back online"
   },
-  "f4a27758cfc8a3a5cc32c71797569c62b851ce2bde5762936e9b87c3473968f9": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-11T20:12:12.917786+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Gemini Decision 1 is Free on Google AI Studio",
-    "title_norm": "gemini decision 1 is free on google ai studio"
-  },
   "f4ae6984fada7f0dba36b9a8aa2291034af9e22a6a5a465d251a509fa2ccf41f": {
     "category": "research",
     "posted": false,
@@ -116741,14 +116677,6 @@
     "source": "Cohere Blog (unofficial)",
     "title": "LLM University Launches Three New Modules",
     "title_norm": "llm university launches three new modules"
-  },
-  "f74ec138ef8244b24691b958d58c6e12884b24dbc401522acf9d2e5dffaaadce": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-11T20:12:12.917802+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "I think differently, and I think AI might help",
-    "title_norm": "i think differently and i think ai might help"
   },
   "f75545d19e8b67bebc569ed8cff94d8ca36f1af95fc66cf85a4ddb2ea142694f": {
     "category": "research",
