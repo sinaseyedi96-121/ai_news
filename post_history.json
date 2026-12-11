@@ -9935,6 +9935,14 @@
     "title": "Show HN: Ardea \u2013 self-hosted AI triage for Elastic Security alerts",
     "title_norm": "show hn ardea selfhosted ai triage for elastic security alerts"
   },
+  "15192b221ddbcae2e87ee2414670616d562603425e10d29ada55f717d2c10705": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-11T09:16:06.088348+00:00",
+    "source": "The Verge AI",
+    "title": "After outcry, Chamberlain decides it doesn\u2019t own your data",
+    "title_norm": "after outcry chamberlain decides it doesnt own your data"
+  },
   "151998d48c7cca35ffce1259b8453b343fec9fd7beb8e9f2405b9ac41003b627": {
     "category": "research",
     "posted": false,
@@ -18599,14 +18607,6 @@
     "title": "DALL\u00b7E now available without waitlist",
     "title_norm": "dalle now available without waitlist"
   },
-  "27331b9c15818943ab42a4fdcb5f0aea6f98d3190dc3f9f3e8063f8a29e881c0": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-11T09:13:53.763055+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "America Helped China Catch Up in the AI Race Ft. Kai-Fu Lee [video]",
-    "title_norm": "america helped china catch up in the ai race ft kaifu lee video"
-  },
   "27334100e818b98514ff319836bc3b78479c8228c2a09656f9dea445b0edf902": {
     "category": "official_labs",
     "posted": false,
@@ -21150,6 +21150,14 @@
     "source": "Hacker News Frontpage",
     "title": "Jason Arday's research cleared in investigation",
     "title_norm": "jason ardays research cleared in investigation"
+  },
+  "2c7fd5b2c2616f5109143701e12ee387167d80df9b64475ef7b4298857806101": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-11T09:16:06.088461+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Recursive Self-Improvement and the Pace of AI Progress [pdf]",
+    "title_norm": "recursive selfimprovement and the pace of ai progress pdf"
   },
   "2c827cba158d2f26e6e9908863169f3221245661ed3a7c374917498ca5d75374": {
     "category": "official_labs",
@@ -44718,14 +44726,6 @@
     "source": "Hacker News AI keyword",
     "title": "SAP Weighs Cutting at Least 10k Roles in AI Restructure",
     "title_norm": "sap weighs cutting at least 10k roles in ai restructure"
-  },
-  "5e39c0b073520cae0147af56b05c098981382362cec38345832bf477f7e67824": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-11T09:13:53.763102+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "OSS projects banning AI-generated contributions",
-    "title_norm": "oss projects banning aigenerated contributions"
   },
   "5e3a598fc4d729812363f159ee7b5a4dc46f8060ce15673f34c2db2befd5884a": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
@@ -75619,7 +75619,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-11-08"
+    "last_slot": "2026-12-11-10"
   },
   "_queue": [],
   "a00100ca2b78e7c7b8e696ef9b200e1e752b777ba26012e3020aad5c0153ca46": {
@@ -80493,6 +80493,14 @@
     "source": "arXiv cs.CL",
     "title": "PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium",
     "title_norm": "pharmkgpt a kg enhanced rag framework for reliable biomedical question answering in alzheimers and delirium"
+  },
+  "aadd54951392e42a09d751d79ff67719a70527c188664cabcb8e1f4977169f25": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-11T09:16:06.088439+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "OpenFace \u2013 a permanent archive for open-source AI models",
+    "title_norm": "openface a permanent archive for opensource ai models"
   },
   "aadf8a980a3d0a85e85a8355c1b790f938f9610eeb827bbbfcb92458917a18a7": {
     "category": "official_labs",
@@ -101486,14 +101494,6 @@
     "title": "Helping developers build safer AI experiences for teens",
     "title_norm": "helping developers build safer ai experiences for teens"
   },
-  "d7608f1b23b7d6033d9589af6a5068166192430aa1cf03f8ed5a923d5f0ebcd3": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-11T09:13:53.763007+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Show HN: Black Ops II statically recompiled to native ARM64 macOS",
-    "title_norm": "show hn black ops ii statically recompiled to native arm64 macos"
-  },
   "d765f10988e788fe0a802a7c47cc6e60de71ec4cab18faded358f1564050503c": {
     "category": "community_signal",
     "posted": false,
@@ -113989,6 +113989,14 @@
     "source": "Hugging Face Blog",
     "title": "The 5 Most Under-Rated Tools on Hugging Face",
     "title_norm": "the 5 most underrated tools on hugging face"
+  },
+  "f24521060eda1d81311ae119b3d7ba6ea01e91559b6fde0a68cae52105be687f": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-11T09:16:06.088419+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "The AI XPU Business Is Still Accelerating at Broadcom",
+    "title_norm": "the ai xpu business is still accelerating at broadcom"
   },
   "f24c970a8a9fbe2318e61d376677162eb0433bc76d6b2c67d30988094caaf4b2": {
     "category": "research",
