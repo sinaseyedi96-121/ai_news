@@ -647,14 +647,6 @@
     "title": "Introducing SPDL: Faster AI model training with thread-based data loading",
     "title_norm": "introducing spdl faster ai model training with threadbased data loading"
   },
-  "015de8b7313f10f0a454d05523ce1c1fc97d698cd816a7e90bb7e9ea78d1548d": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T21:11:26.554304+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Distributed Ray Tracer",
-    "title_norm": "distributed ray tracer"
-  },
   "016af0a48c6196284d086152199778d5e1e6e9f822a46aaaf53287beed7f4555": {
     "category": "research",
     "posted": false,
@@ -14694,6 +14686,14 @@
     "source": "Hacker News AI keyword",
     "title": "Show HN: Spotting AI replies: humans 56%, Opus 92%",
     "title_norm": "show hn spotting ai replies humans 56 opus 92"
+  },
+  "1fdd10391b26468c115696362fd589a4531cfca93c951b4acaeca374de89d377": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-12T21:11:45.951034+00:00",
+    "source": "TechCrunch AI",
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "title_norm": "google may have paused its work with data labeling startup mercor"
   },
   "1fdf9d25828b1521247d215a49b7a7cc77da08b446a72a5bf8d22a2bec183439": {
     "category": "community_signal",
@@ -28815,6 +28815,14 @@
     "title": "Large AI companies 'desperate for compute' are crowding out Canadian startups",
     "title_norm": "large ai companies desperate for compute are crowding out canadian startups"
   },
+  "3c9da23c9928eeeb641f9af31911333b182bd70b93b70c5bc195ecd41377714b": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-12T21:11:45.951105+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "AI's newly minted millionaires want $20M starter homes close to the office",
+    "title_norm": "ais newly minted millionaires want 20m starter homes close to the office"
+  },
   "3ca0956361075cc88bacbacbac25afe9d04a0515fce160d6c4799869d6e75284": {
     "category": "research",
     "posted": false,
@@ -34847,6 +34855,14 @@
     "title": "Senate Democratic Caucus Voted to Create a Joint Select Committee on AI",
     "title_norm": "senate democratic caucus voted to create a joint select committee on ai"
   },
+  "49edc8f31fb7a0d92d58798d22ce17c6817d06181428c9ee3509242c90140181": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-12T21:11:45.951089+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Is your son giving his computer an allowance?",
+    "title_norm": "is your son giving his computer an allowance"
+  },
   "49efbd392db863fda1014439be547036eb81e7c356db665bf324a3fc34be19ce": {
     "category": "research",
     "posted": false,
@@ -35230,14 +35246,6 @@
     "source": "arXiv cs.CL",
     "title": "HumblePRM: Improving VLM Abstention in Ambiguous Situations through Process Reward Modeling",
     "title_norm": "humbleprm improving vlm abstention in ambiguous situations through process reward modeling"
-  },
-  "4b069cce4747d085a0c57192848838db6b5640e956f73437a44fe023e210b346": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T21:11:26.554407+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Solved High CPU usage when model fit in GPU, beware of -ngl -1 llama.cpp layers offloading to GPU and llama-fit-param",
-    "title_norm": "solved high cpu usage when model fit in gpu beware of ngl 1 llamacpp layers offloading to gpu and llamafitparam"
   },
   "4b07707e5bc95d9396c67a21c0619d6ce83e24426beeb34443635030a89c4ce6": {
     "category": "community_signal",
@@ -42726,6 +42734,14 @@
     "source": "arXiv cs.AI",
     "title": "Km-scale weather forecasts in regions with little to no data",
     "title_norm": "kmscale weather forecasts in regions with little to no data"
+  },
+  "5ada7254f70960a1bc324e8f6e3644f723d7d6cc3ed7ff06ee24c7485202ca7e": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-12T21:11:45.951117+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Paintings, Creative Destruction and Generative AI",
+    "title_norm": "paintings creative destruction and generative ai"
   },
   "5ae91bff08b3cb5cd063e1930c9990aa2124086dc2ae2817043d086b3270233a": {
     "category": "research",
@@ -51654,14 +51670,6 @@
     "source": "Hacker News AI keyword",
     "title": "The AI Drag on the Stock Market Is Worse Than It Looks",
     "title_norm": "the ai drag on the stock market is worse than it looks"
-  },
-  "6d193cf079f930dd189ab2c13676e7db801939e1268a9b99c750aca8246c2909": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T20:50:17.057561+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Help define the etiquette for AI use on products for humans",
-    "title_norm": "help define the etiquette for ai use on products for humans"
   },
   "6d21b9a0ea1ecf70d47332f2fa8385e66b55d8ed834bd499cabb1fa8bd1c6932": {
     "category": "research",
@@ -62094,14 +62102,6 @@
     "source": "Hugging Face Blog",
     "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
     "title_norm": "qvac transcribepsy2 more accurate multilingual speech recognition from phone to gpu"
-  },
-  "83fb287b3c249eba8a765362214b7492deac39b9c30de16538cbf445c47e0f9b": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T20:50:17.057599+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Ask HN: What % of HN is now AI-generated?",
-    "title_norm": "ask hn what of hn is now aigenerated"
   },
   "83fb5439cd58b2fc201eb19b5fc9eca5993fb7132fdb4eb111416f45df2623ec": {
     "category": "official_labs",
@@ -75187,7 +75187,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-12-20"
+    "last_slot": "2026-12-12-22"
   },
   "_queue": [],
   "a00100ca2b78e7c7b8e696ef9b200e1e752b777ba26012e3020aad5c0153ca46": {
@@ -79790,14 +79790,6 @@
     "title": "Copying Under Repetition: From Prefix Matching to Position Hashing",
     "title_norm": "copying under repetition from prefix matching to position hashing"
   },
-  "aa4aac03ccb169b8fe841084f3f80987e4bcdc152df8316dbbe754b540594b7e": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T21:11:26.554389+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Dougan Leak Exposes Concerted Effort to Infect AI",
-    "title_norm": "dougan leak exposes concerted effort to infect ai"
-  },
   "aa54efaf4b24a27ec87fa179c3a947cf53e909f72da91593e0e1bd9acbc07f53": {
     "category": "community_signal",
     "posted": false,
@@ -83549,14 +83541,6 @@
     "source": "Hacker News AI keyword",
     "title": "What do we lose when AI does science for us?",
     "title_norm": "what do we lose when ai does science for us"
-  },
-  "b1c7febb39e1226c18254980b3de8e7ed8147fc8094c892677a1935c7e45cc02": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T21:11:26.554366+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI is turning Apple's app review process into a nightmare for synth developers",
-    "title_norm": "ai is turning apples app review process into a nightmare for synth developers"
   },
   "b1c8801ef5670415d947ac18e49d480b366e51500916b7923ab88a1665565bc7": {
     "category": "research",
@@ -103326,14 +103310,6 @@
     "title": "Whose Side Are You On? A Framework and Benchmark for Assessing LLM Political Stances through Politicians Social Media Posts",
     "title_norm": "whose side are you on a framework and benchmark for assessing llm political stances through politicians social media posts"
   },
-  "dc781a0674d7c0a8e870ffea10ac9d9c0a38d29efa29bd3d04cb2033fbd0c830": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T20:50:17.057574+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Ask HN: Has AI coding changed who builds your internal tools?",
-    "title_norm": "ask hn has ai coding changed who builds your internal tools"
-  },
   "dc796aba7cc00f70040468c8c1c1a3fcbba930137e1b9c6d9bbb271f816998b9": {
     "category": "community_signal",
     "posted": false,
@@ -110413,14 +110389,6 @@
     "source": "OpenAI News",
     "title": "How Indeed uses AI to help evolve the job search",
     "title_norm": "how indeed uses ai to help evolve the job search"
-  },
-  "ec1ec261b9f5b8ddc05a58d7e3e6b28e5849a57cdfce0c327967477a867837b8": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T20:50:17.057509+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Show HN: Apron Chat Protocol",
-    "title_norm": "show hn apron chat protocol"
   },
   "ec23c6c601d2bd8ab42e0332c63c5db9050327dc45e82cf3e03ff6bcc1777d3e": {
     "category": "community_signal",
