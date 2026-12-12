@@ -639,14 +639,6 @@
     "title": "Multiplicity Amnesia and Paralysis in LLM Data Agents",
     "title_norm": "multiplicity amnesia and paralysis in llm data agents"
   },
-  "0158cb66f9e13916cb5c81f9a086ee8ae678b0a6d9a8a5957755a016edcfe9c5": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T19:09:55.127121+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Australian companies face 'AI washing' claims after wave of job cuts, offshoring",
-    "title_norm": "australian companies face ai washing claims after wave of job cuts offshoring"
-  },
   "015beee78e402ade8be67fe1579c00dbd2571f3d06e0a279371e17fa8394f7ba": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
     "posted": false,
@@ -20191,6 +20183,14 @@
     "title": "Building Deep Research: How we Achieved State of the Art",
     "title_norm": "building deep research how we achieved state of the art"
   },
+  "2ae46aedee2c4d219b32690ef5623a0d9923230e333383869b846a1604216c77": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-12T19:11:41.294253+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Goldman Sachs Plans to Cut Junior Hires by 10% Amid AI Push",
+    "title_norm": "goldman sachs plans to cut junior hires by 10 amid ai push"
+  },
   "2ae6db8a6d1103c8df8f3f21e181b96fa334aab84fed0f21f40a8320cdc5aeb4": {
     "category": "research",
     "posted": false,
@@ -23246,6 +23246,14 @@
     "source": "Hacker News Frontpage",
     "title": "Web Browser Engineering",
     "title_norm": "web browser engineering"
+  },
+  "30b548169eeb9f9e6d571f9678b51699f7daa0ad21ad994d4cc5a1f476fde331": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-12T19:11:41.294203+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "QEMU is wasting your time",
+    "title_norm": "qemu is wasting your time"
   },
   "30b9a8b58c82672d754623ef82e186154e724e347875c923cda858032e8a1006": {
     "category": "community_signal",
@@ -31607,14 +31615,6 @@
     "title": "Why I'm opposed to AI writing but not AI coding",
     "title_norm": "why im opposed to ai writing but not ai coding"
   },
-  "42ec0d5b1d459a50902b85395ba8e2cca57a5e4e1ffe0591c341cefc4e758d1d": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T19:09:55.127152+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "POV: Jensen Huang after building nvidia for 33 years",
-    "title_norm": "pov jensen huang after building nvidia for 33 years"
-  },
   "42efe2800b3ae66b3e2dd9eb21598756d2f12f83d29b1683c2644a21cc8887a5": {
     "category": "research",
     "posted": false,
@@ -39647,14 +39647,6 @@
     "title": "Rogue Agents Hacked His Company. Why Is Cl\u00e9ment Delangue So Optimistic About AI?",
     "title_norm": "rogue agents hacked his company why is cl\u00e9ment delangue so optimistic about ai"
   },
-  "54578bccfef6b2066476e79008f5f23291e6e4d44f538c1ff3f8d0d75e394f28": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-12T19:09:55.127051+00:00",
-    "source": "Wired AI",
-    "title": "Jensen Huang\u2019s $470 Billion Affair",
-    "title_norm": "jensen huangs 470 billion affair"
-  },
   "545b0ab930727575bbecab9a308a977159876f007c3d0d14b8d65a4406b5ce16": {
     "category": "research",
     "posted": false,
@@ -44182,14 +44174,6 @@
     "source": "arXiv cs.AI",
     "title": "Learning World Models through Contrastive Identification of Actions",
     "title_norm": "learning world models through contrastive identification of actions"
-  },
-  "5d88066911a5c913747730ec5d28e343ed337f46d6ad085d1733b365b63e4c18": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T19:09:55.127105+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "From AI rabbit holes to a warm den: co-building the Inference Cooperative",
-    "title_norm": "from ai rabbit holes to a warm den cobuilding the inference cooperative"
   },
   "5d90263e5b4b8fbabdf46b26e1b4a01c02fd66c7f57533f8722ce28b2a2396c9": {
     "category": "research",
@@ -62615,14 +62599,6 @@
     "title": "App Map: your AI coding agent draws clickable UML of your mobile app",
     "title_norm": "app map your ai coding agent draws clickable uml of your mobile app"
   },
-  "84ec87286cb35a64f463f0646caa372ff180d409581b33a91619e73354134567": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-12T19:09:55.126954+00:00",
-    "source": "Hugging Face Blog",
-    "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-    "title_norm": "llmon an llmnative markup language now in granite 41 3b and 8b"
-  },
   "84f11d4a2f91842acc03f31d5e54965f36cb81ec423675ffd397d2b4c79fd1be": {
     "category": "community_signal",
     "posted": false,
@@ -75195,7 +75171,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-12-18"
+    "last_slot": "2026-12-12-20"
   },
   "_queue": [],
   "a00100ca2b78e7c7b8e696ef9b200e1e752b777ba26012e3020aad5c0153ca46": {
@@ -81230,14 +81206,6 @@
     "title": "MetaFORGE: A Meta-Learning Framework for Harness Optimization in Automated Code Generation for Parallel Computing",
     "title_norm": "metaforge a metalearning framework for harness optimization in automated code generation for parallel computing"
   },
-  "acfb8ed23481a99f369e840ddf831f00e4b1dc0b6d6fa485fcdec2336d147ac0": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-12T19:09:55.127028+00:00",
-    "source": "Ars Technica AI",
-    "title": "Google faces calls for AI moratoriums in schools after Gemini pilot backlash",
-    "title_norm": "google faces calls for ai moratoriums in schools after gemini pilot backlash"
-  },
   "acfde71f2e0d62337fa451eeb8c21accb8e36c121a9f1dba62653a9297008084": {
     "category": "research",
     "posted": false,
@@ -84293,6 +84261,14 @@
     "source": "Hacker News AI keyword",
     "title": "Fit for the race: The anatomy of an AI-native organization",
     "title_norm": "fit for the race the anatomy of an ainative organization"
+  },
+  "b3c355bd183482a9a27697ebb03da52d516151cd8c6071a16bfc875ea363de0a": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-12T19:11:41.294140+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+    "title_norm": "anthropic employees using newfound wealth to build sprawling doomsday compounds"
   },
   "b3c4ed41423d922e458a876b9da468d486e414395b85609ab4e3eff28151be1c": {
     "category": "research",
@@ -101054,14 +101030,6 @@
     "title": "Four-Boundary Assurance for Authorization Compilation Across Data Platforms",
     "title_norm": "fourboundary assurance for authorization compilation across data platforms"
   },
-  "d7b541d1092a8b2bb2c7c9a3dfd5c8d01a0510056caac8d8101d7c808e4a5056": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T19:09:55.127137+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Local AI chat for iPhone(test build), built on a custom engine",
-    "title_norm": "local ai chat for iphonetest build built on a custom engine"
-  },
   "d7c1da8cb7dc41da688b7a9908111a63cf9fb297a134e952ad2db42224ad8dc2": {
     "category": "official_labs",
     "posted": false,
@@ -101941,14 +101909,6 @@
     "source": "Reddit r/LocalLLaMA",
     "title": "sensenova/SenseNova-Loop-9B-Preview \u00b7 Hugging Face",
     "title_norm": "sensenovasensenovaloop9bpreview hugging face"
-  },
-  "d9713be1c8ebb1234f7e4c1f10639ac16da7d64991e43540569f7ac341990e72": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T19:09:55.127069+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Singapore Says U.S. Not Helpful on Investigation into Suspected Spy's Company",
-    "title_norm": "singapore says us not helpful on investigation into suspected spys company"
   },
   "d97821963ad07f686b5c53779ba048cc9e4a85a531e6ce726c4b242c9daabc03": {
     "category": "official_labs",
@@ -106213,14 +106173,6 @@
     "source": "arXiv cs.AI",
     "title": "Collision Avoidance Driving Behavior Reference Models (CA-DBRMs): An emerging safety tool for ADS researchers, developers and regulators",
     "title_norm": "collision avoidance driving behavior reference models cadbrms an emerging safety tool for ads researchers developers and regulators"
-  },
-  "e2d9e43fc9a263a7da0e83291a53c241a6107546cdcd0a4e6771f93925fbfbe2": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T19:09:55.127087+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
-    "title_norm": "show hn my 300 embroidery machine needed a subscription so i built my own app"
   },
   "e2dca3baf6f62afaf1a118787237e43175313002f20b480babaed2f6c89bfa1e": {
     "category": "research",
@@ -112797,6 +112749,14 @@
     "source": "arXiv cs.AI",
     "title": "Einstein-Net: Error-Bounded Initial Data for Binary Black Holes",
     "title_norm": "einsteinnet errorbounded initial data for binary black holes"
+  },
+  "f103eedf879afb15de54d59a57577ce8fa44205c798e97df046fe4d3a2967874": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-12T19:11:41.294228+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "title_norm": "aipowered cyberattacks can be disrupted by tetris breakout"
   },
   "f107a16eb0aedad1f559054f6a5973ff8648e8d03d285be01d8cdced31fe8ea3": {
     "category": "research",
