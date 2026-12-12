@@ -50599,14 +50599,6 @@
     "title": "whisper base and an 11M param BERT i distilled from a 2B model, both running in the browser to caption videos",
     "title_norm": "whisper base and an 11m param bert i distilled from a 2b model both running in the browser to caption videos"
   },
-  "6aef2e966a59f85ca02be009f79662c274589726a3a77def306549cb866d6715": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T17:21:07.049215+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Nvidia -Jensen Huang Resign / Claude closing towards IPO - is again plot to slowdown open source - soon to affect huggingface",
-    "title_norm": "nvidia jensen huang resign claude closing towards ipo is again plot to slowdown open source soon to affect huggingface"
-  },
   "6aef9f147b28be49acc828c5690690927bcaa313dc032041b8f0dc1c7cc03ff2": {
     "category": "community_signal",
     "posted": false,
@@ -58254,6 +58246,14 @@
     "source": "arXiv cs.AI",
     "title": "CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents",
     "title_norm": "cfmoe decisionaligned credit factorization for mixtureofexperts agents"
+  },
+  "7b5de0c4e737fa97a22ac5432468f5255722cfd01a54ac58906762df221ac3bd": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-12T17:21:52.396248+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Southern Ocean nears ominous shell-dissolving threshold",
+    "title_norm": "southern ocean nears ominous shelldissolving threshold"
   },
   "7b60515d80d17b5cda01fde1de5fa494e055d4ba0351b12eb187b2c4e68d0b7c": {
     "category": "research",
@@ -96998,6 +96998,14 @@
     "title": "StrikeTwice: Reusable Graph Representations for Path Prediction",
     "title_norm": "striketwice reusable graph representations for path prediction"
   },
+  "ce0efe19f685a3b1a1b4dc04bb00470650342c3c9b1036a71893a1bc053b4937": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-12T17:21:52.396191+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "A critical Home Assistant bug",
+    "title_norm": "a critical home assistant bug"
+  },
   "ce133f89a1e70df6ea138d65acab1f7ee3f0bc9534b4c0123e80e1ea64ff0eea": {
     "category": "research",
     "posted": false,
@@ -115309,14 +115317,6 @@
     "source": "arXiv cs.CL",
     "title": "A Model of Diverse Sampling from Language Models",
     "title_norm": "a model of diverse sampling from language models"
-  },
-  "f5eeef2af00a1c181bf8f6fb2d74c68136a1a746a2cdb946b599be6cfd4f83f4": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T17:21:07.049150+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI Meeting Assistants Raise Eavesdropping Concerns and Discovery Headaches",
-    "title_norm": "ai meeting assistants raise eavesdropping concerns and discovery headaches"
   },
   "f5f4dbdc4ac619fbd45401f994c17a2cda7c5e8ce0a1060303b100ef7f75499a": {
     "category": "research",
