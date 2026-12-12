@@ -7239,6 +7239,14 @@
     "title": "On the science of autonomous research and discovery I",
     "title_norm": "on the science of autonomous research and discovery i"
   },
+  "0f864c9067380a3135eb96bb07c624c9a29f134cffe2a5005711952130a3b9d6": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-12T20:49:55.922578+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Acorn Computers co-founder Chris Curry has died",
+    "title_norm": "acorn computers cofounder chris curry has died"
+  },
   "0f9206c88c5663a5a481cd8be328ca1953e83bf6db362f4f4378b0fe01051419": {
     "category": "research",
     "posted": false,
@@ -13678,6 +13686,14 @@
     "source": "Hugging Face Blog",
     "title": "PRX Part 4: Our Data Strategy",
     "title_norm": "prx part 4 our data strategy"
+  },
+  "1dc99b611b2499a3b88164db8987de9abe06ce048ee9d7f334432d8aa41fb6b9": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-12T20:49:55.922464+00:00",
+    "source": "Google DeepMind Blog",
+    "title": "Developing Gemini 4 Argon responsibly and safely",
+    "title_norm": "developing gemini 4 argon responsibly and safely"
   },
   "1dcaa8ec568eaee3e246c489534e7d368421af097d43403a9f46cf24a88c61fc": {
     "category": "research",
@@ -25407,6 +25423,14 @@
     "title": "Show HN: Webrail \u2013 AI agents browsing without a browser (direct HTTP)",
     "title_norm": "show hn webrail ai agents browsing without a browser direct http"
   },
+  "353217afc4f706b5339de407629065a4820f98bc0f70c28c174d08c10ec6ab52": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-12T20:49:55.922534+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Record, train, and deploy from one place with Strands Agents, LeRobot, and Hugging Face Storage Buckets",
+    "title_norm": "record train and deploy from one place with strands agents lerobot and hugging face storage buckets"
+  },
   "35374d40516a1e5e72d6b50fbbe4ac1d0cae81cbbee11ecc19b21f40ce2c5a45": {
     "category": "community_signal",
     "posted": false,
@@ -36767,6 +36791,14 @@
     "title": "Auditing Evidence Use in LLM Judges: An Evidence-Contract Pilot",
     "title_norm": "auditing evidence use in llm judges an evidencecontract pilot"
   },
+  "4e31b829ae6885914a657352bbac8811fbc1f8727398eacb2a4f78ce30e284bb": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-12T20:49:55.922492+00:00",
+    "source": "Google DeepMind Blog",
+    "title": "Gemini 4 Argon: Built to solve your hardest problems",
+    "title_norm": "gemini 4 argon built to solve your hardest problems"
+  },
   "4e324623ab7ca6fee0e142410ae1fff634372bb9b83078fd1d25f73483da7134": {
     "category": "official_labs",
     "posted": false,
@@ -37574,6 +37606,14 @@
     "source": "arXiv cs.CL",
     "title": "Beyond LoRA vs. Full Fine-Tuning: Gradient-Guided Optimizer Routing for LLM Adaptation",
     "title_norm": "beyond lora vs full finetuning gradientguided optimizer routing for llm adaptation"
+  },
+  "50222d37d081c85f3bf8e6d4515ec9b99c9e6b2ae957be91732d5274133815ee": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-12T20:49:55.922565+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Show HN: No Slop UI",
+    "title_norm": "show hn no slop ui"
   },
   "502a83d5ae55e43a1d3609fe805d361583dba2cab9812c4a3d6bb21f5af23d7e": {
     "category": "community_signal",
@@ -39246,6 +39286,14 @@
     "source": "Ars Technica AI",
     "title": "Amazon takes another shot at productivity software, this time with AI agents",
     "title_norm": "amazon takes another shot at productivity software this time with ai agents"
+  },
+  "53911f98c21c784fce1ad32ff03581a81f8dabebaf6d23b86827f6c51a0cda80": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-12T20:49:55.922519+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Run fast, private agents on-device with LFM2.5-24B-A2B",
+    "title_norm": "run fast private agents ondevice with lfm2524ba2b"
   },
   "53933a2bcedb8336fdb17d7ada25d113982a92c339991829f5dd6ad82e5b7e30": {
     "category": "community_signal",
@@ -41454,6 +41502,14 @@
     "source": "Hacker News AI keyword",
     "title": "GenDB-V: AI-Generated and Formally Verified Database Systems",
     "title_norm": "gendbv aigenerated and formally verified database systems"
+  },
+  "57f8b7f378e9c39afee2b695124e64c9f4d434320943b412f6cfb54e9fb0229e": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-12T20:49:55.922551+00:00",
+    "source": "Hugging Face Blog",
+    "title": "What We Learned by Reproducing 2,200 papers from ICML",
+    "title_norm": "what we learned by reproducing 2200 papers from icml"
   },
   "57fde48a0d67f5045c152355718e527a70912d88a5ece904d1ab2b0f49261bed": {
     "category": "official_labs",
@@ -52335,6 +52391,14 @@
     "title": "Nystr\u00f6mformer: Approximating self-attention in linear time and memory via the Nystr\u00f6m method",
     "title_norm": "nystr\u00f6mformer approximating selfattention in linear time and memory via the nystr\u00f6m method"
   },
+  "6eaab463a55def8752bc46f2c536b71667c705dda0554f0b21cc44218f91b669": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-12T20:49:55.922449+00:00",
+    "source": "OpenAI News",
+    "title": "OpenAI appoints Dali Rajic as Chief Revenue Officer",
+    "title_norm": "openai appoints dali rajic as chief revenue officer"
+  },
   "6eb00456ec40904c7f55a8dff2076d1d90be041052fa2f3b0a71c6100860b93d": {
     "category": "research",
     "posted": false,
@@ -52734,6 +52798,14 @@
     "source": "Hacker News AI keyword",
     "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
     "title_norm": "aidriven scam economy persuasion knowledge consumer vulnerability empowerment"
+  },
+  "6f8368ac763b73731923fdf243c388a7d207e8e71307ee44061b49625d794f6b": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-12T20:49:55.922405+00:00",
+    "source": "OpenAI News",
+    "title": "The builder\u2019s guide to GPT\u20115.6",
+    "title_norm": "the builders guide to gpt56"
   },
   "6f86141507ef4ac97d7786d0cc902933a22d52b6d57c85aedebc6fde8ca9c86a": {
     "category": "community_signal",
@@ -66414,6 +66486,14 @@
     "source": "arXiv cs.CL",
     "title": "From PDF drilling reports to a trusted database: stage-by-stage evaluation of local language models against sensor records and engineer labels",
     "title_norm": "from pdf drilling reports to a trusted database stagebystage evaluation of local language models against sensor records and engineer labels"
+  },
+  "8d45898e533e591d4241f4c1821bbb7b4d6f05ca764b796c7fbe29eb68dd7bc4": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-12T20:49:55.922322+00:00",
+    "source": "OpenAI News",
+    "title": "Higgsfield takes AI video from 1 minute to over 10",
+    "title_norm": "higgsfield takes ai video from 1 minute to over 10"
   },
   "8d45b6cc5cb7067c8b4a9f0305c966b8dfbe5d707c82a786f851a2a4902f451f": {
     "category": "research",
@@ -90486,6 +90566,14 @@
     "title": "Newer AI models are swearing more, and it usually means they're failing",
     "title_norm": "newer ai models are swearing more and it usually means theyre failing"
   },
+  "c0986f6628d189a1ac370992d714e2906f134950b6ed170922abe5ac2caf0e49": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-12T20:49:55.922430+00:00",
+    "source": "OpenAI News",
+    "title": "Previewing Ultrafast mode: GPT-5.6 Sol at up to 14X the speed",
+    "title_norm": "previewing ultrafast mode gpt56 sol at up to 14x the speed"
+  },
   "c09f80e27471daf6dd41c53de93108b0e5eb29c34dbffda63e71eb0575c40ef2": {
     "category": "research",
     "posted": false,
@@ -101222,6 +101310,14 @@
     "title": "Can Generative Recommendation Reach Cold Items? A Temporal Perspective on Semantic-ID Generation",
     "title_norm": "can generative recommendation reach cold items a temporal perspective on semanticid generation"
   },
+  "d8531b3bebbaf6641750e3efb410170dc9d4eacb196bd3e1d8ae895c0bc27335": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-12T20:49:55.922506+00:00",
+    "source": "Google DeepMind Blog",
+    "title": "Introducing Gemini 3.7 Flash",
+    "title_norm": "introducing gemini 37 flash"
+  },
   "d8585322a24478e108cf83de92fcba46b7209a8cca76389dd59043389c4f3423": {
     "category": "research",
     "posted": false,
@@ -101717,6 +101813,14 @@
     "source": "arXiv cs.CL",
     "title": "FEND: Far-End Detection in Outbound Voice AI Calls",
     "title_norm": "fend farend detection in outbound voice ai calls"
+  },
+  "d96a2391b623b2cb26cccc9034a5b5415f5ab7d9111c82be0f5983c8615db4d0": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-12T20:49:55.922478+00:00",
+    "source": "Google DeepMind Blog",
+    "title": "Gemini 4 Argon for Robotics",
+    "title_norm": "gemini 4 argon for robotics"
   },
   "d96a697ea9be3d7ce8e4abbda05873045fd902e4f96934e022a473b8911d6aca": {
     "category": "research",
