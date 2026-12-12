@@ -1111,6 +1111,14 @@
     "title": "New York governor says she made \u2018over 500\u2019 reforms with the help of AI",
     "title_norm": "new york governor says she made over 500 reforms with the help of ai"
   },
+  "02592788b837243f28ca0db87ad6e80dbcc53035b0a27e975c1b0cb8079659c2": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-12T18:40:13.929862+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "OpenAI proves the abc conjecture [pdf]",
+    "title_norm": "openai proves the abc conjecture pdf"
+  },
   "025972469eb62468df7beb7b676d999d07aa07c53eaad3b2500115e67ec729e4": {
     "category": "research",
     "posted": false,
@@ -1774,14 +1782,6 @@
     "source": "OpenAI News",
     "title": "GPT-6 Astra: A new generation of intelligence",
     "title_norm": "gpt6 astra a new generation of intelligence"
-  },
-  "039c74dda2a3b52c28a0b12b00420fe402f71103895cc76c08c6a17f61353e96": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-12T18:26:02.567809+00:00",
-    "source": "TechCrunch AI",
-    "title": "United Airlines blocks AI agents from booking flights, citing cybersecurity risks",
-    "title_norm": "united airlines blocks ai agents from booking flights citing cybersecurity risks"
   },
   "039e9c58030f2f0a0f2c032b25ed1aa23f281886c7d18e1a5a72651268ab168f": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
@@ -43031,6 +43031,14 @@
     "title": "Optimizing AI Agents: Prompts vs. Weights (GEPA, GRPO) \u2013 Stanford CS329Z [video]",
     "title_norm": "optimizing ai agents prompts vs weights gepa grpo stanford cs329z video"
   },
+  "5b69826eead48a963c75ef963ac20caffa1fff8564f7b5d1ca73cdf7b0254da4": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-12T18:40:13.929789+00:00",
+    "source": "Google DeepMind Blog",
+    "title": "Introducing Gemini 4 Hydrogen",
+    "title_norm": "introducing gemini 4 hydrogen"
+  },
   "5b69cc56ce41c20ff028b10cf982052fb33f9957dc8acbdb776ac556e3bcdeeb": {
     "category": "research",
     "posted": false,
@@ -44270,14 +44278,6 @@
     "source": "arXiv cs.CL",
     "title": "Are We Really Measuring Forgetting? Pitfalls in Evaluating Machine Unlearning for Multimodal LLMs",
     "title_norm": "are we really measuring forgetting pitfalls in evaluating machine unlearning for multimodal llms"
-  },
-  "5dc2b4309a7101cb5b42da86ee2c791122ac7540d8b0136af3657b1d28246af3": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T18:26:02.567924+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Outlook is down, and so is Microsoft's status page",
-    "title_norm": "outlook is down and so is microsofts status page"
   },
   "5dc883adf998af62977c46641ea685c96be6f88a6d3eb25ea9df68de2dc113b5": {
     "category": "official_labs",
@@ -47535,14 +47535,6 @@
     "title": "Tell HN: Do not let AI use AWS in browser",
     "title_norm": "tell hn do not let ai use aws in browser"
   },
-  "648ab3e5a06f7ebf2df3816ebb776c9667531721f33fbde6e8e0d5c150095880": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-12T18:26:02.567897+00:00",
-    "source": "The Verge AI",
-    "title": "Oh, Palantir is \u2018progressive\u2019 now, is it?",
-    "title_norm": "oh palantir is progressive now is it"
-  },
   "648d18574de3510532b7beb518f4b56fa3065bf7245a832385b0613a2df0604c": {
     "category": "community_signal",
     "posted": false,
@@ -48598,6 +48590,14 @@
     "source": "Reddit r/LocalLLaMA",
     "title": "MoE and expert offloading on llama, exllamav3, strata on 9070XT",
     "title_norm": "moe and expert offloading on llama exllamav3 strata on 9070xt"
+  },
+  "66e32bd2c0c145a6803f4b2755dd028964dedd4394ebb99ca30dd8acd47b0a34": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-12T18:40:13.929918+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Employers in California Required to Announce AI-Based Layoffs Starting Jan. 1",
+    "title_norm": "employers in california required to announce aibased layoffs starting jan 1"
   },
   "66e3763e1e9c90cbfe92cb4b8376656cfaec664cd39a675e26ec276ac3be5a35": {
     "category": "community_signal",
@@ -55671,14 +55671,6 @@
     "title": "The Fed Has Exposed a $3T Risk in AI Stocks",
     "title_norm": "the fed has exposed a 3t risk in ai stocks"
   },
-  "75f01f65521c26b705c06dfdd9af672a8ae2ea21f20267951fbe3d00d1252664": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T18:26:02.567942+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Ask HN: Microsoft/Azure Outage?",
-    "title_norm": "ask hn microsoftazure outage"
-  },
   "75f26884ae626588ef5c7786fe7b88835d70703ae7137aab854d719d2b4254e3": {
     "category": "official_labs",
     "posted": false,
@@ -58294,14 +58286,6 @@
     "source": "arXiv cs.AI",
     "title": "A Multimodal AI Assistant for Longitudinal Chest X-Ray Reporting with Lines and Tubes",
     "title_norm": "a multimodal ai assistant for longitudinal chest xray reporting with lines and tubes"
-  },
-  "7b66a331e423f047b53ea1ec0dd8751b69573f5db201e06def816fd5a2231f08": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T18:26:02.567990+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Washing dishes at Denny's to rockstar of AI, the rise and fall of Jensen Huang",
-    "title_norm": "washing dishes at dennys to rockstar of ai the rise and fall of jensen huang"
   },
   "7b6e7aa6443ba80792e7b465112063d0821c0783e81090fe8e0c70c64b3b3f03": {
     "category": "official_labs",
@@ -68742,6 +68726,14 @@
     "source": "arXiv cs.CL",
     "title": "Clustering in pure-attention hardmax transformers and its role in sentiment analysis",
     "title_norm": "clustering in pureattention hardmax transformers and its role in sentiment analysis"
+  },
+  "92166f5e6b0d0983ad797ce56c50e91ebd5d1ffd1e6a5053d3bc981106e0182b": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-12T18:40:13.929891+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+    "title_norm": "mediatek ap driver wpa2wpa3 auth bypass sae key recovery preauth dos more"
   },
   "92194ca56ced0e54550fd164d2238e2c992067f327f6e58ce26f88f64538d72d": {
     "category": "community_signal",
@@ -102702,14 +102694,6 @@
     "title": "The AI labs are rumored to have results relevant to crypto",
     "title_norm": "the ai labs are rumored to have results relevant to crypto"
   },
-  "dae711ce2e54116536dac196720aaff3392225495a393cf8a015309dbc8b73b1": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T18:26:02.567972+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Air-LLM: Broadcasting AI Weights for Edge LLM Inference via RF Computing",
-    "title_norm": "airllm broadcasting ai weights for edge llm inference via rf computing"
-  },
   "dae9992927e484967efc65c25ae8e257a9fdb965c0d6971b55e2909635a4f31a": {
     "category": "research",
     "posted": false,
@@ -116965,14 +116949,6 @@
     "source": "Hacker News AI keyword",
     "title": "The NYT's new AI columnist was paid by an Anthropic investor",
     "title_norm": "the nyts new ai columnist was paid by an anthropic investor"
-  },
-  "f9a97f3898b370f3239ce75f2cf26375369497ecceca371d72cbfe60a65d8b77": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T18:26:02.568007+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Tell HN: Hardware flaws to confidential AI are probably worse than they let on",
-    "title_norm": "tell hn hardware flaws to confidential ai are probably worse than they let on"
   },
   "f9a9c07710474a37fa1e3c10e750c321543d04dbbe0203bf45fe756446b58e1a": {
     "category": "official_labs",
