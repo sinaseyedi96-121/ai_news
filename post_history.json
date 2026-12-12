@@ -15095,14 +15095,6 @@
     "title": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking",
     "title_norm": "from coverage to checking a posttraining recipe for systemverilog testbench stimulus and checking"
   },
-  "2095e6da1442ff37e64b9910fb5b9013bdd02e8b9070adc3c4dc3a2ff5da5f38": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T21:49:31.756657+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "I built a benchmark where LLMs reverse-engineer an audio codec, and the benchmark evolves",
-    "title_norm": "i built a benchmark where llms reverseengineer an audio codec and the benchmark evolves"
-  },
   "209d85f15eddcc7857eed1eee1235b33cbd94f657c1a17afcaef3ade85ea11eb": {
     "category": "research",
     "posted": false,
@@ -16918,6 +16910,14 @@
     "source": "arXiv cs.AI",
     "title": "Continual-ARC: Measuring Skill Acquisition over a Working Lifetime",
     "title_norm": "continualarc measuring skill acquisition over a working lifetime"
+  },
+  "241c8889f1586b2fcbca834dda5e8ede9ee131d1a3ce1e4b95f8d555ea0fa9a1": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-12T21:50:00.315190+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "The Making of a Market Maker (2025)",
+    "title_norm": "the making of a market maker 2025"
   },
   "241e9bd8a3c4288c48280dad28ddc071453222cc3bc90730f23e5b3104df3455": {
     "category": "research",
@@ -41654,6 +41654,14 @@
     "source": "arXiv cs.AI",
     "title": "NaviGATE: Noise-Aware Dual-View Generation for Multimodal Knowledge Graph Reasoning",
     "title_norm": "navigate noiseaware dualview generation for multimodal knowledge graph reasoning"
+  },
+  "58333316475edd4ddfb6ca81c182ab8c3dabd0f73ce359f431aea6d458c7ca36": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-12T21:50:00.315175+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Claude Ultra Plan now only 10x Pro",
+    "title_norm": "claude ultra plan now only 10x pro"
   },
   "5836d36b0cc28e565f54bc861023c70c003ca613771568cd0c9093aaeabfaa31": {
     "category": "research",
@@ -104662,6 +104670,14 @@
     "title": "Mach2: Scientific Discovery Platform with Deterministic Execution Constraints",
     "title_norm": "mach2 scientific discovery platform with deterministic execution constraints"
   },
+  "df73bc4f50e29083132eacb1ef4749eea8b977f10244a56ddb2ac30f11a2a082": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-12T21:50:00.315123+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+    "title_norm": "zinc an ocaml bytecode cpu on fpga"
+  },
   "df76531bd000db57b4aec40a88a9ba4b73b073be4b2faf5280eec41be4fc2c1a": {
     "category": "research",
     "posted": false,
@@ -110661,14 +110677,6 @@
     "source": "The Verge AI",
     "title": "The UN fails to agree on rules regulating \u2018killer robots\u2019",
     "title_norm": "the un fails to agree on rules regulating killer robots"
-  },
-  "ec8f1446e55023ecbe6581383013c3888a286d2027050474b03d2cce9e7cc7c7": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T21:49:31.756623+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Can AI chair a multilateral negotiation?",
-    "title_norm": "can ai chair a multilateral negotiation"
   },
   "ec9167a4ecbbee2058f4da6670b801712637f02997d3094769ad9d2e7cc0f678": {
     "category": "official_labs",
@@ -118589,14 +118597,6 @@
     "source": "arXiv cs.CL",
     "title": "How Much is Left? LLMs Linearly Encode Their Remaining Output Length",
     "title_norm": "how much is left llms linearly encode their remaining output length"
-  },
-  "fdae90c81d9610a51fb83d0bcbff23a0a5f5d28d489d3e9aa500789112b421f0": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-12T21:49:31.756556+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: Buildout, Harmonies-based game to build AI Lab",
-    "title_norm": "show hn buildout harmoniesbased game to build ai lab"
   },
   "fdaea1299f2288471446eceec82d081b25ff95d662b6807faf71fb594b2d3b2a": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
