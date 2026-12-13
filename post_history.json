@@ -11239,14 +11239,6 @@
     "title": "Language Models Compare Quantities Using Number-specific and Unit-specific Heuristics",
     "title_norm": "language models compare quantities using numberspecific and unitspecific heuristics"
   },
-  "188f9e636534e490a4dfcd6b21ce2fb9b538b47e7b803f78bff1607048eb0e34": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-13T15:21:11.512364+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "U.S. October PPI Rises 6.5% YoY, Highest in Nearly Four Years",
-    "title_norm": "us october ppi rises 65 yoy highest in nearly four years"
-  },
   "189356ef99ea6c4676e7af38e53dd22d0d50de72324930e209b3b26d35a6f91e": {
     "category": "official_labs",
     "posted": false,
@@ -22743,6 +22735,14 @@
     "title": "Designs by Gestalt, the AI model that beat professional designers",
     "title_norm": "designs by gestalt the ai model that beat professional designers"
   },
+  "30153793f11c1ad6bd6dfec6e2c37e3b0073df83746b6dddfda2adc6954f7ead": {
+    "category": "unofficial_lab_mirrors_VERIFY_FIRST",
+    "posted": false,
+    "seen_at": "2026-12-13T15:24:37.594487+00:00",
+    "source": "Cohere Blog (unofficial)",
+    "title": "Cohere Expands Its Sovereign AI Platform with AISLE and cubic",
+    "title_norm": "cohere expands its sovereign ai platform with aisle and cubic"
+  },
   "3019eb4ed6c9b81cc3558f45b1f503d0151f2efc04ee47d117a8f7709ea46413": {
     "category": "research",
     "posted": false,
@@ -33286,14 +33286,6 @@
     "source": "arXiv cs.AI",
     "title": "Coverage as a Constraint: Learning Dual-Ascent Calibration for Conformal Quantile Forecasting",
     "title_norm": "coverage as a constraint learning dualascent calibration for conformal quantile forecasting"
-  },
-  "46b0c4a5699458e19be0898b57311debe3f8bd0825f90080cc89a6beb201999c": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-13T15:21:11.512456+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "A technical vision for the Haskell ecosystem",
-    "title_norm": "a technical vision for the haskell ecosystem"
   },
   "46b3e364b73731677062f4a9768f7e118174d4b13989c0d576352836c297c4f5": {
     "category": "official_labs",
@@ -75718,6 +75710,14 @@
     "title": "Urbex: Agentic Spatial Grounding for City-Scale 3D Scenes",
     "title_norm": "urbex agentic spatial grounding for cityscale 3d scenes"
   },
+  "a1a155869f34d37e4359106a5e94cc6f61ddee3b1506ed264e1ff45fc3a12e9d": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-13T15:24:37.594557+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Running Qwen 3.5 4B locally with Ollama and OpenCode",
+    "title_norm": "running qwen 35 4b locally with ollama and opencode"
+  },
   "a1ae8561b195e3a1bc80f08c90a319dfa058d0bff8bde69721c052517e89e850": {
     "category": "community_signal",
     "posted": false,
@@ -84486,14 +84486,6 @@
     "title": "NeuronSpark-Vision: Parameter-Matched Spiking Visual Towers for Frozen Multimodal Models",
     "title_norm": "neuronsparkvision parametermatched spiking visual towers for frozen multimodal models"
   },
-  "b53103b0ebf97fd23bdabe1e1e6db62b747e0c9753382cd34a5936825a08c8c8": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-13T15:21:11.512528+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Jonathan Blow \u2013 If AI Solved Coding, Why Is My Software Still the Same? [video]",
-    "title_norm": "jonathan blow if ai solved coding why is my software still the same video"
-  },
   "b53216bbe57357bb82e0c0832a9b96e2370dfd53a5c9d7c6514f0a1be1c46144": {
     "category": "research",
     "posted": false,
@@ -90277,14 +90269,6 @@
     "source": "Hacker News AI keyword",
     "title": "Show HN: Hook and Cliff \u2013 which AI short-drama story lanes are growing this week",
     "title_norm": "show hn hook and cliff which ai shortdrama story lanes are growing this week"
-  },
-  "c0b6f006ddd0733444d6d7d1ada8834073dc66a794194ace6b4758247413e2c6": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-13T15:21:11.512492+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: Langfuse AI Gateway, open source rust gateway to trace every LLM call",
-    "title_norm": "show hn langfuse ai gateway open source rust gateway to trace every llm call"
   },
   "c0b793cd96e60edf3b11c60520dc659c2fea73ccef189ef1874f4e4943491949": {
     "category": "research",
@@ -113477,6 +113461,14 @@
     "source": "arXiv cs.CL",
     "title": "BFloat16 Writeback Freezing Makes LLM Unlearning Fragile to Wide-Gap Four-Bit Quantization",
     "title_norm": "bfloat16 writeback freezing makes llm unlearning fragile to widegap fourbit quantization"
+  },
+  "f3b27f98a270bb0df28913266fcd4dcfe3b31f5816ffb720546157f0e488e93c": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-13T15:24:37.594578+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Microsoft president Smith:AI accident could hit critical infrastructure \u226460 days",
+    "title_norm": "microsoft president smithai accident could hit critical infrastructure 60 days"
   },
   "f3b44e7cab513548e7c6f19ea7a203a5a47c3ff199c4e0b950b20cc8e380a000": {
     "category": "community_signal",
