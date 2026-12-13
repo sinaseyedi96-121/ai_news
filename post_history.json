@@ -6695,14 +6695,6 @@
     "title": "Strengthening NATO and allied cyber defenses with AI",
     "title_norm": "strengthening nato and allied cyber defenses with ai"
   },
-  "0e8228ab3ad4055940afd58c25ded1b35c52403ce27fbbe65938797886c5a75c": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-13T12:37:13.638655+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: AI News Agg \u2013 Know what's trending in AI news",
-    "title_norm": "show hn ai news agg know whats trending in ai news"
-  },
   "0e82d8998833621ad9c9d4a868b3fa853ac8b7bff6ddfee6c0a999eed463befc": {
     "category": "official_labs",
     "posted": false,
@@ -9823,14 +9815,6 @@
     "title": "IBM Spyre AI Accelerator Card (75W PCIe Card with 128GB of LPDDR5)",
     "title_norm": "ibm spyre ai accelerator card 75w pcie card with 128gb of lpddr5"
   },
-  "15506b7a38928ab85e9114c959b0f86edb3ba186d20ac8b3317fe2e18a73bbd0": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-13T12:37:13.638698+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "A Multilingual, Code Switching Tiny Model",
-    "title_norm": "a multilingual code switching tiny model"
-  },
   "1554b8ab79858e7ffa0d91908a017ea9b8e51b1df966e216c5008944aec89ba8": {
     "category": "research",
     "posted": false,
@@ -11622,6 +11606,14 @@
     "source": "arXiv cs.AI",
     "title": "From Quantity to Quality: Cross-Domain Spatial-Temporal Imputation for Water Quality Data with Missing Values",
     "title_norm": "from quantity to quality crossdomain spatialtemporal imputation for water quality data with missing values"
+  },
+  "1972a6107d7cc016e042577c535c6d7718b92a32634391969262b9d5dec605c7": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-13T12:43:21.137645+00:00",
+    "source": "Google DeepMind Blog",
+    "title": "Opening the datasets behind our AI weather models",
+    "title_norm": "opening the datasets behind our ai weather models"
   },
   "1973e67e30819848d701affc837aac45c3c61d33dcc1cd71a276ea701ee64e5e": {
     "category": "research",
@@ -14766,6 +14758,14 @@
     "source": "arXiv cs.AI",
     "title": "AI-Guided Discovery of Magnetism in a Trinuclear Fe2Ni Metal-Organic Framework",
     "title_norm": "aiguided discovery of magnetism in a trinuclear fe2ni metalorganic framework"
+  },
+  "200a5d3dd39c6bfb7a20192865ba844eee2602b52233f3070983235051951aad": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-13T12:43:21.137567+00:00",
+    "source": "OpenAI News",
+    "title": "The EU\u2019s next chapter in AI is agentic",
+    "title_norm": "the eus next chapter in ai is agentic"
   },
   "2010756b6165f3bb763018337ce1af7396b2f7fb9d410727a74c17eefc9331eb": {
     "category": "community_signal",
@@ -24607,6 +24607,14 @@
     "title": "Our new blog for science",
     "title_norm": "our new blog for science"
   },
+  "33c45f5c53d60599532efe4e81228745f01f5d9d0aecd15215c7ba8432fb5f8f": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-13T12:43:21.137787+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Nix and AI: A Heavenly Match",
+    "title_norm": "nix and ai a heavenly match"
+  },
   "33ceebccb05482d41c8cbc4e6e147b62202ff53f290812c2ac859a9b97e11ca8": {
     "category": "official_labs",
     "posted": false,
@@ -30894,6 +30902,14 @@
     "source": "arXiv cs.AI",
     "title": "WorldEdge: Persistent Task-Driven World Expansion",
     "title_norm": "worldedge persistent taskdriven world expansion"
+  },
+  "41775e13df44388618376dd9d22a090b5d46d6fcff24fbd7952e42a6c03fd0f5": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-13T12:43:21.137756+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Dockhold \u2013 Tell your AI tool \"put this online\" and the app stays on",
+    "title_norm": "show hn dockhold tell your ai tool put this online and the app stays on"
   },
   "417988db39c938e80ea33ddc3231c2b666be5eeb4529508937b11f8f0d1bd155": {
     "category": "research",
@@ -41630,14 +41646,6 @@
     "source": "OpenAI News",
     "title": "Reinforcement learning with prediction-based rewards",
     "title_norm": "reinforcement learning with predictionbased rewards"
-  },
-  "5870aa196469a1f8915897deaa7b89713af065b1852884184b81c089da56be84": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-13T12:37:13.638686+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "An open character, made by AI",
-    "title_norm": "an open character made by ai"
   },
   "5871889c15dd3766229372d293bc268b62d7e6b8a37b7022569469bde7459959": {
     "category": "research",
@@ -58158,14 +58166,6 @@
     "source": "arXiv cs.AI",
     "title": "PriVisE-Bench: Benchmarking Human-Grounded Contextual Privacy Reasoning of Vision Language Models over Whole-Scene Images",
     "title_norm": "privisebench benchmarking humangrounded contextual privacy reasoning of vision language models over wholescene images"
-  },
-  "7b6327d724837cfa82fcfca9f6308d1453014e3499e0602d8c4b1acd0b7dc13b": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-13T12:37:13.638670+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI has proved that a theory underpinning fundamental physics is trustworthy",
-    "title_norm": "ai has proved that a theory underpinning fundamental physics is trustworthy"
   },
   "7b64d19e823540a5b3d601634f0bf7f0bff415511d252113ecf7efa7ccdd661e": {
     "category": "research",
@@ -75806,14 +75806,6 @@
     "title": "Stop Removing Stopwords: How an Inherited Preprocessing Default Distorts Legal Text-as-Data",
     "title_norm": "stop removing stopwords how an inherited preprocessing default distorts legal textasdata"
   },
-  "a17f152d477fce8ebb46c8456a53ac8f1de4def84155cf5cc855056eb7abb1fe": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-13T12:37:13.638509+00:00",
-    "source": "TechCrunch AI",
-    "title": "Jensen Huang didn\u2019t show confidence in his successor, report says",
-    "title_norm": "jensen huang didnt show confidence in his successor report says"
-  },
   "a181ded160f8f4e6c2d029a3d318d7ac47d63a5b9968e8c26f721b9d0b0e19c4": {
     "category": "community_signal",
     "posted": false,
@@ -85670,6 +85662,14 @@
     "title": "DevTape \u2013 Open protocol and 3.9MB Rust CLI for recording dev/AI sessions (.tape)",
     "title_norm": "devtape open protocol and 39mb rust cli for recording devai sessions tape"
   },
+  "b76b11a1199f73b7027f051c73b169df83c2a00e9a8c2e410a485803d662c4b8": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-13T12:43:21.137687+00:00",
+    "source": "Google DeepMind Blog",
+    "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+    "title_norm": "google deepmind and singapore government collaborate to build finetuned ai model for scam detection"
+  },
   "b76d9dc78efa66f38967f82110bc6dffe1b7b274abd36ba88f1429769eb82aa0": {
     "category": "research",
     "posted": false,
@@ -85749,14 +85749,6 @@
     "source": "Hacker News AI keyword",
     "title": "Report evaluates manipulation risks by AI models",
     "title_norm": "report evaluates manipulation risks by ai models"
-  },
-  "b790ef257fc3d1721f2b1f333776088dd30c0c26fbcf944edd315686a965a3f6": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-13T12:37:13.638585+00:00",
-    "source": "The Verge AI",
-    "title": "Let\u2019s talk about Jensen Huang\u2019s many affairs!",
-    "title_norm": "lets talk about jensen huangs many affairs"
   },
   "b795bb6ad8a3948957029bcb9711978de3ee819749ef6aa807e00a5457014ee5": {
     "category": "research",
@@ -89582,6 +89574,14 @@
     "title": "OpenAI for Healthcare",
     "title_norm": "openai for healthcare"
   },
+  "bedf90e080a84620844ef299a664f3776837211e109cd710e7489c4d77c8ee4f": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-13T12:43:21.137727+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Engineered fabric cools skin by up to 12\u00b0C in extreme heat",
+    "title_norm": "engineered fabric cools skin by up to 12c in extreme heat"
+  },
   "bee456f3098d126d670363bde2071258cfc2a1f10d7e8b2c6ad845467aa9507b": {
     "category": "official_labs",
     "posted": false,
@@ -90061,14 +90061,6 @@
     "source": "Hugging Face Blog",
     "title": "HuggingFace, IISc partner to supercharge model building on India's diverse languages",
     "title_norm": "huggingface iisc partner to supercharge model building on indias diverse languages"
-  },
-  "c008dac7120a468a5b9d956e8bb39c914f1f7f7bb58bf28f57b3162477ef5ff0": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-13T12:37:13.638606+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "\"Doomsday: Friday, 13 November, A.D. 2026 (1960)",
-    "title_norm": "doomsday friday 13 november ad 2026 1960"
   },
   "c00c990dba25538f31fbb88debb0d3611ed914d5987f222f9b3d6602bf2f1b4f": {
     "category": "research",
@@ -111846,14 +111838,6 @@
     "title": "Compromising Global Passport, Visa and Immigration Systems",
     "title_norm": "compromising global passport visa and immigration systems"
   },
-  "ef85fa0e9e1c44298c774d2a48c5c445f4b618cb23e65755313759f44d03472a": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-13T12:37:13.638640+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Image to Image AI: Transform Any Photo with a Prompt",
-    "title_norm": "image to image ai transform any photo with a prompt"
-  },
   "ef935fda21318cae55da518c0b0c1eb83df81006b9540755fdea56cb6d50a812": {
     "category": "official_labs",
     "posted": false,
@@ -114989,14 +114973,6 @@
     "source": "Hacker News AI keyword",
     "title": "OpenAI paying up to $8000 for 5 days per month helping local businesses adopt AI",
     "title_norm": "openai paying up to 8000 for 5 days per month helping local businesses adopt ai"
-  },
-  "f66508a04d1333b788a65a76802dabba8cf16aa2e7fe65624ad85a56544498a2": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-13T12:37:13.638624+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI Room Design from Your Photo \u2013 2 Free Designs",
-    "title_norm": "ai room design from your photo 2 free designs"
   },
   "f66b07d3b661a2c516ad8efc793aa51576690d06391ba4b03b0d9877eb9858de": {
     "category": "research",
