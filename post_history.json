@@ -19335,14 +19335,6 @@
     "title": "Anthropic starts trading on Wall Street",
     "title_norm": "anthropic starts trading on wall street"
   },
-  "29500354d3b7f4e92ee512c41fa49b3c74c05387e4b97263ccb9f0dba09c7905": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-13T19:36:11.080711+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Weight Space Programming for Quantization: Nace quants achieve up to 2x better KL divergence for Qwen 9B, 27B, 35B & Flash Next [GGUF]",
-    "title_norm": "weight space programming for quantization nace quants achieve up to 2x better kl divergence for qwen 9b 27b 35b flash next gguf"
-  },
   "2950669c7431b317e8e8e0cad1f903e4ab7cf250c3bdf6b289e46a41ba70a3ea": {
     "category": "community_signal",
     "posted": false,
@@ -36878,6 +36870,14 @@
     "source": "OpenAI News",
     "title": "Financial services",
     "title_norm": "financial services"
+  },
+  "4f352acfe5e20c04b7f8e330268ffb8d023c8240c097022027fe8ef19d88da06": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-13T19:37:06.909911+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Google Fi adds Verizon as a second 5G network",
+    "title_norm": "google fi adds verizon as a second 5g network"
   },
   "4f39d1f3152017c286d32b3476e3b528e35dbbcc610a7ee9aec7de7d81e4acef": {
     "category": "community_signal",
@@ -64703,6 +64703,14 @@
     "title": "Accurate scientific data curation and citation verification with Google Antigravity",
     "title_norm": "accurate scientific data curation and citation verification with google antigravity"
   },
+  "8a444db9c67922eaa1fae0c22df2e3e3af75d49bb13e1ac16103e5de99ccc2eb": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-13T19:37:06.909933+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Design Docs Are All You Need: An AI-Native Machine-Learning Performance Tool",
+    "title_norm": "design docs are all you need an ainative machinelearning performance tool"
+  },
   "8a4520cb5a66698379c4866e85b19442e591046fe3d30936ab6c4cbfffcd68c7": {
     "category": "community_signal",
     "posted": false,
@@ -87830,6 +87838,14 @@
     "title": "From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents",
     "title_norm": "from denial to detour how recovery hints enable authorization bypass in llm agents"
   },
+  "bc4995efb4b30f7a9d83893e00747544a57b36981eb2349a356697cfaad40aa9": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-13T19:37:06.909954+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Battleship Island: What Hashima Tells Us About the AI Credit Boom",
+    "title_norm": "battleship island what hashima tells us about the ai credit boom"
+  },
   "bc50618becf56c24e3b3d035204291e2ed2194a85c75f5b034e8c89c8295146f": {
     "category": "research",
     "posted": false,
@@ -94869,6 +94885,14 @@
     "source": "arXiv cs.CL",
     "title": "Knowledge Access Control for Large Language Models: Foundations, Frameworks, and Techniques",
     "title_norm": "knowledge access control for large language models foundations frameworks and techniques"
+  },
+  "caef79540627ec14a874f76ab9f0e97f43393054a20a80c63d823e880d947b87": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-13T19:37:06.909840+00:00",
+    "source": "TechCrunch AI",
+    "title": "Claude users\u2019 biggest request is AI safety",
+    "title_norm": "claude users biggest request is ai safety"
   },
   "caefdb769a37f65b83ea93ef0e46b129a80d3cda3055aa3c56fbc0cd7f26a66b": {
     "category": "research",
@@ -109341,14 +109365,6 @@
     "source": "OpenAI News",
     "title": "How GPT-5.6 fuses frontier intelligence with frontier efficiency",
     "title_norm": "how gpt56 fuses frontier intelligence with frontier efficiency"
-  },
-  "eb758c2555aebeaec8e6fbd0e92c017eb6a65869477436cfeeec01aecc12bff5": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-13T19:36:11.080642+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Nvidia looks for successor after exit of CEO Jensen Huang, shake the AI industry",
-    "title_norm": "nvidia looks for successor after exit of ceo jensen huang shake the ai industry"
   },
   "eb796a07f31d6c3d8cf325b073f50439e59d01165be731e80f8a6ae042f4a7da": {
     "category": "official_labs",
