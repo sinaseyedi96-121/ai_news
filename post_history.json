@@ -51175,14 +51175,6 @@
     "title": "STAIRS-Former: Spatio-Temporal Attention with Interleaved Recursive Structure Transformer for Offline Multi-task Multi-agent Reinforcement Learning",
     "title_norm": "stairsformer spatiotemporal attention with interleaved recursive structure transformer for offline multitask multiagent reinforcement learning"
   },
-  "6e165b5015c17f95b74271f509aa2122444775386e9680e3aff48666937afc71": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-14T09:11:34.034107+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Can open-weight LLMs can predict the effects of weight edits without running the model (9B\u201330B)",
-    "title_norm": "can openweight llms can predict the effects of weight edits without running the model 9b30b"
-  },
   "6e1a726c4b3b580bbadba5a24998ba3ccba63b5d141c61c03a47e4b8852ff95b": {
     "category": "community_signal",
     "posted": false,
@@ -55190,14 +55182,6 @@
     "source": "Hacker News AI keyword",
     "title": "AI Software Factories Were a Mistake",
     "title_norm": "ai software factories were a mistake"
-  },
-  "7735fad61696f2fd379ea92aa16f0c64821af47a84850af6475b1d0464ef1b6f": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-14T09:11:34.034043+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Why a NAT VPS can cost $1: the economics of an IPv4 address",
-    "title_norm": "why a nat vps can cost 1 the economics of an ipv4 address"
   },
   "77379494a7c6b8c789d7bde9560cb6cde87f8ed81317cdde59ad7b0fd3152aaa": {
     "category": "research",
@@ -73907,7 +73891,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-14-08"
+    "last_slot": "2026-12-14-10"
   },
   "_queue": [],
   "a00100ca2b78e7c7b8e696ef9b200e1e752b777ba26012e3020aad5c0153ca46": {
@@ -84173,6 +84157,14 @@
     "source": "arXiv cs.CL",
     "title": "Do Language Models Need a Trainable Input Embedding Table? Fixed Minimal Token Codes at 1.7B-Class Scale",
     "title_norm": "do language models need a trainable input embedding table fixed minimal token codes at 17bclass scale"
+  },
+  "b6fd21b072f490e6b7e1365115789365524c4473155cca10e0f2c77f93563fb5": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-14T09:20:57.123414+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Opus and Sonnet keep breaking written rules in skills",
+    "title_norm": "opus and sonnet keep breaking written rules in skills"
   },
   "b6fd346b0fc8a2278bcfce3acce51d085b2fd844f701e7a8540b7abd7e476846": {
     "category": "research",
@@ -98630,6 +98622,14 @@
     "title": "AI Engineer Code Summit 2026",
     "title_norm": "ai engineer code summit 2026"
   },
+  "d6a401c9ac48d2c9df5cbdadf5319918f1ad4a92a93f950294d979b1f48ef744": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-14T09:20:57.123496+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Is Qwen becoming the backbone of the AI industry?",
+    "title_norm": "is qwen becoming the backbone of the ai industry"
+  },
   "d6a49307f123ea0aa35066c2fc90dbf94c3994848b50effd748ca3be1850b71f": {
     "category": "research",
     "posted": false,
@@ -98885,6 +98885,14 @@
     "source": "arXiv cs.AI",
     "title": "When Skills Fail to Compose: Compatibility and Retention in Language Models",
     "title_norm": "when skills fail to compose compatibility and retention in language models"
+  },
+  "d74910f5b9354c21fb8288208a3cab3b23f87938312ef0eff3cacc8bfa171242": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-14T09:20:57.123484+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "The climate case for AI has not been made",
+    "title_norm": "the climate case for ai has not been made"
   },
   "d74e2f5d4c28926b48dc6718821d5e4567f133054fdf92c29fed26fb228cb144": {
     "category": "community_signal",
@@ -106957,6 +106965,14 @@
     "source": "arXiv cs.CL",
     "title": "TRIM: Achieving Extreme Sparsity with Targeted Row-wise Iterative Metric-driven Pruning",
     "title_norm": "trim achieving extreme sparsity with targeted rowwise iterative metricdriven pruning"
+  },
+  "e9125313c4d6ab8bc30a83bad750e177d94a2d8ebe3cd7b58dadebea48ffb280": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-14T09:20:57.123468+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "A free AI code editor that runs on your own models",
+    "title_norm": "a free ai code editor that runs on your own models"
   },
   "e9167e656930e3f1b73261c9a788f5db63117cf4ab761db67ca77af9283c2f81": {
     "category": "official_labs",
