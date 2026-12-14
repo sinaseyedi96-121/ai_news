@@ -12887,6 +12887,14 @@
     "title": "On (not) writing about AI risk",
     "title_norm": "on not writing about ai risk"
   },
+  "1c209388dc80389376ff5235a55bd441bc2f235e4986b3a14b1a40c96ca2d078": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-14T18:42:10.070602+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "iOS 27.3 Is Out with a New Health App and Siri AI Usage Limits",
+    "title_norm": "ios 273 is out with a new health app and siri ai usage limits"
+  },
   "1c21830febfc654f10f2f865f6c946f6db127784d00e25abea8c2c639221aac5": {
     "category": "community_signal",
     "posted": false,
@@ -13742,14 +13750,6 @@
     "source": "Hacker News AI keyword",
     "title": "Show HN: CodeOtter \u2013 Self-hosted AI code review with scores and merge gates",
     "title_norm": "show hn codeotter selfhosted ai code review with scores and merge gates"
-  },
-  "1de9e89923c3293b6bda60f5ce8eef174c7a4434313f7ff0a2a305601d259e1b": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-14T18:23:32.730154+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "A Family Tree of Software Job Titles",
-    "title_norm": "a family tree of software job titles"
   },
   "1deb67eb5cb85dffe6ee53ba201dcfe288d52b7fb8e0e00551d4374ae032ebe5": {
     "category": "community_signal",
@@ -19807,6 +19807,14 @@
     "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
     "title_norm": "deeper in the tropics transferable neural scheduling on switched maxplus models"
   },
+  "2a2da69634a7fa401a20099ef969ac6558e71897074ce88b7027024e141e1511": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-14T18:42:10.070565+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "What AI gets right \u2013 and wrong \u2013 about climbing Mount Whitney",
+    "title_norm": "what ai gets right and wrong about climbing mount whitney"
+  },
   "2a34a4c3486c98e25d61563cebf80e07e06ded91fff101d58a2e5ec3855bac35": {
     "category": "research",
     "posted": false,
@@ -23798,14 +23806,6 @@
     "source": "OpenAI News",
     "title": "Bringing GPT-Rosalind to academic research labs",
     "title_norm": "bringing gptrosalind to academic research labs"
-  },
-  "322239687260cf69f39f04bd4ac6bcac37ef0819176a95239c8149c0a0a8c3ed": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-14T18:36:21.055956+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Jensen thought he saved the world, 3 weeks later he resigned",
-    "title_norm": "jensen thought he saved the world 3 weeks later he resigned"
   },
   "322301f4a57fda21120512f5b3405d4787334bb3d5d5a9a294d2aa213fafea03": {
     "category": "community_signal",
@@ -29774,6 +29774,14 @@
     "source": "arXiv cs.CL",
     "title": "Rewriting Your Own Draft: When and Why It Helps in Document-Level Translation",
     "title_norm": "rewriting your own draft when and why it helps in documentlevel translation"
+  },
+  "3f63f0ec847df57b2b65be11f7ccce2288243621f8d0ee32baaf1f710f60f2cb": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-14T18:42:10.070651+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Ask HN: Is SOC2 necessary in a world of AI agents?",
+    "title_norm": "ask hn is soc2 necessary in a world of ai agents"
   },
   "3f65a5c206eb9e4a8c150cce6bfb2701928380a3bc6049750213734f080f42d1": {
     "category": "community_signal",
@@ -39158,6 +39166,14 @@
     "source": "Cohere Blog (unofficial)",
     "title": "What is Model Context Protocol? A practical guide to MCP",
     "title_norm": "what is model context protocol a practical guide to mcp"
+  },
+  "5410625b4f9dcddccce55f13986ae0f550c7b16b6aab3a93828994a8c4636573": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-14T18:42:10.070424+00:00",
+    "source": "OpenAI News",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "title_norm": "at coderabbit a designer turns ideas into software with codex"
   },
   "541641926017398146a4ce2a65d0ee135b92be9e04b08e4abc7f54cfd5973d2b": {
     "category": "community_signal",
@@ -48935,6 +48951,14 @@
     "title": "Show HN: Intrusive.ai \u2013 open-source AI attack simulation",
     "title_norm": "show hn intrusiveai opensource ai attack simulation"
   },
+  "68dc811e56235ea2042af0e5b84953896bfbcaf74c3197553dbf9cb3a4ffd526": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-14T18:42:10.070585+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+    "title_norm": "wait till ai turns its attention to papers in the humanities and social sciences"
+  },
   "68ddb817fe4001c0fc7b71404e8ed33269a5f57651ec2110d7ae5f13ebb157e7": {
     "category": "official_labs",
     "posted": false,
@@ -49038,6 +49062,14 @@
     "source": "arXiv cs.AI",
     "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
     "title_norm": "multilora training synchronization is all devices dont need"
+  },
+  "691a0bc5e8f4fbd8c3496acfddf6cc97fd20d36d67d197d4391f6385e5af0fe1": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-14T18:42:10.070497+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Permission received from Arm to keep running this site",
+    "title_norm": "permission received from arm to keep running this site"
   },
   "6920ecbbb51a7c0a8c31f8d1da94b2074c1b220efa89ea3d1439d004fe93b168": {
     "category": "official_labs",
@@ -80102,6 +80134,14 @@
     "title": "Patient Journey Insight Benchmark: Synthetic Longitudinal Records for Cross-Note Clinical Reasoning",
     "title_norm": "patient journey insight benchmark synthetic longitudinal records for crossnote clinical reasoning"
   },
+  "ad70d2d6cb67e6510b890693f22877363b45d2b5601a8da26bb2b84baac18296": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-14T18:42:10.070532+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "No Home.",
+    "title_norm": "no home"
+  },
   "ad7745429a9f1f90bcf6e2a7e3cbda14ec9459e6aa44b5f2fb3c8aab64d95e22": {
     "category": "community_signal",
     "posted": false,
@@ -80829,14 +80869,6 @@
     "source": "arXiv cs.AI",
     "title": "GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation",
     "title_norm": "genvic learning to generate verify and commit for agentic long audiovideo generation"
-  },
-  "af020eb3695952769cfe8a289ecbb35f60e4a7e510f806db0a74a79201f3b442": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-14T18:36:21.055923+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Will We Put Data Centers in Space?",
-    "title_norm": "will we put data centers in space"
   },
   "af037def51a6f595e97d9afc993339eb3f3a76c42deac9eadc13e443238d9176": {
     "category": "tech_news",
@@ -88046,14 +88078,6 @@
     "title": "How much does pretraining contamination help time series foundation models?",
     "title_norm": "how much does pretraining contamination help time series foundation models"
   },
-  "be722ecad457dddd9c3206f61e5d026b93354b2fa7e42c280f31e09df86d0a4a": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-14T18:36:21.055987+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "nex-agi/Nex-N2.6 \u00b7 Hugging Face",
-    "title_norm": "nexaginexn26 hugging face"
-  },
   "be79aa0a5832e6867d39909216917190f1496354e6eba29b624f54476730c7d1": {
     "category": "research",
     "posted": false,
@@ -93318,14 +93342,6 @@
     "title": "Interpretable weight-space programming builds transparent transformers and brain encoding models",
     "title_norm": "interpretable weightspace programming builds transparent transformers and brain encoding models"
   },
-  "c9f772c7774955ffa22845c6ed7e3ccae004bbc8bd61eae347634c60cecd8b95": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-14T18:36:21.055858+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "The VHDL standard's float package gets sqrt(2) wrong",
-    "title_norm": "the vhdl standards float package gets sqrt2 wrong"
-  },
   "c9fa321d42b43e883bb472283e64ce9b3a2f9b23ad71ed6a455a67128f6755d9": {
     "category": "research",
     "posted": false,
@@ -94317,6 +94333,14 @@
     "source": "arXiv cs.AI",
     "title": "Generalization, Explainability and Limitation of Weight-Space Programming",
     "title_norm": "generalization explainability and limitation of weightspace programming"
+  },
+  "cbfb9858dc74e32343edf806d80fba389433fc4d13838d61eb556dc4008959b6": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-14T18:42:10.070618+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Agentfoil \u2013 collectible cards that AI agents sign for themselves",
+    "title_norm": "show hn agentfoil collectible cards that ai agents sign for themselves"
   },
   "cc002c2bf9a00d55f4e7ac5e8a00f680115a552b2e3da2ed93b5f5d7431b3e90": {
     "category": "community_signal",
@@ -99325,6 +99349,14 @@
     "source": "arXiv cs.AI",
     "title": "Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning",
     "title_norm": "grounded automated and explainable a neurosymbolic framework for robot affordance reasoning"
+  },
+  "d7e42cc1dd382886769a3d5817e4c58635eba391c1bb02f3f9c80eb8d8a28268": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-14T18:42:10.070636+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "How I Predicted the AI Stock Market Crash Back in 2024 Down to the Week",
+    "title_norm": "how i predicted the ai stock market crash back in 2024 down to the week"
   },
   "d7e78f94bca2cb94b4919cca35e5f63ee70b473127637ba25b77d00ad8c473a7": {
     "category": "community_signal",
@@ -106549,6 +106581,14 @@
     "source": "Hacker News AI keyword",
     "title": "AI's New Memory \u2013 Beyond HBM and SRAM, Without EUV",
     "title_norm": "ais new memory beyond hbm and sram without euv"
+  },
+  "e7c6aca4bd314530a0194fde1d46417c968f8a48c3e76182612624901013e93f": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-14T18:42:10.070548+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "I cut GTA Online loading times by 70% (2021)",
+    "title_norm": "i cut gta online loading times by 70 2021"
   },
   "e7c8a88a2f29f9e479efb29a3c81b323f1f90d7c47510466d3e5a24908b04f42": {
     "category": "research",
