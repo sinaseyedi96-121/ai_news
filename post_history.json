@@ -14079,14 +14079,6 @@
     "title": "Hacked 2013 Recon Jet sports glasses into a Linux camera/voice AI assistant",
     "title_norm": "hacked 2013 recon jet sports glasses into a linux cameravoice ai assistant"
   },
-  "1ed6c2a0f5a907499243d72d051f98e69011758085bb2187720f03ca5476caea": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-14T14:49:59.646055+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Show HN: Fursoy \u2013 Out-of-order RV64IMAFDV core in SystemVerilog (Linux 6.6)",
-    "title_norm": "show hn fursoy outoforder rv64imafdv core in systemverilog linux 66"
-  },
   "1ed73d333638045f66af166c3b76018e52677763ba04c20d4c34e16dda362bcd": {
     "category": "research",
     "posted": false,
@@ -30239,6 +30231,14 @@
     "title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies",
     "title_norm": "passcritic a phasesemantic critic with onlinetooffline memory for deployed visionlanguageaction policies"
   },
+  "4093e079d1be8365d18244e9faa4c24776b05e8fba9c887b87398919d7c2362e": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-14T14:51:19.965989+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+    "title_norm": "show hn an opensource linter for skillmd where every rule quotes the docs"
+  },
   "4094d4340f9e66f9e2fcbdf55d52c8459c6b02d6daa5c6c2ae592ebcd92aa22f": {
     "category": "official_labs",
     "posted": false,
@@ -31622,6 +31622,14 @@
     "source": "arXiv cs.AI",
     "title": "Heads-Up Agentic Interactions: Opportunities and Challenges",
     "title_norm": "headsup agentic interactions opportunities and challenges"
+  },
+  "43a81cfc7e7e5173b093650a438023e28872c2da9cb9326a73d6c5c80e9b4242": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-14T14:51:19.966046+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "How long does a Rust rewrite take with AI?",
+    "title_norm": "how long does a rust rewrite take with ai"
   },
   "43ae09e5aee3b3312b05933b31051e93b15575394e25d401153bf6ad162dd786": {
     "category": "research",
@@ -38302,14 +38310,6 @@
     "source": "arXiv cs.AI",
     "title": "BioELX: Context-Aware Cross-lingual Biomedical Entity Linking without Task-Specific Supervision",
     "title_norm": "bioelx contextaware crosslingual biomedical entity linking without taskspecific supervision"
-  },
-  "529d65553fb48fbffe328b2665628eafc332e4e64d8680bba07bc71ae5c2c324": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-14T14:49:59.646070+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Show HN: A terminal-native idle factory game, written in Rust with ratatui",
-    "title_norm": "show hn a terminalnative idle factory game written in rust with ratatui"
   },
   "52acde45dfc99aa322b8c3b330112c4b676d170c53aa55f427758fdaa92ec253": {
     "category": "research",
@@ -80846,14 +80846,6 @@
     "title": "Signal is blocking Gemini and Siri AI from reading your screen",
     "title_norm": "signal is blocking gemini and siri ai from reading your screen"
   },
-  "af7f8d8cd3854a599b3ab421d5233f6dc3f1639e5547e45c4641768cdbf677f2": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-14T14:49:59.645978+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Show HN: Agweb \u2013 a browser for agents that stays out of your way",
-    "title_norm": "show hn agweb a browser for agents that stays out of your way"
-  },
   "af801fa32a97b759c6aa4ab9f9084f38a8f9a693b37d5ebe212f63eeb22d25e9": {
     "category": "official_labs",
     "posted": false,
@@ -100102,14 +100094,6 @@
     "title": "meituan-longcat/LongCat-Video-Avatar-1.6 \u00b7 Hugging Face",
     "title_norm": "meituanlongcatlongcatvideoavatar16 hugging face"
   },
-  "d9ef4046338ac5736c39ad2f9f70150efb6370075034fbbf6ff2f562ce586610": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-14T14:49:59.646037+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Show HN: Lampka \u2013 a Windows PDF reader whose dark mode keeps figures in colour",
-    "title_norm": "show hn lampka a windows pdf reader whose dark mode keeps figures in colour"
-  },
   "d9f3aba65c6551ebcbfe5a4b8d4835b3fe4bfa94ddeadaeb78c7ad51a7407d7a": {
     "category": "community_signal",
     "posted": false,
@@ -110429,14 +110413,6 @@
     "source": "Hacker News AI keyword",
     "title": "Guess WHO reinvents integration for AI: fewer tokens, faster calls, less compute",
     "title_norm": "guess who reinvents integration for ai fewer tokens faster calls less compute"
-  },
-  "f08d6988b9d47f058425e72fef669157e95f428cb22bbd574913909577cfb4aa": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-14T14:49:59.646083+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "How to Keep an App Out of Siri AI on iPhone",
-    "title_norm": "how to keep an app out of siri ai on iphone"
   },
   "f08da4187f4047030e9a0e42e12db61be69dca37596a3b1695a1a3a1ced77337": {
     "category": "community_signal",
