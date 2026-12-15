@@ -5367,14 +5367,6 @@
     "title": "Show HN: PayWords \u2013 Cut HTTP 402 AI fees from 30\u00a2 to $0.0077 per 1k calls",
     "title_norm": "show hn paywords cut http 402 ai fees from 30 to 00077 per 1k calls"
   },
-  "0a59902f45aab8925b48fd93e2c017f893bd82440b11c64ad6d6dbe80ca0e659": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-15T21:10:02.790983+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI rivals tackle one of physics' deepest mathematical challenges",
-    "title_norm": "ai rivals tackle one of physics deepest mathematical challenges"
-  },
   "0a5a7efefc080a32a2778eb911c82ee5a1e455db6c5a077b74b928c5e0ecb234": {
     "category": "community_signal",
     "posted": false,
@@ -11951,6 +11943,14 @@
     "title": "Position-Aware Machine-Generated Text Detection via Contrastive Likelihood Trajectories",
     "title_norm": "positionaware machinegenerated text detection via contrastive likelihood trajectories"
   },
+  "186f727486d615ea38333a13f8168e2334250fe261cd2d34f19d6803d2de7210": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-15T21:13:08.917717+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Show HN: AMDA \u2013 Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+    "title_norm": "show hn amda run cuda binaries on amd gpus without rocm 10 mb pure rust"
+  },
   "1875c9e76d6b288b3d9d237c9a99db19b77dc3bd82469346be477e71df4d8fec": {
     "category": "research",
     "posted": false,
@@ -14766,14 +14766,6 @@
     "source": "arXiv cs.CL",
     "title": "Beyond Aggregate WER: In-domain Adaptation, Learner Speech, Code-Switching, and Speaker Attribution in Online Spanish Learning Classrooms",
     "title_norm": "beyond aggregate wer indomain adaptation learner speech codeswitching and speaker attribution in online spanish learning classrooms"
-  },
-  "1e1b19913bad04a67d93c77efa812565e33cdb07b23399d43d6cddc2672850f8": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-15T21:10:02.791015+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Ask HN: What do coding interviews look like in the age of AI?",
-    "title_norm": "ask hn what do coding interviews look like in the age of ai"
   },
   "1e1cbf4c4fc23ccb2cdcb860a19aa22cac7ee9ab5a4c00ed15ba4b1f0c41cafd": {
     "category": "community_signal",
@@ -68615,14 +68607,6 @@
     "title": "Gemma Scope 2: helping the AI safety community deepen understanding of complex language model behavior",
     "title_norm": "gemma scope 2 helping the ai safety community deepen understanding of complex language model behavior"
   },
-  "8ca9e6bb10745d8ab8288a02733716fb10cf488b89d878a60272fc4c7aead4d1": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-15T21:10:02.791087+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "BigMoeOnEdge outperforms Strata and colibri on 8-16 GB cards and Mac and you can run any model",
-    "title_norm": "bigmoeonedge outperforms strata and colibri on 816 gb cards and mac and you can run any model"
-  },
   "8cad933a121d8b62c9d44d0c6af8f69876e1ca8890c7c2322ec0ea515f8c010f": {
     "category": "official_labs",
     "posted": false,
@@ -77939,7 +77923,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-15-20"
+    "last_slot": "2026-12-15-22"
   },
   "_queue": [],
   "a00100ca2b78e7c7b8e696ef9b200e1e752b777ba26012e3020aad5c0153ca46": {
@@ -83334,6 +83318,14 @@
     "title": "Nvidia tightens chip controls with new hires and tracking requirements",
     "title_norm": "nvidia tightens chip controls with new hires and tracking requirements"
   },
+  "ab546075fe29a37cfcc9507e4929cec1ea5a8734ab823443a0e0dd03fa07d3fd": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-15T21:13:08.917626+00:00",
+    "source": "The Verge AI",
+    "title": "The New York Times reaches AI licensing deal with Google",
+    "title_norm": "the new york times reaches ai licensing deal with google"
+  },
   "ab54fc8c0108daf0a0b209b0c74409db757026649eed1a548c06f51be44329d0": {
     "category": "community_signal",
     "posted": false,
@@ -85469,14 +85461,6 @@
     "source": "arXiv cs.AI",
     "title": "Metric Shift: Predicting Expensive Scientific Measurements from Cheap Ones",
     "title_norm": "metric shift predicting expensive scientific measurements from cheap ones"
-  },
-  "afc92c41d7392bf3276645a04d35de71119620f137ce432f077010054587fc8e": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-15T21:10:02.790920+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Protomaps: Self-hosting map tiles has gotten cheap and easy",
-    "title_norm": "protomaps selfhosting map tiles has gotten cheap and easy"
   },
   "afcfc55c6d8c2c3ba9b3a504ae8a2ec1dacc20b16f501f5ac4996993ca30e6ff": {
     "category": "community_signal",
@@ -89221,14 +89205,6 @@
     "source": "OpenAI News",
     "title": "Defining and evaluating political bias in LLMs",
     "title_norm": "defining and evaluating political bias in llms"
-  },
-  "b804e0646c25ba411c097b19e981dcf122000d569a81a0a44d21376e65003958": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-15T21:10:02.791059+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Llama.cpp performance improvement over time (Gemma4 models)",
-    "title_norm": "llamacpp performance improvement over time gemma4 models"
   },
   "b806fde8303450ae422299ea91d32f93c256a89bf07c5628c9a14b97a2746d51": {
     "category": "research",
