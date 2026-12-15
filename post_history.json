@@ -1631,14 +1631,6 @@
     "title": "Attribution Through the Decoder: Prediction-Space Explanations for Structured Outputs",
     "title_norm": "attribution through the decoder predictionspace explanations for structured outputs"
   },
-  "030d490fb3c485cf73ae479ffc4371ae40263e60eea64a7ca2f2b78b3b3836a5": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-15T18:13:25.093180+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: Pocket Garden \u2013 a player interface to over 130 AI based web games",
-    "title_norm": "show hn pocket garden a player interface to over 130 ai based web games"
-  },
   "031306ff8ae25f00a0aaf2b62069800b4b6311c81ce58bbf079fe9f848bcdcce": {
     "category": "research",
     "posted": false,
@@ -5391,6 +5383,14 @@
     "title": "SAM 3.1: Faster and More Accessible Real-Time Video Detection and Tracking With Multiplexing and Global Reasoning",
     "title_norm": "sam 31 faster and more accessible realtime video detection and tracking with multiplexing and global reasoning"
   },
+  "0a6f115665021abbe01ddf8fefeb0ccc5098dd93969797b5930ec57a97876bee": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-15T18:17:45.003394+00:00",
+    "source": "Ars Technica AI",
+    "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+    "title_norm": "google announces lyria 4 music ai with more creative control"
+  },
   "0a6fbb2939497112126058e2a2b6269acda0e3d9cfaa9c8870a47566568a43d6": {
     "category": "research",
     "posted": false,
@@ -5686,14 +5686,6 @@
     "source": "arXiv cs.AI",
     "title": "Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges",
     "title_norm": "agentic intelligence at the edge lifecycles orchestration and systemlevel challenges"
-  },
-  "0b2fc640416a4b1b77b6bba5009b189a14032e9cf2f1db971a633c78f9285d18": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-15T18:13:25.092937+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "How AI will change engineering leadership in 2027",
-    "title_norm": "how ai will change engineering leadership in 2027"
   },
   "0b3a846de0b6f819a7fa4535e20440fe2276af04d18012b5ece3d745fd88f44b": {
     "category": "research",
@@ -8190,6 +8182,14 @@
     "source": "OpenAI News",
     "title": "Three lessons for creating a sustainable AI advantage",
     "title_norm": "three lessons for creating a sustainable ai advantage"
+  },
+  "1074f41efc593d0b13107c20f8bd18d0d97704b5449761345fba35be7716d42b": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-15T18:17:45.003447+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Winamp clone in a 55kb HTML file",
+    "title_norm": "winamp clone in a 55kb html file"
   },
   "107541edd9477cc2e45f8375676df35477bf1916ddec4a8ebba865309bfcad3d": {
     "category": "community_signal",
@@ -11663,6 +11663,14 @@
     "title": "SLICR: Strategy Logic-Guided Multi-Agent Reinforcement Learning",
     "title_norm": "slicr strategy logicguided multiagent reinforcement learning"
   },
+  "17ed63382734bfc3ef5cccb42808afc4ed6a0425a8a7dbdec11df7c84a41a439": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-15T18:17:45.003370+00:00",
+    "source": "The Verge AI",
+    "title": "Google\u2019s Lyria 4 lays out a song\u2019s structure before generating it",
+    "title_norm": "googles lyria 4 lays out a songs structure before generating it"
+  },
   "17f1859d27bd69a9dfea63559a9ce239ac5b2266d6955d8b632165ea724122a6": {
     "category": "research",
     "posted": false,
@@ -12918,14 +12926,6 @@
     "source": "Hacker News AI keyword",
     "title": "Cloudflare Signs $8.6B Computing Deal with Top AI Lab",
     "title_norm": "cloudflare signs 86b computing deal with top ai lab"
-  },
-  "1aa2ccb8a96c4e1450d08c97e3f7359cfbb09355a0dd230a10bff2233192c35c": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-15T18:13:25.093225+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Villanova2 - a VillanovaAI Collection",
-    "title_norm": "villanova2 a villanovaai collection"
   },
   "1aa3d2d5bbf03812c7cbfc2509dc82a86903d54fc86a70f9ddc290e2587ff664": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
@@ -22087,14 +22087,6 @@
     "title": "Self-Upgrading Embodied Agents",
     "title_norm": "selfupgrading embodied agents"
   },
-  "2c667d9f9feec8e3fabb6656561846139b1859216ca6e1d9b0120a59f988c399": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-15T18:13:25.093209+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "MoE offload on a 3090: prefill 345 -> 466 t/s by tuning cudaMemcpy (Qwen3.6 35B-A3B)",
-    "title_norm": "moe offload on a 3090 prefill 345 466 ts by tuning cudamemcpy qwen36 35ba3b"
-  },
   "2c686db14c2a9aa6a3c643abeaeb0ddab7430a3f570b138ebe802065fd6f1e8c": {
     "category": "official_labs",
     "posted": false,
@@ -23134,14 +23126,6 @@
     "source": "Hacker News AI keyword",
     "title": "Show HN: Open-source MCP server to check AI search crawler readiness",
     "title_norm": "show hn opensource mcp server to check ai search crawler readiness"
-  },
-  "2e68885e6c3691518986e98404503cbb20fbee6565c905efc996aead9eb744ef": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-15T18:13:25.093006+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "We handed our lives to closed software. AI is about to show us the cost",
-    "title_norm": "we handed our lives to closed software ai is about to show us the cost"
   },
   "2e6b2b2b2fccf527158562716f341f4e12e749c7393b949dddc3d3a36ca2fa4e": {
     "category": "community_signal",
@@ -25502,14 +25486,6 @@
     "source": "Hugging Face Blog",
     "title": "H Company's new Holo2 model takes the lead in UI Localization",
     "title_norm": "h companys new holo2 model takes the lead in ui localization"
-  },
-  "32b37ac6f0f1162d352a81a2b0faf94b33669ccf9acbaf5ad4660778cc2f9656": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-15T18:13:25.093166+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Top scorer in South Korea tax exam admits AI cheating",
-    "title_norm": "top scorer in south korea tax exam admits ai cheating"
   },
   "32bd4ffb02394fef2ab68f7a93838821bf73c97874b25b470f00f723ee98dbf3": {
     "category": "community_signal",
@@ -28567,14 +28543,6 @@
     "title": "Safety overview: GPT-6 Astra",
     "title_norm": "safety overview gpt6 astra"
   },
-  "3922444dd13238f93b6418576c6c1ad5e97eebb8159d918d16b52c885f46f843": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-15T18:13:25.093075+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: Attest \u2013 Test what AI agents do, not just what they say",
-    "title_norm": "show hn attest test what ai agents do not just what they say"
-  },
   "3923a9d1361fdbbb9557400f0e463c18d2c2c6ad3b25730395f832ce034c1857": {
     "category": "research",
     "posted": false,
@@ -29454,14 +29422,6 @@
     "source": "arXiv cs.AI",
     "title": "PRECEPT: Security Self-Improvement of Coding Agents via Evolving Principles",
     "title_norm": "precept security selfimprovement of coding agents via evolving principles"
-  },
-  "3ad0c0dae562f868866d55cd1550738c8f3155c7c0e8a61f7345abf4a1e1b497": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-15T18:13:25.093040+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "NY AI Rules: Confidential Reports, Daily Fines, and a Kill Switch Wish List",
-    "title_norm": "ny ai rules confidential reports daily fines and a kill switch wish list"
   },
   "3ad9793696bb03dfc0002962f0215ca2c9a9528aa4e64879faa74c400614dabf": {
     "category": "community_signal",
@@ -31470,6 +31430,14 @@
     "source": "arXiv cs.AI",
     "title": "Deriving Probabilistic Argumentation: Semantics as Equilibria of One Canonical Game",
     "title_norm": "deriving probabilistic argumentation semantics as equilibria of one canonical game"
+  },
+  "3f2ae2b1f277eed91e82b7d6e1e197ac2ba21ccc52d95997258f88f2278b7255": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-15T18:17:45.003459+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+    "title_norm": "beals conjecture has been solved by openai pdf"
   },
   "3f2e082227a4a9afb701ea9d839c64b735944f718ac9d3723cd511fe0cc3676e": {
     "category": "community_signal",
@@ -35206,6 +35174,14 @@
     "source": "Hacker News Frontpage",
     "title": "Letter to a Junior Technical Writer",
     "title_norm": "letter to a junior technical writer"
+  },
+  "470c3da240f30e89a18916ad8aa08d9780053c990b7302239b26ece0f26c5584": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-15T18:17:45.003345+00:00",
+    "source": "Hugging Face Blog",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "title_norm": "nvidia kumolabs tabular language prediction model brings tabular incontext learning to llms"
   },
   "4712002a023699df3a9e2a26320b3b5264d240dfe1f5c0e3f9a485cb10079f4b": {
     "category": "community_signal",
@@ -64023,14 +63999,6 @@
     "title": "Amazon releases open-weight AI model as potential China crackdown looms",
     "title_norm": "amazon releases openweight ai model as potential china crackdown looms"
   },
-  "831f2a0a91b172faac8048cd0c42692e2e6ebecd5290d1eb979fbd2dd5f677b2": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-15T18:13:25.093197+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "1Cat-vLLM vs Strata",
-    "title_norm": "1catvllm vs strata"
-  },
   "832a12c8f33a104e2b49b2d1442be1d80f1153a18abe85ca9b9a201d94b80ba6": {
     "category": "official_labs",
     "posted": false,
@@ -71478,6 +71446,14 @@
     "source": "arXiv cs.AI",
     "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
     "title_norm": "operator language model a world model of pdes with the precision of numerical solvers"
+  },
+  "92acb3847d54a67060f1112e5063af3d4cff5af742b7f9df4f3fef8e38184abe": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-15T18:17:45.003488+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Spaghettification on the Way to the AI Singularity",
+    "title_norm": "spaghettification on the way to the ai singularity"
   },
   "92bc91c67c205df92af22598a66c1cadfab16eafd5193b2de2f285e00005cb8e": {
     "category": "research",
@@ -96702,6 +96678,14 @@
     "title": "Anthropic's blockbuster IPO could test fears about an AI bubble",
     "title_norm": "anthropics blockbuster ipo could test fears about an ai bubble"
   },
+  "c6f69cb6981c8bfd8f3562b8ed9ce72ffac425d67a79510460408759c8b49d87": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-15T18:17:45.003317+00:00",
+    "source": "Google DeepMind Blog",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "title_norm": "how gemini 4 is helping scientists accelerate their research"
+  },
   "c6f9f537aecf314d0517de91675bcd7544ef61227473b3776907d339f36118bb": {
     "category": "community_signal",
     "posted": false,
@@ -97973,6 +97957,14 @@
     "source": "arXiv cs.AI",
     "title": "Collaborative Token Reduction with Reconstruction Distillation for Vision Transformer",
     "title_norm": "collaborative token reduction with reconstruction distillation for vision transformer"
+  },
+  "c9b5a9a09b4f2f0f04c9b60ec7fe6b1014396637e7e93ad7401ab4be13d0f8ca": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-15T18:17:45.003474+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Purr \u2013 review tool for AI generated code",
+    "title_norm": "show hn purr review tool for ai generated code"
   },
   "c9ba203858442ed83b23e71a6fcb7c59bef7d9c4f361e6a6060a6319eaf53f29": {
     "category": "official_labs",
@@ -99781,6 +99773,14 @@
     "source": "arXiv cs.CL",
     "title": "Sense-Based Annotation of Geographical Nouns in Ancient Greek and Latin: A Diachronic Study with LLMs",
     "title_norm": "sensebased annotation of geographical nouns in ancient greek and latin a diachronic study with llms"
+  },
+  "cd6dcf87ed3a689344fe020a91171c1988957980c6d3b4dbd579f2c5a5ac2525": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-15T18:17:45.003430+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Kyber \u2013 An OSS in-database reactivity engine for live queries in Postgres",
+    "title_norm": "kyber an oss indatabase reactivity engine for live queries in postgres"
   },
   "cd75608cd7396197d35fcaa7e19f00278b45c06a687b21a8799000f6255556d0": {
     "category": "official_labs",
@@ -105438,6 +105438,14 @@
     "title": "Nanolize Code with Agents",
     "title_norm": "nanolize code with agents"
   },
+  "da2b2ad689c4194ae74d8f5caab3767779a9b87a3c018c09bd979c5fafd083cf": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-15T18:17:45.003415+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+    "title_norm": "windows testing 2 new sub system ntbasic and trustedapp"
+  },
   "da2e25e33948ead46c611e9576ccd4660f4b515cae05937dda4a20f94798b5ce": {
     "category": "research",
     "posted": false,
@@ -110406,14 +110414,6 @@
     "title": "Gemma 4: Byte for byte, the most capable open models",
     "title_norm": "gemma 4 byte for byte the most capable open models"
   },
-  "e48f6dd4b1ad8c2328c4fa8ae4057493e61bbd85166c66b90e94450b54e496fb": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-15T18:13:25.093150+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: Local AI Video Agent",
-    "title_norm": "show hn local ai video agent"
-  },
   "e49046282a075fa0a4929e5e4cc647b97a5b50834b79902cbe480ec7c385eef2": {
     "category": "research",
     "posted": false,
@@ -110901,14 +110901,6 @@
     "source": "arXiv cs.AI",
     "title": "A Multimodal Dataset of Academic Writing Under Generative AI, Human-teacher and Rule-based Analytics Support",
     "title_norm": "a multimodal dataset of academic writing under generative ai humanteacher and rulebased analytics support"
-  },
-  "e59ce02dc84c2499ef5c4297d749f429b46d0b7554fb77855cedb35499461ecd": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-15T18:13:25.093122+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "How AI is likely to change Germany's job market",
-    "title_norm": "how ai is likely to change germanys job market"
   },
   "e59eeac6f00502c53a2c552aefd0a331cf987dba7db0bf7e7032ba64b97b0b42": {
     "category": "official_labs",
@@ -117382,6 +117374,14 @@
     "title": "Ask HN: Tips/suggestions to build a software/AI \"Personal Assistant\"?",
     "title_norm": "ask hn tipssuggestions to build a softwareai personal assistant"
   },
+  "f32437f6f03eec581593db0143720b9ea4cfd349e5b37364bc248291e8bdf573": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-15T18:17:45.003233+00:00",
+    "source": "Google DeepMind Blog",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "title_norm": "lyria 4 evolving music generation into coproduction"
+  },
   "f3255b3b41387e7c0dc55d6ddbdd9df758402a872ad769b81dfe64ce291bd048": {
     "category": "research",
     "posted": false,
@@ -118717,6 +118717,14 @@
     "source": "Hacker News AI keyword",
     "title": "Microsoft AI: Seven new world-class models at scalable price-performance",
     "title_norm": "microsoft ai seven new worldclass models at scalable priceperformance"
+  },
+  "f5c44d0c5030bf573bdd9e114d2937eec7373dbb8a593ab0cc65f765bd203cfa": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-15T18:17:45.003503+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "What AI agent boards ask of your agent",
+    "title_norm": "what ai agent boards ask of your agent"
   },
   "f5c77753ed9032ac411cca101053dc368d112a78f8751dcc7cd05f69a3511e36": {
     "category": "research",
