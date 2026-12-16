@@ -6407,14 +6407,6 @@
     "title": "ReAgent: Closed-Loop Self-Healing for Open-Weight Tool-Calling Agents, from Structural Hallucinations to Decision Errors",
     "title_norm": "reagent closedloop selfhealing for openweight toolcalling agents from structural hallucinations to decision errors"
   },
-  "0cb2cb63564dbc3d3910ebaa842b57159be0351a25c6b4f248f9018d6feb739a": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-16T15:43:25.181473+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Show HN: CheeseDB \u2013 agent memory where deleting a source deletes what it taught",
-    "title_norm": "show hn cheesedb agent memory where deleting a source deletes what it taught"
-  },
   "0cbe6e74a5a7ba47c3bf7805f21f3e2a2724341f2570f9b51ee49d6d253f28b2": {
     "category": "research",
     "posted": false,
@@ -16911,6 +16903,14 @@
     "title": "Decision Models for Multilingual Emotion Classification: A Comparative Study Against LLMs and Encoders",
     "title_norm": "decision models for multilingual emotion classification a comparative study against llms and encoders"
   },
+  "21f8014500f758da61894386a45ede2866c5940745477e65c8f85b3c87fc53e6": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-16T15:49:46.877427+00:00",
+    "source": "Hugging Face Blog",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "title_norm": "tokenizers v100 faster correct everywhere"
+  },
   "21fdf53581768b8268d3d007242a6cd2ff96ed3ec10ab548ba2870d8dcbe0aa7": {
     "category": "community_signal",
     "posted": false,
@@ -21150,14 +21150,6 @@
     "source": "Hacker News Frontpage",
     "title": "Fast-Anything: Don't rewrite it in Rust. Rewrite the 5% that's slow",
     "title_norm": "fastanything dont rewrite it in rust rewrite the 5 thats slow"
-  },
-  "2a3f3310ea0c0ae85b72d13d572b74ecadb8dc75169cf1faecfe38e775677732": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-16T15:43:25.181451+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "New James Bond Announced and the Name's Pattinson, Robert Pattinson",
-    "title_norm": "new james bond announced and the names pattinson robert pattinson"
   },
   "2a42e753343f5d362e1ccf39f2a1fdaeee7785f2df2c289a84ff4c64afa5c234": {
     "category": "research",
@@ -68343,6 +68335,14 @@
     "title": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing",
     "title_norm": "mapp crosslingual transfer through representation alignment with performancegap probing"
   },
+  "8b42260a5e51ce054c5c6f1b1125820f0ad316a3483baf40f16c38c20fcaf63a": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-16T15:49:46.877501+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "A day in my life: Pre-AI vs. Post-AI",
+    "title_norm": "a day in my life preai vs postai"
+  },
   "8b5100af3e7a4f1d8a66218a8cb16c710b18a1890dfc2c872fb6ab41c8cc43db": {
     "category": "community_signal",
     "posted": false,
@@ -68870,14 +68870,6 @@
     "source": "Hugging Face Blog",
     "title": "Train a Sentence Embedding Model with 1B Training Pairs",
     "title_norm": "train a sentence embedding model with 1b training pairs"
-  },
-  "8c9f530ad91f40342f840ce62638eaa21883f5c9d2f3bf5bf4ba0ff5f8dd2702": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-16T15:43:25.181414+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Robert Pattinson Is Officially James Bond",
-    "title_norm": "robert pattinson is officially james bond"
   },
   "8ca0a254a42c1450b57425abb0718fcb18dc15dce15ba787d91eb0837f7222db": {
     "category": "community_signal",
@@ -80454,14 +80446,6 @@
     "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
     "title_norm": "smart biz it builds a cyber coach for small businesses with dots"
   },
-  "a443b3b05538516102c1262deb9ca5d8a7a9bf995a01c2da324a15733eb9e46e": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-16T15:43:25.181521+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Kitesurf, Cloudflare's browser engine for AI agents, is now open source",
-    "title_norm": "kitesurf cloudflares browser engine for ai agents is now open source"
-  },
   "a44ba251a7151c018e6ec7d1a7e4dad39b2671bda1837d62baf3dfb1aaa2c51c": {
     "category": "research",
     "posted": false,
@@ -85566,6 +85550,14 @@
     "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
     "title_norm": "lutnick demanded a 15 stake in samsung before last years usskorea summit"
   },
+  "aef5335eb7a175c95ce9fce7643d3da7117abe796b36a73675d9f0ed48f25e71": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-16T15:49:46.877451+00:00",
+    "source": "The Verge AI",
+    "title": "Photoshop and Lightroom will let you disable generative AI",
+    "title_norm": "photoshop and lightroom will let you disable generative ai"
+  },
   "aef632472a5e3af7f91b4cd9c5d8e0ecee47135327c9822e26d24027e878b6a3": {
     "category": "official_labs",
     "posted": false,
@@ -87181,6 +87173,14 @@
     "source": "arXiv cs.AI",
     "title": "Towards Faithful Agentic XAI: A Verification Method and an Open-World Benchmark for Better Model Faithfulness",
     "title_norm": "towards faithful agentic xai a verification method and an openworld benchmark for better model faithfulness"
+  },
+  "b274f631b75044d1dbb70e3427f1616c52486d86c86a46c8c014d10eb264a4e0": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-16T15:49:46.877357+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Hugging Face Memo Series",
+    "title_norm": "hugging face memo series"
   },
   "b276b4af9d56c95521c9ae154e7bb93bd0b381b17a19003d533fb449754e1918": {
     "category": "official_labs",
@@ -92509,14 +92509,6 @@
     "source": "Hacker News Frontpage",
     "title": "Inkling 2 Mini",
     "title_norm": "inkling 2 mini"
-  },
-  "bd369357e67d0bf1819aea98881519d0188add598308117639f8501f9da787a1": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-16T15:43:25.181552+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Censorship is turning me into a true Local LLM believer",
-    "title_norm": "censorship is turning me into a true local llm believer"
   },
   "bd437b29cb1afabf04a437c8abf7e8f73c8f7c4cb7b7f290d6e2e171de533e1f": {
     "category": "research",
@@ -104174,14 +104166,6 @@
     "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
     "title_norm": "openais annualized revenue reportedly hovers at 50b"
   },
-  "d613713582a82efc6b15e938b7ec3e57c878bd6a79c2b07fc6876371d88cc3c7": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-16T15:43:25.181492+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Artex \u2013 AI autonomous penetration testing system",
-    "title_norm": "artex ai autonomous penetration testing system"
-  },
   "d61c8b56b85e4f643802817f3e6e5099ead71264351e999019e74966a67b2564": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
     "posted": false,
@@ -104749,6 +104733,14 @@
     "source": "arXiv cs.AI",
     "title": "A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems",
     "title_norm": "a deconfounded memory mechanism for machine learning engineer agent systems"
+  },
+  "d753bf71acade8032ea4cd60511fa86d55345ba8b10bcb5c720b279cd638bd96": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-16T15:49:46.877470+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Opensky \u2013 The best open-source alternative to OpenAI Skydive",
+    "title_norm": "opensky the best opensource alternative to openai skydive"
   },
   "d755ea6fca2b2aa74239b0c043ad506d504096c3adbbd766f785b2e67c81945b": {
     "category": "research",
@@ -120269,6 +120261,14 @@
     "source": "arXiv cs.AI",
     "title": "MADJEPA: Enhanced Multi-Stage Joint-Embedding Predictive Architecture for Medical Anomaly Detection",
     "title_norm": "madjepa enhanced multistage jointembedding predictive architecture for medical anomaly detection"
+  },
+  "f7a5e9db02c43a75b6b3bcdfff79b3812b1db1bcad0098076b280669f13a1ef4": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-16T15:49:46.877487+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "The AI Search Volatility Study: 30,790 live answers across five engines",
+    "title_norm": "the ai search volatility study 30790 live answers across five engines"
   },
   "f7a7e49a9cb14a09b596ceb4d4c2089fc493632008b9e5405b9b590ef4d8db01": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
