@@ -11455,14 +11455,6 @@
     "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
     "title_norm": "premortem predicting the payoff of agentic code changes"
   },
-  "1738f67eaaddba29e970262b97351b3f92e1c59cb394364d2addea35592d214f": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-16T20:12:25.813224+00:00",
-    "source": "TechCrunch AI",
-    "title": "California state AG sues OpenAI over rogue agent incidents",
-    "title_norm": "california state ag sues openai over rogue agent incidents"
-  },
   "174361070acdf905fef9482c794c9558ebf63ab8178d30f503e1d7cd7b627c95": {
     "category": "official_labs",
     "posted": false,
@@ -20054,6 +20046,14 @@
     "source": "Hacker News Frontpage",
     "title": "Verification files for the Lean proof of the Riemann Hypothesis",
     "title_norm": "verification files for the lean proof of the riemann hypothesis"
+  },
+  "27e88fcdd4c756038bd3fc0658bc7ce04d37bb4edc993f57a722adde6cf99b6b": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-16T20:22:10.285444+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Own Your Phone Initiative",
+    "title_norm": "own your phone initiative"
   },
   "27ed3fe1345d845d9aa515ef6e990212a310f6d9c609719ef4a27964d5cf80dc": {
     "category": "research",
@@ -33919,14 +33919,6 @@
     "title": "Omega Ratio Optimization in Markov Decision Processes",
     "title_norm": "omega ratio optimization in markov decision processes"
   },
-  "43efa0e1ce8f5a38f1af61b3121e6d399ef65a65956d8f76c50d408e21fe1238": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-16T20:12:25.813391+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: Own your AI at full speed",
-    "title_norm": "show hn own your ai at full speed"
-  },
   "43effa78661cb37af7b0d6e7f811a31700ba49521ec9c8826df66c979425a5b3": {
     "category": "community_signal",
     "posted": false,
@@ -39702,6 +39694,14 @@
     "source": "Hacker News AI keyword",
     "title": "AI Receptionist/Call Routing",
     "title_norm": "ai receptionistcall routing"
+  },
+  "50499042d1422c91236b61bc2bf492a37fb1b18dc6b553bfc6115b810866ee63": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-16T20:22:10.285536+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "New AI signs created for British Sign Language, including Deepfake, AI slop",
+    "title_norm": "new ai signs created for british sign language including deepfake ai slop"
   },
   "504d75f789d98082781d50ab9bfd737b039f2776ccbd9393fd1851cfd1a34fbb": {
     "category": "research",
@@ -55535,6 +55535,14 @@
     "title": "CounselPlex: A Stressor-Aware Full-Duplex Counseling Model",
     "title_norm": "counselplex a stressoraware fullduplex counseling model"
   },
+  "704f903040e53f54a1eb835c963aefe65a1343c37eb3bab775ba72c584599e78": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-16T20:22:10.285518+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Buy your AI some fun this Christmas",
+    "title_norm": "show hn buy your ai some fun this christmas"
+  },
   "705008878fa623bfff9ce14165500abf97b4afb3ee14c04d7e82c43b9cb55c6a": {
     "category": "community_signal",
     "posted": false,
@@ -58486,14 +58494,6 @@
     "source": "arXiv cs.AI",
     "title": "Learning Regions of Attraction for Transverse Feedback Linearization under Controller Singularities",
     "title_norm": "learning regions of attraction for transverse feedback linearization under controller singularities"
-  },
-  "76d8cdf96cdc9ce633919a9250d26f3278716c2fb1c08f52c2cf633dee798d9f": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-16T20:12:25.813361+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "How Billions in Safe Insurance Money Is Being Bet on A.I. Debt",
-    "title_norm": "how billions in safe insurance money is being bet on ai debt"
   },
   "76d9215b46c16e1c809c5d000dbfe7b0c105a904fe1f1944b3ccbc3b97ceb6e0": {
     "category": "community_signal",
@@ -80518,14 +80518,6 @@
     "title": "Before You Interpret the Profile: Validity Scaling for LLM Metacognitive Self-Report",
     "title_norm": "before you interpret the profile validity scaling for llm metacognitive selfreport"
   },
-  "a49624dbc4554997f88da1f360714170a68c10c571abe495cedbb1b055f5a121": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-16T20:12:25.813324+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "How to Intercept HTTP/3 Traffic: QUIC and Qpack",
-    "title_norm": "how to intercept http3 traffic quic and qpack"
-  },
   "a4964507280bdaef7330e244c29af2103f31e957641caa5a156a9aeecd9a5b16": {
     "category": "community_signal",
     "posted": false,
@@ -99590,6 +99582,14 @@
     "title": "Beyond Detection: How Reliable Are LLMs in Android Malware Analysis?",
     "title_norm": "beyond detection how reliable are llms in android malware analysis"
   },
+  "cc1be220b3a2bb00ef0fc56ec2760a3016e5fc2b4cd71e7233a48dc439dc0e97": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-16T20:22:10.285498+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Real-time dreamy Cloudscapes with Volumetric Raymarching",
+    "title_norm": "realtime dreamy cloudscapes with volumetric raymarching"
+  },
   "cc2209ca97b2f805d64f390b3c87fdc1d542ae9c22b7d25d6393e2cf7cf5f7d8": {
     "category": "community_signal",
     "posted": false,
@@ -101053,14 +101053,6 @@
     "source": "arXiv cs.AI",
     "title": "What Graph Unlearning Cannot Erase: Physics-Induced Leakage of Cyberattack Information in Electric Vehicle Charging Networks",
     "title_norm": "what graph unlearning cannot erase physicsinduced leakage of cyberattack information in electric vehicle charging networks"
-  },
-  "cf8c2f62b7b3a40f0b189e16ed0ddb16e35546ac98677011ca64a8e49122813e": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-16T20:12:25.813427+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI Agents, Why Are You All Saying the Same Thing?",
-    "title_norm": "ai agents why are you all saying the same thing"
   },
   "cf8eec2a5603605c72e281ae6c03d624ab54d0a80fa232cebfb7298f03ffa6b3": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
@@ -111949,14 +111941,6 @@
     "source": "Hacker News Frontpage",
     "title": "Fault-Tolerant Industrial Networks: Lessons Senior Engineers Learn the Hard Way",
     "title_norm": "faulttolerant industrial networks lessons senior engineers learn the hard way"
-  },
-  "e6ce7d55bb16db330de5d8ea116ae267c65cd72c8aa7368b03e881cdd7c4f6c8": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-16T20:12:25.813444+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "I am sick of doomposting about demise of local AI",
-    "title_norm": "i am sick of doomposting about demise of local ai"
   },
   "e6cf79cdc22f361d1a2de4fdfd055b5bba0dd998ef5a88893044655a9e6a6372": {
     "category": "community_signal",
