@@ -10927,14 +10927,6 @@
     "title": "Memory safe C and C++, checked at compile time",
     "title_norm": "memory safe c and c checked at compile time"
   },
-  "160ebe405ca51bcced5ec475787e34bbfb30c2b5c57a4026afd74f30204d480a": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-16T12:50:47.960057+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Running usable 30B and working 120B models on iOS\u2014plus Kokoro TTS and Whisper STT over a local OpenAI-compatible API",
-    "title_norm": "running usable 30b and working 120b models on iosplus kokoro tts and whisper stt over a local openaicompatible api"
-  },
   "160f0f36024fad107c69a6c20ad2227435f2cc6110114f4e1ac2bd8a57d70262": {
     "category": "community_signal",
     "posted": false,
@@ -31950,6 +31942,14 @@
     "source": "arXiv cs.AI",
     "title": "A file-level catalog of cells and test conditions for leakage-aware machine learning on public battery data",
     "title_norm": "a filelevel catalog of cells and test conditions for leakageaware machine learning on public battery data"
+  },
+  "3fce5f4bf46a5d054205bb38064f6305b3dc4cfd8caed727ae23dcc6b4497a58": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-16T13:10:35.057491+00:00",
+    "source": "The Verge AI",
+    "title": "ChatGPT\u2019s desktop voice control is a wild glimpse of the future",
+    "title_norm": "chatgpts desktop voice control is a wild glimpse of the future"
   },
   "3fcefd9c665fb2c2484965cf43548bc94be5c40db4dc345287024e6c77f2703e": {
     "category": "official_labs",
@@ -53743,6 +53743,14 @@
     "title": "Show HN: Faros Desktop, a local app to see your AI traces and extend your usage",
     "title_norm": "show hn faros desktop a local app to see your ai traces and extend your usage"
   },
+  "6c534f1fe56cf0aee617126bb9512c1fbb9b61c1f28dd3ce9b5be4ea1c767f87": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-16T13:10:35.057588+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: An AI agent for iOS developers who struggle with app marketing",
+    "title_norm": "show hn an ai agent for ios developers who struggle with app marketing"
+  },
   "6c5365c283fe569b9c1e534b542f5eb76cad24f5291dfa2cbd9855e1b49c75e9": {
     "category": "research",
     "posted": false,
@@ -63231,14 +63239,6 @@
     "title": "Equal CER, Unequal Damage: Severity-Weighted Character Error Rate for OCR",
     "title_norm": "equal cer unequal damage severityweighted character error rate for ocr"
   },
-  "806db9cd3ae0f854444ad50fd81af0b202eab5c5e629553b3d82dd705f6ffa01": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-16T12:50:47.959750+00:00",
-    "source": "TechCrunch AI",
-    "title": "Freshworks alums raise $53M to take on Salesforce, HubSpot with AI-native CRM",
-    "title_norm": "freshworks alums raise 53m to take on salesforce hubspot with ainative crm"
-  },
   "807c1a7ae4fc9e18470a78d1f63c6dd20cc3e0ac25adfd782b72a79a0d458d29": {
     "category": "research",
     "posted": false,
@@ -63294,14 +63294,6 @@
     "source": "arXiv cs.AI",
     "title": "The Metanym Game: An LLM Benchmark Without Ground Truth That Rises With the Models It Measures",
     "title_norm": "the metanym game an llm benchmark without ground truth that rises with the models it measures"
-  },
-  "8090e0e07ef6f75a8f6b4b2bff7903124f3baa1a9556b98e1b8593f86a07e00c": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-16T12:50:47.959865+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Linux Foundation \u2013 Agent Name Service Bringing Verifiable Identity to AI Agents",
-    "title_norm": "linux foundation agent name service bringing verifiable identity to ai agents"
   },
   "80942c56b2ff54b10dcdf2a74c63f86b0078c05b49dc70a6c060c2facfd101b9": {
     "category": "research",
@@ -73375,6 +73367,14 @@
     "title": "Now You See It, Now you Ground It: Temporal Grounding with Vision-Language Models",
     "title_norm": "now you see it now you ground it temporal grounding with visionlanguage models"
   },
+  "95563f2f6fe6052e1b3d3fdae89f5ece93acdc0f7188fb8d6d1f7e9b4334fcbe": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-16T13:10:35.057697+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "States sue AI companies, seeking halt to new models",
+    "title_norm": "states sue ai companies seeking halt to new models"
+  },
   "955a12b2feff56ed6afb506f84d4dbf009311a04aa4dafdf3ef123fcb13e57a4": {
     "category": "research",
     "posted": false,
@@ -75231,6 +75231,14 @@
     "title": "Discovering conditioned inelastic neural materials by finite element model updating: Designing hydrogels with desired mechanical functions",
     "title_norm": "discovering conditioned inelastic neural materials by finite element model updating designing hydrogels with desired mechanical functions"
   },
+  "9905f2453b33746d0f9b938602345031de24489860541f5fa7ed6a78e018b349": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-16T13:10:35.057671+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Performance of AI radiographic suite across 258,373 X-rays from 26 countries",
+    "title_norm": "performance of ai radiographic suite across 258373 xrays from 26 countries"
+  },
   "991437f3979cb37630277f459ed3af0c6d1aa92afa3149d2d99be1fcc7fc7209": {
     "category": "research",
     "posted": false,
@@ -76262,6 +76270,14 @@
     "source": "Hacker News AI keyword",
     "title": "Ask HN: Could AI's RH proof have used human work found in its training data?",
     "title_norm": "ask hn could ais rh proof have used human work found in its training data"
+  },
+  "9b4806ce4de960da6c329287c64519a17b93437cf97d927a9b838f127ac84069": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-16T13:10:35.057615+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Why Capitalism Is Unfit for an AI World",
+    "title_norm": "why capitalism is unfit for an ai world"
   },
   "9b54a38fa1b1a3f1fc1fd60d911784f4064b31ff199e66bfc392aa7f95235b93": {
     "category": "official_labs",
@@ -78411,7 +78427,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-16-12"
+    "last_slot": "2026-12-16-14"
   },
   "_queue": [],
   "a00100ca2b78e7c7b8e696ef9b200e1e752b777ba26012e3020aad5c0153ca46": {
@@ -98342,14 +98358,6 @@
     "title": "DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance",
     "title_norm": "dpbits bounding the influence of untrusted data on ai agent planners with priced guidance"
   },
-  "c923851ab65ff4360477426fadfc753c1ed770691840f671f4908f0e4c15c539": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-16T12:50:47.959946+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI Killed the MVP \u2013 Long Live the IUP",
-    "title_norm": "ai killed the mvp long live the iup"
-  },
   "c9238a73d379e374996bd3bf906276212cf8aa932bf0ce4c333bea55fa51ac2f": {
     "category": "community_signal",
     "posted": false,
@@ -98685,6 +98693,14 @@
     "source": "Hacker News Frontpage",
     "title": "An Update from Lapham's Quarterly",
     "title_norm": "an update from laphams quarterly"
+  },
+  "c9f9b0026697f2d904cf00a99f4a5f445a9cf5c2d141aca4236c5388cae5a232": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-16T13:10:35.057635+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "I Replicated OpenAI's Skydive in 6 Hours \u2013 Free Open-Source AI Mac Agent",
+    "title_norm": "i replicated openais skydive in 6 hours free opensource ai mac agent"
   },
   "c9fa321d42b43e883bb472283e64ce9b3a2f9b23ad71ed6a455a67128f6755d9": {
     "category": "research",
@@ -104413,14 +104429,6 @@
     "source": "Hacker News AI keyword",
     "title": "AI agents could soon work, earn money and operate without a boss",
     "title_norm": "ai agents could soon work earn money and operate without a boss"
-  },
-  "d65eaa78e1f784db443081ee09dbb9f043e09d21fa50b368bddd4946c3324729": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-16T12:50:47.959997+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: Otus \u2013 EU web analytics with a Mistral powered AI analyst",
-    "title_norm": "show hn otus eu web analytics with a mistral powered ai analyst"
   },
   "d662a326551b9ba1605287dfed2294a5d5c34807c8cfa53d8ee000877611b7c7": {
     "category": "research",
@@ -114766,14 +114774,6 @@
     "title": "$\\ell$BISG: Probabilistic Race and Ethnicity Prediction Using Group-Specific Name Lists",
     "title_norm": "ellbisg probabilistic race and ethnicity prediction using groupspecific name lists"
   },
-  "ec34b597ede0a893a53b7079cf18c728d159f439843ef474499ef4b72a01bd08": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-16T12:50:47.959837+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "How Should Armies Fight?",
-    "title_norm": "how should armies fight"
-  },
   "ec35a8959dc3cdd38c2d64b918a5b32e5333742e2bd3be79bf510401bba0abcf": {
     "category": "research",
     "posted": false,
@@ -118685,14 +118685,6 @@
     "source": "Hacker News AI keyword",
     "title": "Show HN: Millisecond sandboxes for AI agents (V8 isolates \u2192 microVMs)",
     "title_norm": "show hn millisecond sandboxes for ai agents v8 isolates microvms"
-  },
-  "f3f113fe3726b9a6ebb4cbfebd43d3f624908174b7c4f6e40675ae8ace14b4f2": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-16T12:50:47.959975+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "US to designate AI \"national champions\"",
-    "title_norm": "us to designate ai national champions"
   },
   "f3f5e8f906dec8fe47b20d6e0cb93acfbe14bdacda968baa7fa7bfc457d79539": {
     "category": "research",
@@ -122853,14 +122845,6 @@
     "source": "Cohere Blog (unofficial)",
     "title": "Exploring AI in Education",
     "title_norm": "exploring ai in education"
-  },
-  "fd1eb005a3ffc02559cee2ed3111c839fcfe8c00ff36b75e9a8daf0fe7e3d1f0": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-16T12:50:47.960028+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "tandem.cpp v0.3.0: prefill speed improved; Project Maya's DeepSeek-V4.1 GGUFs support",
-    "title_norm": "tandemcpp v030 prefill speed improved project mayas deepseekv41 ggufs support"
   },
   "fd204d5d1fb591e2cb390cb7256350e43d60a01040c1df8aaefd9a461d7c6add": {
     "category": "research",
