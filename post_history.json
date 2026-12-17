@@ -29383,14 +29383,6 @@
     "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
     "title_norm": "can your agents memory find the answer introducing recalleval"
   },
-  "39b5ad160480d960be93b13ce7ea28cfaa7620ddc7c88d188ea3015a4329f620": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T14:36:54.977507+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "everyone's hyped about ChatGPT Dots and Claude Duet. I'm a local guy, so I built an open source one that runs on my GPU",
-    "title_norm": "everyones hyped about chatgpt dots and claude duet im a local guy so i built an open source one that runs on my gpu"
-  },
   "39b7363c4e0edea656d09e3c6cac6972273b7387bdc744f2b42e93c85527412f": {
     "category": "community_signal",
     "posted": false,
@@ -37198,6 +37190,14 @@
     "source": "Hacker News AI keyword",
     "title": "Suspicious Minds: Unmonitorable AI Undermines Accountability",
     "title_norm": "suspicious minds unmonitorable ai undermines accountability"
+  },
+  "49dc5da33e17a4146c60460cea159630957bcbd2500c950e1c07bc9e986828cc": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-17T14:49:59.641996+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Ask HN: Who is building solutions powered by AI in health?",
+    "title_norm": "ask hn who is building solutions powered by ai in health"
   },
   "49df305af12e6f1436ff185b1dc17557883903781b25681b6986d685967e6fb9": {
     "category": "community_signal",
@@ -54543,14 +54543,6 @@
     "title": "Remembering with Foresight: Pseudo-Query Guided Memory for Streaming Video Understanding",
     "title_norm": "remembering with foresight pseudoquery guided memory for streaming video understanding"
   },
-  "6ca6a1ab86c20b30438819689672bb0930600ee0b724f0cab596c264d27e6cd0": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T14:36:54.977466+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Baidu, Xiaomi CEOs warn of growing gap between AI hype and returns",
-    "title_norm": "baidu xiaomi ceos warn of growing gap between ai hype and returns"
-  },
   "6caba41f4087d4d06c732068bfd3d6b79b33f32fc6098ddb9abf2b3dcb6e08f0": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
     "posted": false,
@@ -69950,6 +69942,14 @@
     "source": "arXiv cs.AI",
     "title": "A Two-Stage LLM-Driven Generalized Framework for Joint Order-Rack Optimization in RMFS",
     "title_norm": "a twostage llmdriven generalized framework for joint orderrack optimization in rmfs"
+  },
+  "8cb6b6a4d1d1c7e3368350ab604c8ca4a4121ca0d877a17ccdd8ada8a9045b9b": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-17T14:49:59.641950+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets \u2013 command injection",
+    "title_norm": "cve2026128988 php shell escaping bypass legacy charsets command injection"
   },
   "8cb9930967b82d57c3fe2b9d8bcdfae04fe2d120d887b7b37ac5487c2df6d689": {
     "category": "community_signal",
@@ -85830,14 +85830,6 @@
     "title": "RIP, Kovacs",
     "title_norm": "rip kovacs"
   },
-  "accfdc99034c311298c11c321ae840671b055293ad776fef660508e918496759": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T14:49:56.733692+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Jensen Huang Liked Selling China Advanced AI Chips",
-    "title_norm": "jensen huang liked selling china advanced ai chips"
-  },
   "acd1839cbac010dd245e0e2695bfe3b72664d9c4da6410797b1d3ff2745b2545": {
     "category": "community_signal",
     "posted": false,
@@ -93782,14 +93774,6 @@
     "title": "Risk-Calibrated Intent Routing for Conversational AI via Signed Lexical Evidence",
     "title_norm": "riskcalibrated intent routing for conversational ai via signed lexical evidence"
   },
-  "bd1b982a23794ee4063efd53c02aee19654a5acefa7d73bbc433e16f82acc4da": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T14:36:54.977440+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "First Photos of the Poles of a Rod-Shaped Bacterium",
-    "title_norm": "first photos of the poles of a rodshaped bacterium"
-  },
   "bd1c0de2845526c3bd7bbce45d471e0fe35adbfcd4d8373449c1bf9528aabb98": {
     "category": "research",
     "posted": false,
@@ -100445,14 +100429,6 @@
     "source": "arXiv cs.AI",
     "title": "Do Machine Learning Ensembles Beat Published Quotas? Target Parameterization, Censored Baselines, and Conformal Intervals Under Admissions Reform",
     "title_norm": "do machine learning ensembles beat published quotas target parameterization censored baselines and conformal intervals under admissions reform"
-  },
-  "ca709e64e4bc3f38d134a8f09e41976ee0470335b3490dd4f6195f84534e3ba2": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T14:36:54.977488+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "SenseNova Loop 9B",
-    "title_norm": "sensenova loop 9b"
   },
   "ca726327d043ad568a3ce3375fbbcc7c5011e7f0907e3ef89df2ec8b9c47071f": {
     "category": "community_signal",
@@ -110078,6 +110054,14 @@
     "title": "A failed experiment: Infini-Attention, and why we should keep trying?",
     "title_norm": "a failed experiment infiniattention and why we should keep trying"
   },
+  "de8f6d27aee50bd0caecfc7903402e0b58396609d13baf061cbc46fa063613cc": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-17T14:49:59.641908+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Bill C-22's passage is a generational mistake",
+    "title_norm": "bill c22s passage is a generational mistake"
+  },
   "de910ebef343aeb2530f3d8108cc80aeeaa6d12be1d476d87d42d84e101959f3": {
     "category": "research",
     "posted": false,
@@ -111605,14 +111589,6 @@
     "source": "arXiv cs.CL",
     "title": "Right On Q: Recovering Reasoning under Quantization via Self-Generated Trajectories",
     "title_norm": "right on q recovering reasoning under quantization via selfgenerated trajectories"
-  },
-  "e1d42d0d1265ac5343c73ab2ab0c1fcf4ef451b6f7ebaaac9f5217abbf40e346": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-17T14:36:54.977351+00:00",
-    "source": "TechCrunch AI",
-    "title": "Science Corporation\u2019s brain tech is worth $3.5 billion after new funding",
-    "title_norm": "science corporations brain tech is worth 35 billion after new funding"
   },
   "e1dc3d795e5059176e7b40c86ef1bebd68831f40ae9412df1090cc7de817d7d0": {
     "category": "research",
@@ -119349,6 +119325,14 @@
     "source": "Hacker News AI keyword",
     "title": "AI is ditching hallucinated references \u2013 and other bad habits",
     "title_norm": "ai is ditching hallucinated references and other bad habits"
+  },
+  "f1da3908b4125ade86553a3a65c7e9c5880ec54392a0961b838b4afdfc481baf": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-17T14:49:59.641968+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+    "title_norm": "php 861 8514 8429 8338 8237 release notes and github issues"
   },
   "f1db7ce98881d89015978e36136156bff2ae870452275174795039e0388b1ed2": {
     "category": "community_signal",
