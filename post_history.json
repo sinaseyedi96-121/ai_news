@@ -447,14 +447,6 @@
     "title": "LesionGuard-CT: Task-Constrained Sparse-ViewReconstruction for Reliable Pulmonary Nodule Measurement",
     "title_norm": "lesionguardct taskconstrained sparseviewreconstruction for reliable pulmonary nodule measurement"
   },
-  "00e25c743bf811eaa4a0e8478418bd0d7fb0626c2197442ecf0de0878d64fc14": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T15:23:07.623852+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "I benchmarked over 130 LLM configs with multiple stacked 16GB \"e-waste\" GPUs (V100, P100, K80)",
-    "title_norm": "i benchmarked over 130 llm configs with multiple stacked 16gb ewaste gpus v100 p100 k80"
-  },
   "00e58f5a1a881a9e44bceccf168ae6792cfe80f4078ff6fd67324a9f36ad7fa2": {
     "category": "research",
     "posted": false,
@@ -18103,14 +18095,6 @@
     "title": "SameAs Is Not Enough: Relational Role-Guided Message Passing for Entity Alignment Foundation Models",
     "title_norm": "sameas is not enough relational roleguided message passing for entity alignment foundation models"
   },
-  "23f251fe8ce22776f6b6eef4c9583ad89c8b22c3c2c4860e7d6b0ea313e95a17": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T15:23:07.623816+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Loopholes Are for Assholes",
-    "title_norm": "loopholes are for assholes"
-  },
   "23f542bdd380a7cbd0a381e95496022e7182c102d4ff0b47428a47a22410103e": {
     "category": "community_signal",
     "posted": false,
@@ -33423,6 +33407,14 @@
     "title": "The Social Mind of LLMs: Psychometric and Decision Bias Profiling of Large Language Models",
     "title_norm": "the social mind of llms psychometric and decision bias profiling of large language models"
   },
+  "41ca1e71c1d1023b9e2cd0d5cb79fc1e61f924480c79ee382c3e66631c2c636d": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-17T15:36:07.633132+00:00",
+    "source": "Hugging Face Blog",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "title_norm": "smolswarm learning to collaborate through selfdistillation"
+  },
   "41cb14a43f10106d9b03728300d5f4ff7563eb85d04d64637d57d9cbc18f8653": {
     "category": "research",
     "posted": false,
@@ -35110,6 +35102,14 @@
     "source": "Hacker News AI keyword",
     "title": "Building my AI harness in 2026",
     "title_norm": "building my ai harness in 2026"
+  },
+  "452c6cc57265be91e2a32b61a852cba6f88a89e4081855abf5d4aa7eec4edab9": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-17T15:36:07.633304+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "New Hampshire, Coalition Sue to Require Safety Oversight of Leading AI Companies",
+    "title_norm": "new hampshire coalition sue to require safety oversight of leading ai companies"
   },
   "4531044794d146a423878bdcd86d9bdc78ed629b28a009d0fecfaba4403ec280": {
     "category": "official_labs",
@@ -39662,6 +39662,14 @@
     "source": "Hacker News AI keyword",
     "title": "Cyber attack on DWP likely carried out using 'AI tools'",
     "title_norm": "cyber attack on dwp likely carried out using ai tools"
+  },
+  "4ee3f079eebefebbf34a4f654f913075d871122b80db58f7d60b00ed6e865c27": {
+    "category": "unofficial_lab_mirrors_VERIFY_FIRST",
+    "posted": false,
+    "seen_at": "2026-12-17T15:36:07.633209+00:00",
+    "source": "Cohere Blog (unofficial)",
+    "title": "Crunchbase in North: Private market signals for growth-stage companies",
+    "title_norm": "crunchbase in north private market signals for growthstage companies"
   },
   "4eeefaf6e7b5dc9968ceffa13e28ac4c8032a2c00760388d49c3901ad74b0946": {
     "category": "community_signal",
@@ -58711,14 +58719,6 @@
     "title": "Uni-StereoX: Metric Point Clouds as Shared State for Robot-Use Agents",
     "title_norm": "unistereox metric point clouds as shared state for robotuse agents"
   },
-  "754c54d9dcf2bc75d22f54a8286ed0d3642425c888574f03915f97e58f5f0eec": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T15:23:07.623795+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Pentagon fails 9th financial audit in a row",
-    "title_norm": "pentagon fails 9th financial audit in a row"
-  },
   "7550950cb79195e489b6c87f42656b99c67bc7045881c2adabfb68363dffb17c": {
     "category": "research",
     "posted": false,
@@ -70903,6 +70903,14 @@
     "title": "AgenticRepair: Multi-Faceted Program Context Engineering for Agentic Vulnerability Repair",
     "title_norm": "agenticrepair multifaceted program context engineering for agentic vulnerability repair"
   },
+  "8ea9ae89eeffd2580f8f13fdf96cf416b9384761c67a4b7534d671d550e937c3": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-17T15:36:07.633287+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Receit \u2013 Offline receipt scanner and expense exporter using on-device AI",
+    "title_norm": "receit offline receipt scanner and expense exporter using ondevice ai"
+  },
   "8eacab26b5664fefe16e68e0eb2834bd76e2db5bd5467bc63b41ac2a013df988": {
     "category": "community_signal",
     "posted": false,
@@ -82045,6 +82053,14 @@
     "source": "arXiv cs.AI",
     "title": "PuriDefense: Randomized Local Implicit Adversarial Purification for Defending Black-box Query-based Attacks",
     "title_norm": "puridefense randomized local implicit adversarial purification for defending blackbox querybased attacks"
+  },
+  "a510a3146ad2bf780b51c6589ab82ed5debb963afb52deb54e0e9ead303720fa": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-17T15:36:07.633258+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+    "title_norm": "opencode ditches electron for native rust up to 100x faster 40 mb ram"
   },
   "a51767ed2686fdc3aeadc9438727bf23ec663077c8b560769654d89c96843a40": {
     "category": "community_signal",
@@ -95814,6 +95830,14 @@
     "title": "Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets",
     "title_norm": "hierarchical simgraphrag for llmassisted conceptual design of a dualarm space robot capturing tumbling targets"
   },
+  "c0edce07187341a7c7d42a5e8e9235edd41dd7a9413bc8ddca5707610160be71": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-17T15:36:07.633234+00:00",
+    "source": "TechCrunch AI",
+    "title": "Frontier labs aren\u2019t opening up AI chatbots for user safety testing",
+    "title_norm": "frontier labs arent opening up ai chatbots for user safety testing"
+  },
   "c0ee8519896e5e5b5a4edd6cd2dbf2c1192eca5c0f754d9bf6dea5e032e2ab79": {
     "category": "research",
     "posted": false,
@@ -102061,6 +102085,14 @@
     "source": "Hacker News Frontpage",
     "title": "The Hungry Butler Effect: Concealed Commercial Incentives in LLMs",
     "title_norm": "the hungry butler effect concealed commercial incentives in llms"
+  },
+  "cdb6bca226df9542c6971a1910f2acfbeebf633f53d657c45ea8459bc0475717": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-17T15:36:07.633273+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+    "title_norm": "bill c22 creates the data target ottawas own threat assessment warns about"
   },
   "cdbac2cb954c487b4bf699b14a192e4fa6377d73fb913899268efaacd9d52874": {
     "category": "research",
@@ -110830,14 +110862,6 @@
     "title": "Muse arrives on Meta AI glasses in the US",
     "title_norm": "muse arrives on meta ai glasses in the us"
   },
-  "e04686f80cf8e47e92b311dc787d489cb1bac20ebe7a572532b1dc86d21d7454": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-17T15:23:07.623729+00:00",
-    "source": "TechCrunch AI",
-    "title": "Voyage Labs raises $12 million for a specialized AI travel assistant",
-    "title_norm": "voyage labs raises 12 million for a specialized ai travel assistant"
-  },
   "e052d71656012cd8bdfc576ee94e5bc2490235ee07ce1e69fc5ae6e8f3ac0263": {
     "category": "community_signal",
     "posted": false,
@@ -116605,14 +116629,6 @@
     "source": "Hugging Face Blog",
     "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
     "title_norm": "180b parameters 32gb of ram pushing moe inference to the limit with transformers"
-  },
-  "ec571508e0ba30809cb466b13acaff28b19e68ba1941a63f5a6d224bf68c501d": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T15:23:07.623832+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "SenseNova-Loop-9B vs its own Preview: AutomationBench 14.33 to 36.67, GAIA 37.86 to 69.90 (9B Looped Transformer)",
-    "title_norm": "sensenovaloop9b vs its own preview automationbench 1433 to 3667 gaia 3786 to 6990 9b looped transformer"
   },
   "ec57c99a6a096767a36e20537bebae03846efdb61fdabfbba8cf3b54f4165330": {
     "category": "tech_news",
