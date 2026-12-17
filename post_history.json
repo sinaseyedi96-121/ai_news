@@ -6343,14 +6343,6 @@
     "title": "Stop the AI Race",
     "title_norm": "stop the ai race"
   },
-  "0c1aa92ce9b7a338dae4d3c8015f864c6426a487c6be4e76726ad9be62d97e42": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T17:12:09.129330+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Antfly learned to stop worrying and love Apache 2.0",
-    "title_norm": "antfly learned to stop worrying and love apache 20"
-  },
   "0c1bcdebce571acb333c6d8063912c05852b739aa6b34ba618e660513e7c46ca": {
     "category": "research",
     "posted": false,
@@ -7726,14 +7718,6 @@
     "source": "Hacker News Frontpage",
     "title": "Pond \u2013 A Linux Operating System",
     "title_norm": "pond a linux operating system"
-  },
-  "0f23f3a02ee9e0a1484ef10676af64d9db97bfca6a10b85988d5e66f315b5514": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-17T17:12:09.129163+00:00",
-    "source": "Ars Technica AI",
-    "title": "Google makes it easier to use Gemini without training AI on your data",
-    "title_norm": "google makes it easier to use gemini without training ai on your data"
   },
   "0f24df051b04a4303fe428daa73191eeb414e01d52d07147a3259cfab72a4aa9": {
     "category": "research",
@@ -13135,14 +13119,6 @@
     "title": "NiCoRec: Numeric Inter-Model Consistency Recovery via Semantics-Preserving Planning",
     "title_norm": "nicorec numeric intermodel consistency recovery via semanticspreserving planning"
   },
-  "1a6294c30a3aae4d3b5244490bb8e432db661189db2f934ddb8ca8c2d2101ecc": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T17:12:09.129346+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "CLI for torrenting open weight AI models",
-    "title_norm": "cli for torrenting open weight ai models"
-  },
   "1a6b2f17cabfeebd57b03ae2eefce6ebca6042f417518677b5214bad9c6ceff1": {
     "category": "research",
     "posted": false,
@@ -13542,14 +13518,6 @@
     "source": "arXiv cs.CL",
     "title": "RailVaani: An Optimized Bilingual ASR Pipeline for Entity-Rich Railway Announcements",
     "title_norm": "railvaani an optimized bilingual asr pipeline for entityrich railway announcements"
-  },
-  "1b1eadfcd5a82ee3119732c14eac43ed25795e74b30d7c5ccec34a94d7b7bd90": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T17:12:09.129386+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: Atlas \u2013 Give Your AI Agent Better Web Context",
-    "title_norm": "show hn atlas give your ai agent better web context"
   },
   "1b2240d7e6309041bd5b3ad36ba00967a5bb8fb3627c258e5e02a3f3b2060023": {
     "category": "official_labs",
@@ -19414,14 +19382,6 @@
     "source": "OpenAI News",
     "title": "Additional privacy information for Australian users",
     "title_norm": "additional privacy information for australian users"
-  },
-  "262cbb41f07a11d497326ee1d2be2a320dc407d07b787dc6f0713eeaa060c69c": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T17:12:09.129232+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "YC wrote software to run our internship expo \u2013 and an 8-bit SIM to show it off",
-    "title_norm": "yc wrote software to run our internship expo and an 8bit sim to show it off"
   },
   "262cf622b101e2d509782647a2d1c922fe8fda6116012130718bab02f2e15501": {
     "category": "research",
@@ -28726,6 +28686,14 @@
     "source": "Hugging Face Blog",
     "title": "Deploy models on AWS Inferentia2 from Hugging Face",
     "title_norm": "deploy models on aws inferentia2 from hugging face"
+  },
+  "382d0e7773967fd46f23b043404f0b5df8225ecaadc967cab3431ce86eee1864": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-17T17:20:06.835524+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
+    "title_norm": "tasklet yc p26 is hiring for customer success in sf"
   },
   "383816a98e7edcc1726f524e28bc7af776cfaec97fc0cfe0dc156e20998af750": {
     "category": "research",
@@ -58783,14 +58751,6 @@
     "title": "Scaling Closed-Loop Feature Channel Configuration with LLMs",
     "title_norm": "scaling closedloop feature channel configuration with llms"
   },
-  "757fcc0fe50aa27c25d8325e7269e725ddd7092389f7b6e721a1622d82976386": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T17:12:09.129286+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Jensen Huang says he\u2019s open to returning in first statement since resignation",
-    "title_norm": "jensen huang says hes open to returning in first statement since resignation"
-  },
   "75858d3bd02f85dd8196b93be5d5d9ba1330165d14fd4dbb55ba5892979c5d2c": {
     "category": "community_signal",
     "posted": false,
@@ -60014,6 +59974,14 @@
     "source": "Hacker News AI keyword",
     "title": "CrowdGPT \u2013 Collaborative AI training using idle compute",
     "title_norm": "crowdgpt collaborative ai training using idle compute"
+  },
+  "78295fc9ed106ba1278061cc2816af782bb51760b2d4a1272425515ccbf4db9f": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-17T17:20:06.835543+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Jotlee \u2013 AI-powered career toolkit",
+    "title_norm": "show hn jotlee aipowered career toolkit"
   },
   "782a8a32894f987994e023e63c944fe575846a3d374e47c218365cf0a9c24a42": {
     "category": "research",
@@ -68886,14 +68854,6 @@
     "source": "arXiv cs.AI",
     "title": "The Bicameral Model: Bidirectional Hidden-State Coupling Between Parallel Language Models",
     "title_norm": "the bicameral model bidirectional hiddenstate coupling between parallel language models"
-  },
-  "8a61e62b8288e7d6ba8a27f315cd8f6ef68f56c02d84c79fbfa0ccb3a8d6a4d5": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T17:12:09.129418+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "NVIDIA is introducing the DGX Spark HPC Developer Kit",
-    "title_norm": "nvidia is introducing the dgx spark hpc developer kit"
   },
   "8a65fd7ee0c783bf9becbcf53df7e27245011dc7c1c5a2e8467897df42939e4d": {
     "category": "research",
@@ -80446,14 +80406,6 @@
     "title": "The Workers Teaching AI How to Run a Factory",
     "title_norm": "the workers teaching ai how to run a factory"
   },
-  "a1ae8561b195e3a1bc80f08c90a319dfa058d0bff8bde69721c052517e89e850": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T17:12:09.129374+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Capability-Based Security for AI Agents",
-    "title_norm": "capabilitybased security for ai agents"
-  },
   "a1b48a870a0d4d177534fd8a062f69b5617e35479865d50af93142a1d2461379": {
     "category": "research",
     "posted": false,
@@ -82646,6 +82598,14 @@
     "title": "Learning Scenario Reduction for Two-Stage Robust Optimization with Discrete Uncertainty",
     "title_norm": "learning scenario reduction for twostage robust optimization with discrete uncertainty"
   },
+  "a66c1182f9780ed0e404e200455271e7774cbde2925ff6d58cee5676cdca56ee": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-17T17:20:06.835452+00:00",
+    "source": "Google DeepMind Blog",
+    "title": "Accurate, robust transcription for real-world audio",
+    "title_norm": "accurate robust transcription for realworld audio"
+  },
   "a6757defa6943684910b611b80f0f6dbe46b3ab0e208047ae6f23a7300b78b80": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
     "posted": false,
@@ -83717,14 +83677,6 @@
     "source": "Hacker News Frontpage",
     "title": "Heavy-lift drones deliver 55 tonnes of solar panels to live site",
     "title_norm": "heavylift drones deliver 55 tonnes of solar panels to live site"
-  },
-  "a8d6cfaec298d66393e864f5eb0686b4aaf80438e7643a4254492a1799f22b8f": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T17:12:09.129360+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "The Department of Justice Is Using AI Detector Pangram Against Defense Attorneys",
-    "title_norm": "the department of justice is using ai detector pangram against defense attorneys"
   },
   "a8df63d1a1c146ab4badc0f8f14e6902db29aaff9f390b154e40255e1f34fe26": {
     "category": "official_labs",
@@ -84853,14 +84805,6 @@
     "source": "Hacker News Frontpage",
     "title": "The struggle for freedom: How BSD escaped AT&T licensing",
     "title_norm": "the struggle for freedom how bsd escaped att licensing"
-  },
-  "ab1d2363f3f85a15e1304a3b58b14257b6f49c50dcc230f46512b2d035772f42": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T17:12:09.129402+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: Ask your AI before you renew any SaaS (free MCP server)",
-    "title_norm": "show hn ask your ai before you renew any saas free mcp server"
   },
   "ab23fbddf0cbb0fe7850ffcce780f3dd3ed634d1fb8f5f0350fb9eda8886cd12": {
     "category": "research",
@@ -109382,14 +109326,6 @@
     "title": "Australian cyber agency says AI already cracking encryption",
     "title_norm": "australian cyber agency says ai already cracking encryption"
   },
-  "dd09b0e08d2673313836735fb175337cad6cd678c4f6be8f4656eadbbdb21fa0": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T17:12:09.129316+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Charles Schwab website goes down",
-    "title_norm": "charles schwab website goes down"
-  },
   "dd0a7bcfd7cd5ec8e797247cc818c429c9048581c832992337ed472b892dcf61": {
     "category": "official_labs",
     "posted": false,
@@ -118117,6 +118053,14 @@
     "source": "Hacker News AI keyword",
     "title": "Euclyd takes aim at Nvidia with 100x more efficient AI chip",
     "title_norm": "euclyd takes aim at nvidia with 100x more efficient ai chip"
+  },
+  "eeed5b4a3c4ca805629fe123db5eeecd00e483c2dafc2bbf114d0dac3ba7d605": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-17T17:20:06.835559+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Nix for AI Agent Sandboxes",
+    "title_norm": "nix for ai agent sandboxes"
   },
   "eef4ca315747d64481f49ad3f490bdf1293fcd2d0c1ea2da392eea1eb24e422b": {
     "category": "official_labs",
