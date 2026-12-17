@@ -12103,6 +12103,14 @@
     "title": "Addendum to o3 and o4-mini system card: Codex",
     "title_norm": "addendum to o3 and o4mini system card codex"
   },
+  "183fa43b1706c97ea2917afa5b1d5ada0455a7ab154da55431368fb351121204": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-17T12:14:00.383758+00:00",
+    "source": "Ars Technica AI",
+    "title": "Open models had a moment this year: Here's what you need to know about them.",
+    "title_norm": "open models had a moment this year heres what you need to know about them"
+  },
   "18417b9a96c5465ab810f16d7c73b63df69117cbf32724d2eb2f1f8465be8155": {
     "category": "research",
     "posted": false,
@@ -30263,14 +30271,6 @@
     "title": "Introducing OpenAI for Chile",
     "title_norm": "introducing openai for chile"
   },
-  "3b3be782cef8822bc0a21c046057cc9658ccf7ce1bd09fb2b6f0077baca32b21": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T11:50:46.775376+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "Rotate K/V read order for better L2 cache hit rates by gaugarg-nv \u00b7 Pull Request #32407 \u00b7 ggml-org/llama.cpp",
-    "title_norm": "rotate kv read order for better l2 cache hit rates by gaugargnv pull request 32407 ggmlorgllamacpp"
-  },
   "3b43003777b1c0faa5c4ada6a0088c4f35ee2320d74afa0dd364c768d2a31af4": {
     "category": "research",
     "posted": false,
@@ -38783,6 +38783,14 @@
     "title": "SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes",
     "title_norm": "sculptgs sculpting gaussian scene edits into refined meshes"
   },
+  "4d115bda04eefe34fdc8a69319ae2288625ee85641019f283ef4be976fefbf11": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-17T12:14:00.383908+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "The AI-powered tech that could help us see around corners",
+    "title_norm": "the aipowered tech that could help us see around corners"
+  },
   "4d13146a735816e84afcf03ac6cefd54f0b8f916969baded2f46312151fd9c33": {
     "category": "research",
     "posted": false,
@@ -43278,14 +43286,6 @@
     "source": "arXiv cs.AI",
     "title": "AI-Assisted Decision Support for Formula 1 Pit-Stop Strategy: Deep Reinforcement Learning and Mathematical Programming",
     "title_norm": "aiassisted decision support for formula 1 pitstop strategy deep reinforcement learning and mathematical programming"
-  },
-  "55f03a0e4fae46bf4757bb9723f48de5a4a762cb8cd2052d9701029e89e97546": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T11:50:46.775313+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Jeremy Howard: The tool we created to build our own internal work at Answer.AI",
-    "title_norm": "jeremy howard the tool we created to build our own internal work at answerai"
   },
   "55f189f620b70b2f79f2d5ce37a1803e5f534fb501b0026b52b8a07ea9197c67": {
     "category": "community_signal",
@@ -99486,6 +99486,14 @@
     "title": "An Ex-Anthropic Researcher Wants to Fix AI\u2019s Broken Safety Testing",
     "title_norm": "an exanthropic researcher wants to fix ais broken safety testing"
   },
+  "c82806f3a4fcbedf70b485211144253ff7a008a5d07c7fd0cfb9398f08e6eaf2": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-17T12:14:00.383839+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "The case of the bug that caused network cards to catch fire",
+    "title_norm": "the case of the bug that caused network cards to catch fire"
+  },
   "c82aee8f36e4b334f168e223395fb23863225c1ca660f291561b0df34892bb5b": {
     "category": "research",
     "posted": false,
@@ -100269,6 +100277,14 @@
     "source": "Hugging Face Blog",
     "title": "Scaling-up BERT Inference on CPU (Part 1)",
     "title_norm": "scalingup bert inference on cpu part 1"
+  },
+  "c9d99decfff83b382af1a67ffd91c2da5131989ad8f948ce07718ebc997b41cf": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-17T12:14:00.383889+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "AI Pentest Agents Are Now Running Supply Chain Attacks",
+    "title_norm": "ai pentest agents are now running supply chain attacks"
   },
   "c9dbe37cbf3e2c7abaa4056e682dd223f8be8883a5d77843ff7a574fabc1226e": {
     "category": "research",
