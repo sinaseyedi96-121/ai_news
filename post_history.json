@@ -9807,14 +9807,6 @@
     "title": "What Matters for Cross-Modal Alignment",
     "title_norm": "what matters for crossmodal alignment"
   },
-  "1359f62ece4ad526deb0957a48f3b648a8592fc81d29bd61f47ab27ed5e13e20": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T11:21:16.197198+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "MoE Offloading update Exllamav3 on 9070XT",
-    "title_norm": "moe offloading update exllamav3 on 9070xt"
-  },
   "135b764f2af283c6f6cc732234cb649a8decd2f50464f887ac6d6cc5c7a14539": {
     "category": "research",
     "posted": false,
@@ -54927,14 +54919,6 @@
     "title": "Amazon signs $7.5B deal for Israeli AI startup Decart",
     "title_norm": "amazon signs 75b deal for israeli ai startup decart"
   },
-  "6d4ec902c728a02128d0e9d0f2d97315b31b6e3516e9601be6e9577b06f5790c": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-17T11:21:16.197087+00:00",
-    "source": "OpenAI News",
-    "title": "Partnering with CodeAI to prepare the first AI generation",
-    "title_norm": "partnering with codeai to prepare the first ai generation"
-  },
   "6d4fb1088d1d071cfa28ad90cba7901bc808d7477b786cd61d6de4b475598f01": {
     "category": "research",
     "posted": false,
@@ -58958,6 +58942,14 @@
     "source": "Hacker News Frontpage",
     "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
     "title_norm": "extracting smart home device firmware with electromagnetic fault injection"
+  },
+  "7594c91c2e5128503198069dcd648a97fa3c65498cdd947300a96f7e7b33c139": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-17T11:36:22.228344+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: MyShell \u2013 Desktop shell workspace with smart context and AI power",
+    "title_norm": "show hn myshell desktop shell workspace with smart context and ai power"
   },
   "75986c67b5127a8333a75335038a13bbd3cc0a06d176651305546cedeb33f3b9": {
     "category": "research",
@@ -72358,14 +72350,6 @@
     "source": "arXiv cs.AI",
     "title": "Encode to Decode: Scalable Knowledge Graph Foundation Models from Embedding Models",
     "title_norm": "encode to decode scalable knowledge graph foundation models from embedding models"
-  },
-  "9159a834898caeac4dbb2802db1d7ca7646a88f4cbce4d2b7a34961f1210ebbb": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T11:36:00.766500+00:00",
-    "source": "Reddit r/LocalLLaMA",
-    "title": "nvidia/Qwen3.8-Flash-Next-NVFP4-QAD",
-    "title_norm": "nvidiaqwen38flashnextnvfp4qad"
   },
   "915aba80b2d998ff22ca8480234db546f2d56b85ce93c3696f694937d859189a": {
     "category": "research",
@@ -89406,14 +89390,6 @@
     "title": "The New Autodidacts",
     "title_norm": "the new autodidacts"
   },
-  "b43b3cb4ca5a78791f8f0088eeda8430adbbab9378b6fb9f82b5f1b0dc0cfb17": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-17T11:36:00.766427+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Actors in UK to get more rights over their 'digital replicas' in deal on AI",
-    "title_norm": "actors in uk to get more rights over their digital replicas in deal on ai"
-  },
   "b43ef08ac3ed4f7af6f4fa4f8f60d0d2c49772fc6e540a21a0c9e441265578ef": {
     "category": "official_labs",
     "posted": false,
@@ -90749,6 +90725,14 @@
     "source": "Hacker News AI keyword",
     "title": "Truffle 1: suspiciously cheap and bold 128GB local AI computer launches",
     "title_norm": "truffle 1 suspiciously cheap and bold 128gb local ai computer launches"
+  },
+  "b6dfc9ee76fbeb1c35ec347b4d208787e4bb287cd75f7d5496e798b190377e6d": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-17T11:36:22.228290+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: New Day \u2013 open-source ERP built for AI agents, deterministic ledger",
+    "title_norm": "show hn new day opensource erp built for ai agents deterministic ledger"
   },
   "b6e2b4dae64effe7fac0c20f953d6efc949bb8c721cf0b1d81282025e0b0b8ea": {
     "category": "research",
@@ -97397,14 +97381,6 @@
     "source": "OpenAI News",
     "title": "Dreaming: Better memory for a more helpful ChatGPT",
     "title_norm": "dreaming better memory for a more helpful chatgpt"
-  },
-  "c3b0ed374d41680783fa20fc63770995e488c58603f5ef9d743356c3fd37e97e": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-17T11:21:16.197159+00:00",
-    "source": "OpenAI News",
-    "title": "Introducing ChatGPT for Teens: Built for learning, backed by protections",
-    "title_norm": "introducing chatgpt for teens built for learning backed by protections"
   },
   "c3b361d3c28260fc543bba9dbbaeca22db6dc273b9b6d7f7d835d095d0cf6df9": {
     "category": "community_signal",
@@ -107589,14 +107565,6 @@
     "source": "arXiv cs.AI",
     "title": "Reliable Evaluation of AI Agents for Investment Research: A Framework for Performance and Validity Assessment",
     "title_norm": "reliable evaluation of ai agents for investment research a framework for performance and validity assessment"
-  },
-  "d9524ab76177d5beaf9939ac752ba4ff34bad2c29295f021a9af357762a73ae0": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-17T11:21:16.197181+00:00",
-    "source": "Hugging Face Blog",
-    "title": "Multi-Vector (Late Interaction) Embedding Models with Sentence Transformers",
-    "title_norm": "multivector late interaction embedding models with sentence transformers"
   },
   "d95460d7c4e585aa10a788a9660cf56c8dce89a90f5175e018aff66cc6460df7": {
     "category": "research",
