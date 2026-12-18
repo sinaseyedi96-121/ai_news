@@ -5191,14 +5191,6 @@
     "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
     "title_norm": "spacex is building a 64foot wall around its data center will it stop complaints"
   },
-  "098323f4dee38d04e68a16871e175c1320b6e1a1465bdb60019426a96bb0da76": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-18T20:36:14.214430+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "When Free Software Isn't Free Enough",
-    "title_norm": "when free software isnt free enough"
-  },
   "0984068ac1884449b26887ff164d505d4d8dabe54ea0961fe7696f6582f70307": {
     "category": "tech_news",
     "posted": false,
@@ -45055,6 +45047,14 @@
     "title": "Building smarter maps with GPT-4o vision fine-tuning",
     "title_norm": "building smarter maps with gpt4o vision finetuning"
   },
+  "5865c988e0ab065d564d36cc61759fb4acd9c410e290cc044a183aa89a61e856": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T20:49:49.913365+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+    "title_norm": "i resigned from google today i ran the ai interpretability team for 3 years"
+  },
   "586f20cf7e17f9d70cac0c848e5857f6cd1d9cd8958fa399778cd1579bb39e0f": {
     "category": "official_labs",
     "posted": false,
@@ -57102,6 +57102,14 @@
     "source": "Hacker News AI keyword",
     "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
     "title_norm": "the ai efficient market hypothesis ensemble arbitrage and model monoculture"
+  },
+  "7052999df381ad7bd15dcbf48fb584637d17cdd207b7871bfd62e70d9a628c24": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T20:49:49.913398+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "YouTube Labs: Exploring the Potential of AI on YouTube",
+    "title_norm": "youtube labs exploring the potential of ai on youtube"
   },
   "705d2cfdd626a43435802448f2cc229e3b0f76952a1f098c1bac749048d72888": {
     "category": "research",
@@ -77575,14 +77583,6 @@
     "title": "ScreenSuite - The most comprehensive evaluation suite for GUI Agents!",
     "title_norm": "screensuite the most comprehensive evaluation suite for gui agents"
   },
-  "99be0c0a7e074380d1a5d6cdb0953a68d68217eb3d8f50443a74e9d288a8cea0": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-18T20:36:14.214320+00:00",
-    "source": "OpenAI News",
-    "title": "Managing frontier AI risk: From training to deployment",
-    "title_norm": "managing frontier ai risk from training to deployment"
-  },
   "99c15a21ff678d4bc48801b4b91e1a4f74acf0a078aa09463c73b0ae09b612c7": {
     "category": "official_labs",
     "posted": false,
@@ -91845,14 +91845,6 @@
     "source": "arXiv cs.AI",
     "title": "Beyond the Last Truffula Tree: SustainAI - A Water-Aware, Closed-Loop Framework for Environmentally Accountable AI",
     "title_norm": "beyond the last truffula tree sustainai a wateraware closedloop framework for environmentally accountable ai"
-  },
-  "b750a2e15eeb1f508268d025f57463c831d1e80eaf058523ae7fce85c1238a84": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-18T20:36:14.214397+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Search Browser \u2013 Minimalist WebKit browser with Chrome extension support",
-    "title_norm": "search browser minimalist webkit browser with chrome extension support"
   },
   "b765b8cb5cdb2f3078ba567162afeb46de1d8ca0c02a0831f0d526f89b99e395": {
     "category": "community_signal",
@@ -123486,6 +123478,14 @@
     "title": "Offline Abstract World Model for Autonomous Racing from LiDAR",
     "title_norm": "offline abstract world model for autonomous racing from lidar"
   },
+  "f6de8fae77277eeded1f943c51a40faa9f8fcdf6406bb617423875b71601aa9b": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T20:49:49.913383+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+    "title_norm": "show hn 1079 toks on one rtx 3090 with mistral 5 nano 95b chonkcpp"
+  },
   "f6e9249274380f628267926a38605c893440c75b8aa0a12ce63d6631820fb659": {
     "category": "research",
     "posted": false,
@@ -124414,14 +124414,6 @@
     "title": "Nothing\u2019s upcoming Ear Note is a pair of earbuds with AI transcription",
     "title_norm": "nothings upcoming ear note is a pair of earbuds with ai transcription"
   },
-  "f887c27fb7254beca8f442f2c50bbae60dfa4d780a41262f6f5bc61a7a86fb99": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-18T20:36:14.214421+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Sexp Matrix",
-    "title_norm": "sexp matrix"
-  },
   "f887cdbe43f6324df2200e83ec7ecfdc4c1b3dce950e8a13af8f8020cb71d5b8": {
     "category": "research",
     "posted": false,
@@ -125341,6 +125333,14 @@
     "source": "arXiv cs.AI",
     "title": "Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?",
     "title_norm": "finetuning large models on smaller gpus does streaming the model one layer at a time layerstreamed qlora match standard qlora"
+  },
+  "fa60cc525b0186adad5bcebe6f22f63f6789dd204eb478360fd5e6603dba0e4a": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-18T20:49:49.913288+00:00",
+    "source": "TechCrunch AI",
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "title_norm": "anthropic wants to pace ai development wall street is betting on acceleration"
   },
   "fa613a71d880d008657b44c30afccbd21e24b09b79f9d79931547f525d2fff96": {
     "category": "official_labs",
