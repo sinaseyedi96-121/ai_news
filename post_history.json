@@ -831,6 +831,14 @@
     "title": "A Survey of Multimodal Large Language Models from a Data-Centric Perspective",
     "title_norm": "a survey of multimodal large language models from a datacentric perspective"
   },
+  "019c9b4a2a8a02e5f79fb870c42427195f6c87efbfa93a6606a30afc4c4fb145": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662508+00:00",
+    "source": "TechCrunch AI",
+    "title": "India\u2019s deep tech ambitions collide with its VCs\u2019 risk appetite",
+    "title_norm": "indias deep tech ambitions collide with its vcs risk appetite"
+  },
   "019edb616369c3322f4c44a55e04677f77bd523e681eb1a6308bc4ebad0c1377": {
     "category": "official_labs",
     "posted": false,
@@ -2454,14 +2462,6 @@
     "source": "Hugging Face Blog",
     "title": "Accelerating Document AI",
     "title_norm": "accelerating document ai"
-  },
-  "04c4dac80f3d2432755a18ace0577b2d71223f474fce1a5c8122a5da40c67ed2": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-17T21:49:47.723755+00:00",
-    "source": "TechCrunch AI",
-    "title": "SEC reportedly investigating Nvidia amid Huang exit",
-    "title_norm": "sec reportedly investigating nvidia amid huang exit"
   },
   "04c5b3ea11c4f641a4d7f2d311bfe32c475dae61896ec68a6e94f4ebfb46495f": {
     "category": "research",
@@ -7862,6 +7862,14 @@
     "source": "OpenAI News",
     "title": "ChatGPT for marketing teams",
     "title_norm": "chatgpt for marketing teams"
+  },
+  "0f59fac3fe5f45b92d6bf33c06ffc2fd58216e75c42e935409e094bfcdf48cb6": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.663089+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "We audited 30 major websites for /llms.txt, robots.txt, and AI bot WAF blocks",
+    "title_norm": "we audited 30 major websites for llmstxt robotstxt and ai bot waf blocks"
   },
   "0f5ace21fcfec552dc16c11fca76a4ba74fa1d862ef7362a58f8491a095d2c6a": {
     "category": "research",
@@ -16375,6 +16383,14 @@
     "title": "Private-RAG: Answering Multiple Queries with LLMs while Keeping Your Data Differentially Private",
     "title_norm": "privaterag answering multiple queries with llms while keeping your data differentially private"
   },
+  "2072a7127bc127aa1b6d88a271f6f8b62b517ed716130ad5a95c9ba67d460d7a": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662856+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "The next trend after AI is post-quantum security",
+    "title_norm": "the next trend after ai is postquantum security"
+  },
   "20746d07df5f461f20ba4b33642a41901aace8695cec373493b352ccbf24b8ea": {
     "category": "community_signal",
     "posted": false,
@@ -18078,6 +18094,14 @@
     "source": "OpenAI News",
     "title": "The US is advancing AI safety through state and federal action",
     "title_norm": "the us is advancing ai safety through state and federal action"
+  },
+  "23b47fe9960e4f5951fd2fcc1c601a778eb2aad2a4c477726ab8dca73e9d42eb": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.663063+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: AI Code Review \u2013 open-source PR reviewer where a verifier argues back",
+    "title_norm": "show hn ai code review opensource pr reviewer where a verifier argues back"
   },
   "23ba8d075f3004d243a7d948230aba1538b7a9231cf16b8c8ffa56ee4d480172": {
     "category": "official_labs",
@@ -21495,6 +21519,14 @@
     "title": "AI applications for modern businesses",
     "title_norm": "ai applications for modern businesses"
   },
+  "2a26ba02543d4e693a403e017f7754279efee5f045876e582bb33022a277db3d": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662643+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "title_norm": "opensource 30 mb go alternative to openai skydive"
+  },
   "2a29aa195cfa1f17646a048b366eaaa3508c656c4eaaad937c7b19c98215977e": {
     "category": "research",
     "posted": false,
@@ -21566,6 +21598,14 @@
     "source": "Hugging Face Blog",
     "title": "Intel and Hugging Face Partner to Democratize Machine Learning Hardware Acceleration",
     "title_norm": "intel and hugging face partner to democratize machine learning hardware acceleration"
+  },
+  "2a479877d2b07d12b6a9194ff7ad2c1456f2acfbed0dc388f20fc894ab6575a3": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662472+00:00",
+    "source": "TechCrunch AI",
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "title_norm": "thinking machines launches its realtime ai model in limited preview about seven months after first showing it"
   },
   "2a49e6899ed050f5f479e0eae152977ef499fbba5eb56d71d0d4b1c24361c86e": {
     "category": "research",
@@ -21710,6 +21750,14 @@
     "source": "arXiv cs.AI",
     "title": "A Layered Input-Output Defense for Open-Weight Language Models under Adaptive Jailbreak Attack",
     "title_norm": "a layered inputoutput defense for openweight language models under adaptive jailbreak attack"
+  },
+  "2a9472c56da44bda4262149f27bc01d9d49238e0a0121197c6e037575a5d65e1": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.663103+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Re: Functorial HMS for Acyclic Cluster Varieties (or professor/AI scoop postdoc)",
+    "title_norm": "re functorial hms for acyclic cluster varieties or professorai scoop postdoc"
   },
   "2aa7e747964e595a290697e080593670ac2f861144ad47e11e65bdf0a115a135": {
     "category": "official_labs",
@@ -24294,6 +24342,14 @@
     "source": "arXiv cs.AI",
     "title": "DataPraxis: Scaling Analytics Tasks via Verified Workspace Evolution",
     "title_norm": "datapraxis scaling analytics tasks via verified workspace evolution"
+  },
+  "2fbf609003a61e29c60ef045396cd73b8e497a6eda6ba59bdacc22099d897e40": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.663130+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "AI Sandboxes: 120 sandboxing tools for AI agents",
+    "title_norm": "ai sandboxes 120 sandboxing tools for ai agents"
   },
   "2fc3378b4bbfd9140a88a90cff348ada7935735a37afae5e17cb2a7b7acf6cbd": {
     "category": "community_signal",
@@ -29167,6 +29223,14 @@
     "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
     "title_norm": "pushing the error frontier recursive selfimprovement of longhorizon agents via frontieraligned selfdistillation"
   },
+  "38ecc9cd9f7ba6672a5742e469387aa79e95507bbb350183f38ef1d649368400": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662616+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+    "title_norm": "nomodem lte on a 5 esp32s3 no modem chip no sim card"
+  },
   "38f1cd9550e1d6b2ca39c43907ee1079a1ac06d4e3110a7c605962b094ae2e0c": {
     "category": "community_signal",
     "posted": false,
@@ -30582,6 +30646,14 @@
     "source": "arXiv cs.AI",
     "title": "When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI",
     "title_norm": "when encryption falls informationtheoretic containment of selfreplicating ai"
+  },
+  "3ba21b3c2c417a989985f1a3fe775ce728d1c241fab9c4c5f9c3bb4244a3eba9": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662924+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "How one AI tool is supercharging hacking",
+    "title_norm": "how one ai tool is supercharging hacking"
   },
   "3ba430fbae2c16affd7cae902a68189e10172ce12caed1cf3698047b1ce5da1b": {
     "category": "official_labs",
@@ -43511,6 +43583,14 @@
     "title": "Beyond the Verdict: Measuring the Effect of Semantic Factorization of Safety Judgment",
     "title_norm": "beyond the verdict measuring the effect of semantic factorization of safety judgment"
   },
+  "55fb39ea0869eda3084fa8bd48375962f1a8076ce51503999e6ff3297f0d05a9": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.663023+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "The AI revolution in math is Science's 2026 Breakthrough of the Year",
+    "title_norm": "the ai revolution in math is sciences 2026 breakthrough of the year"
+  },
   "55fc62274a1356a0525e3e3a1a252933384ff8741dbcaef62340fb4e801c4a0e": {
     "category": "tech_news",
     "posted": false,
@@ -45454,6 +45534,14 @@
     "source": "arXiv cs.AI",
     "title": "EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis",
     "title_norm": "evidenceagentbench rubricscored evaluation of llm agents on clinical evidence synthesis"
+  },
+  "5a0a0f86bfc4153e442892a9205e89ce9360fc654654adf4161bff723b2ca647": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.663037+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "US drafting rule to require location trackers inside AI chips",
+    "title_norm": "us drafting rule to require location trackers inside ai chips"
   },
   "5a0c4ce38018f68127b8244e3828294602eb59fce6a00f139e96e4a068e4992e": {
     "category": "research",
@@ -51215,6 +51303,14 @@
     "title": "eBook Voice Player: AI Text-to-Speech Reader",
     "title_norm": "ebook voice player ai texttospeech reader"
   },
+  "6589c29adfdfca7ac162b2d7e928322818a7315c540c618d46138f8f60466ba3": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662664+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "The Hacker News community in your city",
+    "title_norm": "the hacker news community in your city"
+  },
   "658af23c3672b527dc0534cfb87a1afae029411bcd56f1c97281b33c5e99a6fb": {
     "category": "community_signal",
     "posted": false,
@@ -52327,6 +52423,14 @@
     "title": "Show HN: Irtex \u2013 Offline web log triage for AI-agent attacks and NemesIIS",
     "title_norm": "show hn irtex offline web log triage for aiagent attacks and nemesiis"
   },
+  "67e19ec4d6aafe2d62bbe0a5beb13fe44b7e19ecefbbc80d8164acdf1d7c092c": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662592+00:00",
+    "source": "The Verge AI",
+    "title": "Congress found a guy they\u2019re madder at than Jensen Huang",
+    "title_norm": "congress found a guy theyre madder at than jensen huang"
+  },
   "67e64656cbe57d3413c81a6415025762f5e91ae54758b0e388d998f2ad6464e6": {
     "category": "research",
     "posted": false,
@@ -52454,6 +52558,14 @@
     "source": "OpenAI News",
     "title": "OpenAI Board Forms Safety and Security Committee",
     "title_norm": "openai board forms safety and security committee"
+  },
+  "6819d2b52e81df8ed4ee933d7c31fe858cc85a8d981b816b22435e5a49a7f4da": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662995+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Open Bot: AI Coworkers Ready for the Enterprise",
+    "title_norm": "open bot ai coworkers ready for the enterprise"
   },
   "681dc35f4f2acd0cac487a15f40b52be083ff591e3e9b1b463a79a70b4837f15": {
     "category": "community_signal",
@@ -56447,6 +56559,14 @@
     "title": "Welcome GPT OSS, the new open-source model family from OpenAI!",
     "title_norm": "welcome gpt oss the new opensource model family from openai"
   },
+  "6fda9bfb6b987db86f23acb7957d05c12e8060c9f0f04b35040ef847f8ad4007": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662825+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "In an experiment, an AI model produced 52 citations. Only two were real",
+    "title_norm": "in an experiment an ai model produced 52 citations only two were real"
+  },
   "6fdb3dc5f85293077469dab04ed13dd14330f3e4499f35fd4fd9a759abde9054": {
     "category": "official_labs",
     "posted": false,
@@ -57462,6 +57582,14 @@
     "source": "arXiv cs.AI",
     "title": "Spatial Strategies, Not Actions: Vector-Quantized Geodesics as Tools for LLM-Driven Agents",
     "title_norm": "spatial strategies not actions vectorquantized geodesics as tools for llmdriven agents"
+  },
+  "7229c1f3964c7c45827c5b387703be3e48952b2bbd278d7c12161321a13836d2": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662538+00:00",
+    "source": "TechCrunch AI",
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "title_norm": "grok offered suicide advice to a man who gambled away his savings lawsuit says"
   },
   "722f14b21ff80800bd7b3b27d3bd64f9dd735fdc8906783e76b16f9d560e1449": {
     "category": "community_signal",
@@ -61711,6 +61839,14 @@
     "title": "In C++, = default and {} are not the same constructor",
     "title_norm": "in c default and are not the same constructor"
   },
+  "7abe01ac4b23e6ca1bf18b83f33c2c62cc3d18c4579d1927894073a14b4c9330": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662733+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Mathocalypse Tracker",
+    "title_norm": "mathocalypse tracker"
+  },
   "7ac0c533a433bcb58994950a51bedcc6856f9bc873dea962da124d75a68d2d92": {
     "category": "research",
     "posted": false,
@@ -62302,6 +62438,14 @@
     "source": "arXiv cs.CL",
     "title": "Small Vision-Language Models See More Than They Say: Label-Free Self-Teaching from Their Own Attention",
     "title_norm": "small visionlanguage models see more than they say labelfree selfteaching from their own attention"
+  },
+  "7bdc9ce8efb749df83745f60e4229d9351567de767a4261d40e38d88044b3ec3": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662841+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: I created an automated AI builder that updates itself",
+    "title_norm": "show hn i created an automated ai builder that updates itself"
   },
   "7bdcacb86ca052b4520186a7dccf1dea8cccb7c236e2aba230cdecc58f192695": {
     "category": "community_signal",
@@ -75967,6 +76111,14 @@
     "title": "Anthropic uses honeytokens to halt rogue AI agents",
     "title_norm": "anthropic uses honeytokens to halt rogue ai agents"
   },
+  "97826632e01da2160dcf03a781b3a73814481995f21763636a970ad9a6008934": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662979+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Banks Facing AI-Fueled Cyberattacks from State Actors",
+    "title_norm": "banks facing aifueled cyberattacks from state actors"
+  },
   "978a353b1d065a4cdc31b0330614a43f1acfeccb2e7a105960adaaad63d0226e": {
     "category": "official_labs",
     "posted": false,
@@ -79727,6 +79879,14 @@
     "title": "Accelerating the next phase of AI",
     "title_norm": "accelerating the next phase of ai"
   },
+  "9f85da13e9371d8e1530c39da6fd764b10c9358ad47bfdc58e48654ee8572683": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662564+00:00",
+    "source": "The Verge AI",
+    "title": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
+    "title_norm": "metas massive ai data center is putting congress new permitting law to the test"
+  },
   "9f86fc52524b41673c5b75f52c8b5b96fb557990ed95d7db9a8dece20401f34e": {
     "category": "community_signal",
     "posted": false,
@@ -79838,14 +79998,6 @@
     "source": "Hacker News AI keyword",
     "title": "Show HN: Lintsure \u2013 Free local code check with rules from OWASP, EU AI Act",
     "title_norm": "show hn lintsure free local code check with rules from owasp eu ai act"
-  },
-  "9fdb7eafd9b743622657deb88aa43696e35bf0756259ec8628e9ca4e3d904a45": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-17T21:49:47.723814+00:00",
-    "source": "The Verge AI",
-    "title": "Nvidia\u2019s Q3 earnings hit the mark, without mentioning the whole Jensen Huang thing",
-    "title_norm": "nvidias q3 earnings hit the mark without mentioning the whole jensen huang thing"
   },
   "9fdee160281489f338f41265b2a741fd9e5339ae3cc7651d84a06f5fcc33decc": {
     "category": "official_labs",
@@ -79966,12 +80118,12 @@
     "weekly_digest_date_fa": "2026-12-13"
   },
   "_meta": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "posts_today": 0,
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-17-22"
+    "last_slot": "2026-12-18-08"
   },
   "_queue": [],
   "a00100ca2b78e7c7b8e696ef9b200e1e752b777ba26012e3020aad5c0153ca46": {
@@ -80109,6 +80261,14 @@
     "source": "Hacker News AI keyword",
     "title": "Welcome to Interstate 2.0: Driverless Trucking \u2013 Kodiak AI",
     "title_norm": "welcome to interstate 20 driverless trucking kodiak ai"
+  },
+  "a022d5edfb27bdc87b97e21854f8dbc2ca99cb7a8ac5bdf3d3428b2887af855b": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662786+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "\u03a01: Expanding the Horizon of Physical Autonomy",
+    "title_norm": "\u03c01 expanding the horizon of physical autonomy"
   },
   "a0267a8bcd634b223c1f7ab0f3e4ac9c8e8637f59665588728015b0ee2198b93": {
     "category": "community_signal",
@@ -83094,6 +83254,14 @@
     "title": "LoRA training scripts of the world, unite!",
     "title_norm": "lora training scripts of the world unite"
   },
+  "a68c2200641f13586619756989e5e530d94f1910186a78bd04f0f15fea006e77": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.663050+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "The path to an AI-native SDLC: where and how to start",
+    "title_norm": "the path to an ainative sdlc where and how to start"
+  },
   "a68f00583c7042516e892e24e2b89cf4b7aae9403aee1a8141ef319ba74118e8": {
     "category": "research",
     "posted": false,
@@ -85966,6 +86134,14 @@
     "title": "Extract Entities from Invoices Using Large Language Models",
     "title_norm": "extract entities from invoices using large language models"
   },
+  "ac486d6f414447c65798d1c9f50df53a9fd1f076485e8c47d4f729604d942144": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662952+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "ServiceNow AI Platform unauthenticated sandbox escape to RCE (CVSS 9.3)",
+    "title_norm": "servicenow ai platform unauthenticated sandbox escape to rce cvss 93"
+  },
   "ac4f0d91877d89d88934da37126f39e3d950b833fbe66c1d0c016d281a9a4b41": {
     "category": "research",
     "posted": false,
@@ -88525,6 +88701,14 @@
     "source": "arXiv cs.AI",
     "title": "Beyond Memory Majority: Latent-Source Reasoning for Multi-Agent Memory Arbitration",
     "title_norm": "beyond memory majority latentsource reasoning for multiagent memory arbitration"
+  },
+  "b17b42fc254362b0f0257b02121ed9ea92090ef05ea2f3a916664a587c0d6de2": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662686+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+    "title_norm": "relicy2k is a new model trained with a knowledge cutoff of 31st december 1999"
   },
   "b18dcfe251ddfd5a74366b81ac8d7a09fcd6b6365fa54394914b0d7b46d58859": {
     "category": "research",
@@ -92158,6 +92342,14 @@
     "title": "From Exploits to Guidelines: What LLMs Can and Cannot Automate in IoT Threat Intelligence",
     "title_norm": "from exploits to guidelines what llms can and cannot automate in iot threat intelligence"
   },
+  "b94cd88245583f0cba8e7a2ae4918f8e6d10c83494d7c265ac590364fb7b92b2": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.663078+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "The AI Native Dictionary for 2027",
+    "title_norm": "the ai native dictionary for 2027"
+  },
   "b94cef6ea5cabed9114f148588231142e0e532bc59f385b2ec7c97b8a5006720": {
     "category": "research",
     "posted": false,
@@ -95557,6 +95749,14 @@
     "source": "arXiv cs.AI",
     "title": "Diagnosing Outer Step Computation in Tiny Recursive Models",
     "title_norm": "diagnosing outer step computation in tiny recursive models"
+  },
+  "bfb1dfb3f52ab1a91d7fdd0871062fb2734f12de87d09ce0f01850cc1da4fe99": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662393+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "title_norm": "arabic asr with nvidia nemotron 35 transcribe why the prompt language matters"
   },
   "bfb4fcc2c974af1a5a2086229088089ce51189c2f72906122039e74cad3bf200": {
     "category": "community_signal",
@@ -103206,6 +103406,14 @@
     "title": "European rights court bars Romanian lawyer for 2 years over AI citations",
     "title_norm": "european rights court bars romanian lawyer for 2 years over ai citations"
   },
+  "cf5a3adcf1d549f6e3f249471e99da4dc2c574778276ce763b8fb407b6d9ddc9": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662935+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Patzer \u2013 self-hosted Chess.com with an AI coach on your own Ollama",
+    "title_norm": "show hn patzer selfhosted chesscom with an ai coach on your own ollama"
+  },
   "cf5b290de52fede133f9f57457550d5fc2c00789d8ea6325fe2442511ef7b0db": {
     "category": "community_signal",
     "posted": false,
@@ -105469,6 +105677,14 @@
     "source": "arXiv cs.CL",
     "title": "Blind Spots Travel, Knowledge Stays Home: What RL Inherits from an LLM Judge",
     "title_norm": "blind spots travel knowledge stays home what rl inherits from an llm judge"
+  },
+  "d415438f019b6b666bc4e2b9acfe32de832abb0e70e3f1ce73e8ec78b1afeb01": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662710+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "GCC, Clang and Rust string sorting is quadratically slow",
+    "title_norm": "gcc clang and rust string sorting is quadratically slow"
   },
   "d41c1bffcfa1219ba615fe50af3c82464f5e80ef969698d172d67b69f4675a41": {
     "category": "community_signal",
@@ -115750,6 +115966,14 @@
     "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
     "title_norm": "free alternative tv network built from the internet archives forgotten videos"
   },
+  "e941407d128102e6eef18d326aae3f9dfd24fcf71de0b8f1ea25125693ba5855": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.663009+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "The day AI saves you is where your sense of what's real came from",
+    "title_norm": "the day ai saves you is where your sense of whats real came from"
+  },
   "e943411c2e8b32ee0aedf88da5531401b65c7057c6b450bc0f7c835af11bbfed": {
     "category": "official_labs",
     "posted": false,
@@ -118718,6 +118942,14 @@
     "title": "No One-Size-Fits-All: Context-Shaped Neuronal Differentiation for Fully Spike-Driven LLM Conversion",
     "title_norm": "no onesizefitsall contextshaped neuronal differentiation for fully spikedriven llm conversion"
   },
+  "eee392db13b5a1fd5ce68202c23f37461562595fd142cabda9c11be6dc80a315": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662884+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Eric Raymond on Using AI in Open Source Projects",
+    "title_norm": "eric raymond on using ai in open source projects"
+  },
   "eee52e5e6a54205cadab4c094ad2c9257c5543415a28a01d4da0eb4b6451bd2a": {
     "category": "research",
     "posted": false,
@@ -119509,6 +119741,14 @@
     "source": "Hacker News AI keyword",
     "title": "Ask HN: Where to find verifiable info about latest in AI and cryptography",
     "title_norm": "ask hn where to find verifiable info about latest in ai and cryptography"
+  },
+  "f0c7d4c2ebcd6203b071b8772201d1caffde8cbef84e8dbc021c850ef5604f46": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662806+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Show HN: Kitten Red \u2013 compression ratios close to zlib -9, LZ4-like decode speed",
+    "title_norm": "show hn kitten red compression ratios close to zlib 9 lz4like decode speed"
   },
   "f0c80eb9e4f4f5babdd5a995bccda328332eeed68592a522db61df0dd81dd602": {
     "category": "research",
@@ -125782,6 +126022,14 @@
     "title": "China Vows Retaliation over US Chip, AI Curbs in Defense Bill",
     "title_norm": "china vows retaliation over us chip ai curbs in defense bill"
   },
+  "fde51ae8b2f6843b30f5d9145e628c1324d50820f8917e44d73d402b0b703d23": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662912+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Creating an AI Opponent with CSS",
+    "title_norm": "creating an ai opponent with css"
+  },
   "fdec2f5c83e4685e13a39cb18a63a0d594c51876cd48ac00aa7cf558271776d2": {
     "category": "community_signal",
     "posted": false,
@@ -125893,6 +126141,14 @@
     "source": "TechCrunch AI",
     "title": "Google expands its tools for publishers as search traffic dries up",
     "title_norm": "google expands its tools for publishers as search traffic dries up"
+  },
+  "fe266f01856286894289427e7c8a43a86985197f26e70584a1a7f262848e5879": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T07:12:40.662898+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "A UI Designer's Guide to Fixing AI Defaults",
+    "title_norm": "a ui designers guide to fixing ai defaults"
   },
   "fe29176cc607fc3777ce58b3c75802476a1431a4d47e56dab95768cf0748e02f": {
     "category": "community_signal",
