@@ -80611,7 +80611,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-18-18"
+    "last_slot": "2026-12-18-20"
   },
   "_queue": [],
   "a00100ca2b78e7c7b8e696ef9b200e1e752b777ba26012e3020aad5c0153ca46": {
@@ -109605,6 +109605,14 @@
     "source": "arXiv cs.AI",
     "title": "Fraud Detection in a Pharmaceutical Company Using a Multi-Source Machine-Learning Framework",
     "title_norm": "fraud detection in a pharmaceutical company using a multisource machinelearning framework"
+  },
+  "dac1308081e24a48a6c3f9294740d3152ae2b57a237e5bbad8611b9ac404f610": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-18T19:09:31.579763+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+    "title_norm": "british tax agency was hacked and never told 85m people their data was stolen"
   },
   "dac41198c2e589e801ef41d58ddc48c783516218899188f84658f572f70677a5": {
     "category": "research",
