@@ -51215,14 +51215,6 @@
     "title": "The Hacker News community in your city",
     "title_norm": "the hacker news community in your city"
   },
-  "658af23c3672b527dc0534cfb87a1afae029411bcd56f1c97281b33c5e99a6fb": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-19T18:49:43.616220+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Chile: UFO Sightings by 18th Century Jesuits",
-    "title_norm": "chile ufo sightings by 18th century jesuits"
-  },
   "658afeb85fc89c828bdc17aaf2e99a9f54cc87f943de0d13c127aa97cab50c69": {
     "category": "community_signal",
     "posted": false,
@@ -58823,6 +58815,14 @@
     "title": "TimeScope: How Long Can Your Video Large Multimodal Model Go?",
     "title_norm": "timescope how long can your video large multimodal model go"
   },
+  "74ceec1c306f237acc37c7da7d9c96b0b8fd815228a8e5a78e622c67418f1b8b": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-19T18:49:51.714623+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+    "title_norm": "tell hn opus 55 refuses to work on any biologyadjacent code"
+  },
   "74d0ea2775f92a52016ad93d32c734b322adc2bcc28784ec28f6a5b63ebc506f": {
     "category": "research",
     "posted": false,
@@ -62143,14 +62143,6 @@
     "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
     "title_norm": "ai agent cracks hdmis hdcp 2x encryption with keys from 303 monitors"
   },
-  "7ba3306faa6d99a7cfd7822e007c353e84f0cc7fb28e3a703963472bb42cd19b": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-19T18:38:06.849407+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Anatomy of an AI-driven attack: Bitrise security incident report",
-    "title_norm": "anatomy of an aidriven attack bitrise security incident report"
-  },
   "7ba945f86bf49dfa69e695ad52f6edb33fcedb5f0679f1072ab6ec3a1e086b33": {
     "category": "community_signal",
     "posted": false,
@@ -62286,14 +62278,6 @@
     "source": "arXiv cs.CL",
     "title": "E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries",
     "title_norm": "e2mem learning to evolve agentic memory efficiently via reasoning within semantic boundaries"
-  },
-  "7be1cef2aea22331192106b9b1f0d06f71ed5a0e04ae316c4f4ab1b1d859e331": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-19T18:49:43.616302+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "We asked 29 people building US data centers when AI capacity will arrive",
-    "title_norm": "we asked 29 people building us data centers when ai capacity will arrive"
   },
   "7bed755d818f8a0d11a00b6620fa2666bccb648f28ab0e3662861229c83d5fd2": {
     "category": "community_signal",
@@ -62774,6 +62758,14 @@
     "source": "OpenAI News",
     "title": "OpenAI Scholars 2018: Final projects",
     "title_norm": "openai scholars 2018 final projects"
+  },
+  "7d0fb4e703c7acc302d293898edd1feac9d278b5dfe8b51d4a79f418b3e45a3e": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-19T18:49:51.714797+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "US retail investors' exposure to AI stocks grows to more than a third",
+    "title_norm": "us retail investors exposure to ai stocks grows to more than a third"
   },
   "7d13c09d051d6c879b33ecf146b2add70f5445a7af48548fec400cc5cb522ef6": {
     "category": "official_labs",
@@ -63734,14 +63726,6 @@
     "source": "Hacker News AI keyword",
     "title": "Apps built with AI tools keep leaking the same way",
     "title_norm": "apps built with ai tools keep leaking the same way"
-  },
-  "7f17c47e0250f79d358d03ae63fd30de3b579f6d7b402367e80fe9c35968b4d2": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-19T18:38:06.849501+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "A linked history of the AI stack",
-    "title_norm": "a linked history of the ai stack"
   },
   "7f1bf5dc9e1fb48ed829b53ae0f6a1d66eda56247bce3ef9b101b66190103389": {
     "category": "community_signal",
@@ -65646,14 +65630,6 @@
     "source": "Hacker News AI keyword",
     "title": "Compounding Pays: Why Your Personal AI Operating System Is Worth the Effort",
     "title_norm": "compounding pays why your personal ai operating system is worth the effort"
-  },
-  "8319ee5cb7b80e328007344cc66b0db0ef934a20fd83cebaf4b0b46537b38462": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-19T18:38:06.849485+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "RDMA over USB4 on Windows: run larger local AI models across PCs",
-    "title_norm": "rdma over usb4 on windows run larger local ai models across pcs"
   },
   "831bfd1e24bffca0190c02849e7fa37a9d5cb875d9d75112f2a03702e06ab3de": {
     "category": "community_signal",
@@ -80007,6 +79983,14 @@
     "title": "\ud83e\ude86 Introduction to Matryoshka Embedding Models",
     "title_norm": "introduction to matryoshka embedding models"
   },
+  "9fdf36c65be006b4cef4e6dea85a8d3285ac62313333cfd8c9a847450049a843": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-19T18:49:51.714781+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Capitalism and Inefficient Consumption",
+    "title_norm": "capitalism and inefficient consumption"
+  },
   "9fe114407a53f7e29146ed95bfb0540963dcbc59cdc0392297369465459555ac": {
     "category": "community_signal",
     "posted": false,
@@ -90902,14 +90886,6 @@
     "title": "How to Train a Frontier LLM-based ASR Model",
     "title_norm": "how to train a frontier llmbased asr model"
   },
-  "b6aec7f3d5cf276ee093f8a343412d02af5d60b462238f0a69ac9d9851155c96": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-19T18:49:43.616285+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "No Bailout for the AI Bubble, Anthropic IPO Protesters Say",
-    "title_norm": "no bailout for the ai bubble anthropic ipo protesters say"
-  },
   "b6b1d52da1dced3620a0cc09ec39500a36ffa44c88f190034672a9b0e2f55ba8": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
     "posted": false,
@@ -94957,14 +94933,6 @@
     "source": "arXiv cs.AI",
     "title": "Uncovering Latent Reasoning Strategies in Language Models",
     "title_norm": "uncovering latent reasoning strategies in language models"
-  },
-  "be393d70e7cc1971e8fb9b73a8c7a92277d217852c9b18a867e5cb84bc6c184e": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-19T18:38:06.849463+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Ask AI the same question twice and 64% of answers name different brands",
-    "title_norm": "ask ai the same question twice and 64 of answers name different brands"
   },
   "be3a2c683224cdc361ad0328d1f23efe10c9ccf766d8fec37e5e496cf5eb4406": {
     "category": "community_signal",
@@ -116893,6 +116861,14 @@
     "source": "arXiv cs.AI",
     "title": "Supervaluationism about vagueness and indeterminacy: A judgment-aggregation perspective",
     "title_norm": "supervaluationism about vagueness and indeterminacy a judgmentaggregation perspective"
+  },
+  "eba7cb6e050fbb70a136243261175bb89d7ca36572245999a0281999bf5ca680": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-19T18:49:51.714759+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+    "title_norm": "socal cop tracked wife with flock cameras for 2 years prosecutors say"
   },
   "eba7d410b42b7187e5324407bfef506d7ea55da498768a60561d5cf49f141335": {
     "category": "research",
