@@ -6247,6 +6247,14 @@
     "title": "Nvidia's New AI Draws Pictures Word by Word. Is Diffusion Finished?[video-essay]",
     "title_norm": "nvidias new ai draws pictures word by word is diffusion finishedvideoessay"
   },
+  "0bc782ff77d403470a4da99832d5268c9e89f787d8b08b71b1fb7aca8428f3e3": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-19T18:22:05.026713+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Brilliant Computer Chip Din\u00e9 Weaving",
+    "title_norm": "brilliant computer chip din\u00e9 weaving"
+  },
   "0bc835283dd7bf6f8203800e936f1ec6be6e1b4068f403b4861aeb8f867cf3af": {
     "category": "community_signal",
     "posted": false,
@@ -19790,14 +19798,6 @@
     "source": "Hugging Face Blog",
     "title": "Large-scale Near-deduplication Behind BigCode",
     "title_norm": "largescale neardeduplication behind bigcode"
-  },
-  "26d1f987e5ebf21fcee7885b722921040bf0796fc517bf522eb32dde616b61e9": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-19T18:14:59.072509+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Every AI word of 2026, month by month",
-    "title_norm": "every ai word of 2026 month by month"
   },
   "26d6e7901d7dac3a2853e44cba7691e9f3116da3246301e3c10921e9f4999565": {
     "category": "research",
@@ -48447,14 +48447,6 @@
     "title": "Overview of natively supported quantization schemes in \ud83e\udd17 Transformers",
     "title_norm": "overview of natively supported quantization schemes in transformers"
   },
-  "5fe21d2b4ecab0b0d155093a6e6ab840418403ca7f39e16ef22c0a3ac253e717": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-19T18:14:59.072401+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Claude Fable 5.2 solves two open problems in the physics of black holes",
-    "title_norm": "claude fable 52 solves two open problems in the physics of black holes"
-  },
   "5fe2854ee56e2e77302f53a8535ce1deef4fd3d4d0d0eaabfb8546a6402910fd": {
     "category": "community_signal",
     "posted": false,
@@ -49670,14 +49662,6 @@
     "source": "Hacker News AI keyword",
     "title": "Gen Z's AI Adoption Steady, but Skepticism Climbs",
     "title_norm": "gen zs ai adoption steady but skepticism climbs"
-  },
-  "62649bf472ca2edcd431df91edd848dd143716c5259df0cc0a76e6da3d518355": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-19T18:14:59.072281+00:00",
-    "source": "TechCrunch AI",
-    "title": "Google gives Gemini the ability to use your Mac for you",
-    "title_norm": "google gives gemini the ability to use your mac for you"
   },
   "626ef56dc14965450cee361410233f23d1dba54cd9a3838081f31d7e530eaf0e": {
     "category": "official_labs",
@@ -52838,6 +52822,14 @@
     "source": "arXiv cs.AI",
     "title": "RHyVE: Competence-Aware Verification and Phase-Aware Deployment for LLM-Generated Reward Hypotheses",
     "title_norm": "rhyve competenceaware verification and phaseaware deployment for llmgenerated reward hypotheses"
+  },
+  "6891cf2ea62c7342ae69c3ebf02ce4f1e53b95e56bda2dcda6f162ad5252e9fd": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-19T18:22:05.026772+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Aura v0.3.0 \u2013 Deterministic, zero-network guard for AI agents (NPM)",
+    "title_norm": "show hn aura v030 deterministic zeronetwork guard for ai agents npm"
   },
   "6894eb2de6a0e095e502f98a75a1a0aacea0d1862959dbea4bad1aaa73b2bc55": {
     "category": "community_signal",
@@ -66935,14 +66927,6 @@
     "title": "ResLorB: Residual Connections with Nonlinear Low-rank Branches",
     "title_norm": "reslorb residual connections with nonlinear lowrank branches"
   },
-  "858b07463731d9f0f2fa24084011d234f3b27c557d2efb960a915f810f9c0311": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-19T18:14:59.072459+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Hacks, AI or just overdue updates \u2013 why have there been so many outages?",
-    "title_norm": "hacks ai or just overdue updates why have there been so many outages"
-  },
   "858d29a2f4f070f0d0a37340e6b8c8b2d0851cdfb75d45c16fc8d5ae0e1ae79b": {
     "category": "community_signal",
     "posted": false,
@@ -73670,6 +73654,14 @@
     "source": "Cohere Blog (unofficial)",
     "title": "Introducing Rerank 5: precise, efficient enterprise document retrieval",
     "title_norm": "introducing rerank 5 precise efficient enterprise document retrieval"
+  },
+  "9342dbf934e428aa00c16520441f258a949ccd62bcb28471deb475c04ce3c227": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-19T18:22:05.026643+00:00",
+    "source": "OpenAI News",
+    "title": "How OpenAI\u2019s Performance Factory keeps ChatGPT fast",
+    "title_norm": "how openais performance factory keeps chatgpt fast"
   },
   "93471cc55d502924c28d3944b6ad83053e4681eb7a61b7c0dda95c35bee4311c": {
     "category": "research",
@@ -83533,14 +83525,6 @@
     "source": "arXiv cs.CL",
     "title": "Structured Prompt Optimization Advances Globally and Locally Interpretable Learning from Complex Text",
     "title_norm": "structured prompt optimization advances globally and locally interpretable learning from complex text"
-  },
-  "a72130f48773392b8f42017c001fc663c3b36c73e5e278801c22a38c78f5e72c": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-19T18:14:59.072488+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI Is a Net Negative",
-    "title_norm": "ai is a net negative"
   },
   "a72a8c51562b321fc95acc370e9c8e5f30f56d20dc680330cfbe69b869665c98": {
     "category": "community_signal",
@@ -108974,6 +108958,14 @@
     "title": "Beyond Behavioral Accuracy: Evaluating Individual-Level Fidelity in LLM Investor Simulation",
     "title_norm": "beyond behavioral accuracy evaluating individuallevel fidelity in llm investor simulation"
   },
+  "db1553715d9af1273246e2857c2e0300a6d0f54bf1a4672282439c9fafded4b8": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-19T18:22:05.026734+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Guess What AI's Think \u2013 Party Game",
+    "title_norm": "show hn guess what ais think party game"
+  },
   "db164f27165d3f6f2d7e9981bcc6a2fca0eeb75170f483a11d44ea5848e313ae": {
     "category": "tech_news",
     "posted": false,
@@ -110989,14 +110981,6 @@
     "source": "arXiv cs.AI",
     "title": "When Feedback Misleads the Teacher:Behavioral Credit Assignment for Recursive Self-Distillation",
     "title_norm": "when feedback misleads the teacherbehavioral credit assignment for recursive selfdistillation"
-  },
-  "df6b57a6e9d39c8f6cae1a16162d1c640b7a33d955af9c02133850c287229404": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-19T18:14:59.072530+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "OSS Minymaton (event-driven MCP message bus for AI agents, bundled SQLite)",
-    "title_norm": "oss minymaton eventdriven mcp message bus for ai agents bundled sqlite"
   },
   "df6f29d75c5f36d80524b815e0efee0b0b330d64fc4a0317bc1a8bece82450fa": {
     "category": "official_labs",
@@ -115181,6 +115165,14 @@
     "source": "arXiv cs.AI",
     "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
     "title_norm": "the metacognitive anatomy of multiturn failures in llms"
+  },
+  "e82677936a46b8554716bc0355db2c7777ac9467dae036d32b7fd259b272add7": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-19T18:22:05.026754+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "AI stress-testing AI: system simulates workflow ripple effects to catch harms",
+    "title_norm": "ai stresstesting ai system simulates workflow ripple effects to catch harms"
   },
   "e82ed0fbd4453fa4df4455757b7aa8f5238d9ef8111d86d9e2c2295b61140686": {
     "category": "research",
@@ -119422,14 +119414,6 @@
     "title": "Understanding and Exploiting Initialization Anchoring Weakness in Feedback-Based Agent Planning",
     "title_norm": "understanding and exploiting initialization anchoring weakness in feedbackbased agent planning"
   },
-  "f07e4b71bad5b8907ffbbc3324c891a1adda1febbb8b4f17f17c3bc2cac9f9b7": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-19T18:14:59.072555+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Ask HN: Which software fields or domains are least impacted by AI?",
-    "title_norm": "ask hn which software fields or domains are least impacted by ai"
-  },
   "f086061a9e86f7b55db4b9a11d12a74cc30732d8ed08295c4b00870863bf451e": {
     "category": "official_labs",
     "posted": false,
@@ -120013,14 +119997,6 @@
     "source": "Hacker News Frontpage",
     "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
     "title_norm": "nvidia legal chief distances himself from customer vetting over smuggling"
-  },
-  "f1d81a72dd6a8771c8d65b01ea7833e4df86fd86b259d75c138e9bfd6ed90be1": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-19T18:14:59.072595+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI is ditching hallucinated references \u2013 and other bad habits",
-    "title_norm": "ai is ditching hallucinated references and other bad habits"
   },
   "f1da3908b4125ade86553a3a65c7e9c5880ec54392a0961b838b4afdfc481baf": {
     "category": "community_signal",
@@ -124277,14 +124253,6 @@
     "source": "OpenAI News",
     "title": "Inside OpenAI\u2019s in-house data agent",
     "title_norm": "inside openais inhouse data agent"
-  },
-  "fa5917e879d29a8bbf4f847f31129e32a31feaed4577706db9c44c3c853ae3f2": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-19T18:14:59.072435+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Anthropic hits $2T in Nasdaq debut",
-    "title_norm": "anthropic hits 2t in nasdaq debut"
   },
   "fa5959ac8773e749e75615b028ceebf465867b440e3767f0ae552ef3b4ca66da": {
     "category": "research",
