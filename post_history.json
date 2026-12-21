@@ -671,6 +671,14 @@
     "title": "Introducing SPDL: Faster AI model training with thread-based data loading",
     "title_norm": "introducing spdl faster ai model training with threadbased data loading"
   },
+  "0160cfa9012b528e5faa95ac3127173bfb396bc0728f6ea2d81ba69a09a704c9": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-21T18:13:24.305225+00:00",
+    "source": "TechCrunch AI",
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "title_norm": "openai wants partners for gptada a powerful unreleased ai model"
+  },
   "0167ab566af9b46841ebf14831e4666b7faf81612e3f3f486921147d414afb4b": {
     "category": "research",
     "posted": false,
@@ -19215,14 +19223,6 @@
     "title": "Programming languages designed for AI agents",
     "title_norm": "programming languages designed for ai agents"
   },
-  "27e400978bfc5bb780798b6d35fcd3329058800dbb1a8e17140c9cff7c569f83": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-21T18:13:09.084113+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Verification files for the Lean proof of the Riemann Hypothesis",
-    "title_norm": "verification files for the lean proof of the riemann hypothesis"
-  },
   "27e88fcdd4c756038bd3fc0658bc7ce04d37bb4edc993f57a722adde6cf99b6b": {
     "category": "community_signal",
     "posted": false,
@@ -33871,14 +33871,6 @@
     "title": "Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers",
     "title_norm": "tasklet yc p26 is hiring product and agent infra engineers"
   },
-  "463fc0dc284ca7f40b08d3a3cd16a79cb47e57c9af2e87e323be83c399b1f812": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-21T18:13:09.084161+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI is swallowing maths. Is economics next?",
-    "title_norm": "ai is swallowing maths is economics next"
-  },
   "4643c32fed1e18f685111e173e2cfc13d958063776a7d343ce4106f61b26dd44": {
     "category": "community_signal",
     "posted": false,
@@ -34510,14 +34502,6 @@
     "source": "OpenAI News",
     "title": "Evaluating large language models trained on code",
     "title_norm": "evaluating large language models trained on code"
-  },
-  "47d25ef673cbb99377835b8c28e2c8cc8075542b99898019224750f53124b7e1": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-21T18:13:09.084217+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI just solved the 'real' Navier-Stokes problem",
-    "title_norm": "ai just solved the real navierstokes problem"
   },
   "47d8308ae202a990d278dcdee487184bcee4a37c99f8a81d83319f88062f3f55": {
     "category": "research",
@@ -47039,6 +47023,14 @@
     "title": "ChatGPT for research",
     "title_norm": "chatgpt for research"
   },
+  "62388a7a3307b320b301a3b3e9a9d918ecf76a3ae77ec12a5c4059ec781ab915": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-21T18:13:24.305282+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "ABA taken offline after a high volume of AI-powered malicious activity",
+    "title_norm": "aba taken offline after a high volume of aipowered malicious activity"
+  },
   "623b1bef73b8e57e59f17690b31f94cb1cac6bd136549b514c50d1da84e1c1aa": {
     "category": "research",
     "posted": false,
@@ -49335,6 +49327,14 @@
     "title": "Dark-Zero: Learning to Illuminate via Evolving Degradations for Zero-Shot Low-Light Enhancement",
     "title_norm": "darkzero learning to illuminate via evolving degradations for zeroshot lowlight enhancement"
   },
+  "671ac89a4e6dc577a3a3b57d3b165b3f8ed9ad2a464c8582129f46f26450585e": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-21T18:13:24.305267+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "AI Tokens Are the New Money. Who Owns the Mint?",
+    "title_norm": "ai tokens are the new money who owns the mint"
+  },
   "671c609b88d41a7ee4e8ad6eab47124b993910e3d946c27f6f58c95a222bcad6": {
     "category": "community_signal",
     "posted": false,
@@ -49486,6 +49486,14 @@
     "source": "arXiv cs.AI",
     "title": "CrypticBio: A Large Multimodal Dataset for Visually Confusing Species",
     "title_norm": "crypticbio a large multimodal dataset for visually confusing species"
+  },
+  "67626c11204e8ab4f9dea6b14845afa606a4e6a87b259e3358b0e833a76e48a5": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-21T18:13:24.305139+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "title_norm": "up to 45x faster lfm3 on laptops and phones with dflash2 drafters"
   },
   "6763bb28aaa6477726089a1005015abd3e90ec27ddb2e62ed62eddaec20831f4": {
     "category": "official_labs",
@@ -71167,6 +71175,14 @@
     "title": "OpenAI models are coming to Google Cloud",
     "title_norm": "openai models are coming to google cloud"
   },
+  "95e187746a5ac02e500753c00515fdfe1afa0dd08bec520fecbbc46251217489": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-21T18:13:24.305251+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "AI Is Making Chess Faster, Wilder and More Popular",
+    "title_norm": "ai is making chess faster wilder and more popular"
+  },
   "95e4271c87ba3afe41215c573c7da307fc0a39685253c6a3b1329af3656fbc44": {
     "category": "community_signal",
     "posted": false,
@@ -73646,14 +73662,6 @@
     "source": "arXiv cs.AI",
     "title": "VeriMA: Memory-Enhanced LLM Agents for Verilog Code Generation",
     "title_norm": "verima memoryenhanced llm agents for verilog code generation"
-  },
-  "9b2488176ce4213fdc1fbdd142a0205975bea56d11c4a584b80bb14e0e533c8a": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-21T17:49:47.564685+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Reading Financial Documents with AI",
-    "title_norm": "reading financial documents with ai"
   },
   "9b2da6d8645bcf1395a683b80b48d5790f950e148b64a359d9174d66a718a51e": {
     "category": "research",
@@ -81405,14 +81413,6 @@
     "source": "Hacker News Frontpage",
     "title": "GitHub needs collective moderation primitives",
     "title_norm": "github needs collective moderation primitives"
-  },
-  "ab9712f3dc18f96e12e43d1c0116ab45653b727570adebf762f46aeb9c8871a7": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-21T18:13:09.084292+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "David Friedberg: Restricting Open Source AI Is a Path to Tyranny",
-    "title_norm": "david friedberg restricting open source ai is a path to tyranny"
   },
   "ab9ea62ec59ebe1add5fc5fdabc1f339aaf99db0f34b323b87c6c39d0c4ca049": {
     "category": "official_labs",
@@ -89965,14 +89965,6 @@
     "source": "Hacker News AI keyword",
     "title": "Anthropic expands Claude safeguards on AI research",
     "title_norm": "anthropic expands claude safeguards on ai research"
-  },
-  "bde41d61c554a8887a63fe8ef2c2f3fe14a05d59ec3416aece66263bc082a53d": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-21T18:13:09.084245+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Ask HN: Have you changed your job due to AI?",
-    "title_norm": "ask hn have you changed your job due to ai"
   },
   "bde5fe37b0a7bd42b2c701c881dc64d8d1c1779c61e54b6e042bc791796fe2d6": {
     "category": "research",
