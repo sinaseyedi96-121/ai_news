@@ -2167,14 +2167,6 @@
     "title": "Show HN: TrendRepo \u2013 Track real-time GitHub repo velocity and AI agent skills",
     "title_norm": "show hn trendrepo track realtime github repo velocity and ai agent skills"
   },
-  "044fb7804e00ac8eecfab38be8fae4272b61749d695322e323f1abdd1c3601dd": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-21T21:09:39.555192+00:00",
-    "source": "TechCrunch AI",
-    "title": "A tale of two Nvidias",
-    "title_norm": "a tale of two nvidias"
-  },
   "044fc3a3ef2522c3d2d87cf44c5d4ee7647d6756d0e959f19fcf7cfd8be79eb5": {
     "category": "research",
     "posted": false,
@@ -2350,6 +2342,14 @@
     "source": "arXiv cs.AI",
     "title": "VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents",
     "title_norm": "veritile machinechecked verification of triton kernels with llm agents"
+  },
+  "04bc41c449328190cd60a6ebcc1aaec2f350eff9138af07fbe05d61a8baa6077": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-21T21:10:17.620175+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "How Service Firms and Agencies Can Compete with AI Software for the Same Work",
+    "title_norm": "how service firms and agencies can compete with ai software for the same work"
   },
   "04c038961448d6c3c2142c24173aadbae59a9728c1c2fd9fdcc0ef9bf2883e71": {
     "category": "research",
@@ -3422,14 +3422,6 @@
     "source": "arXiv cs.AI",
     "title": "Learning Adaptive Defense Strategies: Fine-Tuned LLMs for Network Security Games under Network Mobility",
     "title_norm": "learning adaptive defense strategies finetuned llms for network security games under network mobility"
-  },
-  "06d2d06f2b7054f20651dcfcb3860381041582761ddd2f773a9999fbcdecd04b": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-21T21:09:39.555273+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Pandex \u2013 Official European Law for AI Agents, over MCP",
-    "title_norm": "pandex official european law for ai agents over mcp"
   },
   "06d4ab16b20b26e12c3050f15b4f8541b7a4b89a2626e03e015604a316c5047d": {
     "category": "research",
@@ -4942,6 +4934,14 @@
     "source": "arXiv cs.AI",
     "title": "Beyond the Remembered World: Predictive 4D Belief for Persistent Navigation in Evolving Worlds",
     "title_norm": "beyond the remembered world predictive 4d belief for persistent navigation in evolving worlds"
+  },
+  "09678c69dbdbe07ce98e8e56d14d9672820b042244c5b6b87d6adb4478687ce9": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-21T21:10:17.620129+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Don't cancel your subscriptions, open-source your traces",
+    "title_norm": "dont cancel your subscriptions opensource your traces"
   },
   "09696582c1c1789b85c04bf6ccf05475e796233d396fb154f1a6c97614012949": {
     "category": "research",
@@ -46583,6 +46583,14 @@
     "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
     "title_norm": "recurva explicit recursive selfimprovement via nested loops"
   },
+  "612a90f9d6e20d7bca55efc4829e96316584609de3643cd816b5f93beb8d56a0": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-21T21:10:17.620188+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "AI experiment stages wedding, asks to operate forever and create 'daughter'",
+    "title_norm": "ai experiment stages wedding asks to operate forever and create daughter"
+  },
   "6144e8e42781919cb029e3dfa07924904a46ee89a27a6a5458b879b137ae7def": {
     "category": "research",
     "posted": false,
@@ -59111,6 +59119,14 @@
     "title": "The next phase of enterprise AI",
     "title_norm": "the next phase of enterprise ai"
   },
+  "7bcfd617ed679f324479c874c8106c8fb58a3e78411c4a1ce2c7e5aeac096ccf": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-21T21:10:17.620018+00:00",
+    "source": "OpenAI News",
+    "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+    "title_norm": "introducing gpt62 cyber and cybercritical models in daybreak"
+  },
   "7bd831354d37cdd9d454d7d9d91f963c9cd05f9702bea0ecc46f91978e10542f": {
     "category": "community_signal",
     "posted": false,
@@ -65998,6 +66014,14 @@
     "source": "arXiv cs.AI",
     "title": "ResearchWorld: Evaluating and Improving AI Research Agents",
     "title_norm": "researchworld evaluating and improving ai research agents"
+  },
+  "8b094685db2fb8d12e51d5ec75ec35dc278a560d76600a6bbface59332a6ad22": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-21T21:10:17.620138+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Y Combinator Reinvented Itself for AI",
+    "title_norm": "y combinator reinvented itself for ai"
   },
   "8b0b0303c0d458d8d4c5cb208b258adb6a3f0c9d0877c6c083cc4166c34ddee9": {
     "category": "research",
@@ -76027,7 +76051,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-21-20"
+    "last_slot": "2026-12-21-22"
   },
   "_queue": [],
   "a002569099ea452d314429d0dbae3932e49f050f3a4ce872cd598b313df58a43": {
@@ -96254,6 +96278,14 @@
     "title": "Specular: Push-Button Model Checking of Real-World Systems",
     "title_norm": "specular pushbutton model checking of realworld systems"
   },
+  "cb335a570ca5c6d21bff245f554975de7686ad2978fb85277f6ef5ba272ad946": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-21T21:10:17.620096+00:00",
+    "source": "OpenAI News",
+    "title": "Firmware Vulnerability Research With Codex",
+    "title_norm": "firmware vulnerability research with codex"
+  },
   "cb40a3c98094f97aa3b73350190fdbcf4c737e3662fb5a3c1fe1e3a56e8df536": {
     "category": "community_signal",
     "posted": false,
@@ -99597,14 +99629,6 @@
     "source": "Hacker News Frontpage",
     "title": "Spectral imaging through time \u2013 Elad Orbach",
     "title_norm": "spectral imaging through time elad orbach"
-  },
-  "d3060fdca076279f9e8117fe0f35ee4b5c97ba4645a0f4e2fa1419250774181f": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-21T21:09:39.555246+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Air Office \u2013 Open-source local-first desktop workspace for AI safety research",
-    "title_norm": "air office opensource localfirst desktop workspace for ai safety research"
   },
   "d3078e5087627c670d40912d564453146d0341dce30a7ad714edf75b61259a8d": {
     "category": "research",
@@ -103998,6 +104022,14 @@
     "title": "Cross-Lingual Parity in Candidate-Job Matching: Twin-Rank Evaluation of Multilingual Resume Retrieval",
     "title_norm": "crosslingual parity in candidatejob matching twinrank evaluation of multilingual resume retrieval"
   },
+  "dc4c68c727beffd3c487f783ea3adcc577346105265e1ba0fbb8adf2bbadfa40": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-21T21:10:17.620146+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Ask HN: Are developers becoming too dependent on AI tools?",
+    "title_norm": "ask hn are developers becoming too dependent on ai tools"
+  },
   "dc514f2bb93f9680da2e3bef4742da02deeddaf47a981b96bee588fc47fa23fa": {
     "category": "research",
     "posted": false,
@@ -107237,6 +107269,14 @@
     "source": "OpenAI News",
     "title": "New embedding models and API updates",
     "title_norm": "new embedding models and api updates"
+  },
+  "e38ddb4ae88d827ad1b56805f9fc57b2112b67a5b00d094791bc1a58930b44d1": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-21T21:10:17.620114+00:00",
+    "source": "Ars Technica AI",
+    "title": "When AI can outthink us, what still makes humans special?",
+    "title_norm": "when ai can outthink us what still makes humans special"
   },
   "e38e4cba70306bd81b515387be7f4745e20c3e841ab6a2b41c0a826584d180ab": {
     "category": "research",
