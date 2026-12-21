@@ -2543,14 +2543,6 @@
     "title": "DiffScore: Text Evaluation Beyond Autoregressive Likelihood",
     "title_norm": "diffscore text evaluation beyond autoregressive likelihood"
   },
-  "051a1cb0282e74c2250b46464ab4406f5b165cf2a7488d4640e4957d0b34a669": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-21T17:20:44.363410+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "NPR on AI Safety Factions",
-    "title_norm": "npr on ai safety factions"
-  },
   "051f79b25ca02d978b286766d9fb594eb6965084b55899eb9dcb0f223d74e720": {
     "category": "research",
     "posted": false,
@@ -13734,6 +13726,14 @@
     "source": "OpenAI News",
     "title": "Introducing GPT-4.1 in the API",
     "title_norm": "introducing gpt41 in the api"
+  },
+  "1cc3ecd2cb792538bba288a2738db24290b991a396cf22dd855e00ce91d0ce8e": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-21T17:36:46.214777+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Building a High Scalable AI/ML, MLOps Platform to Process 1,5B TPM",
+    "title_norm": "building a high scalable aiml mlops platform to process 15b tpm"
   },
   "1cc9a735521b676e86eac67f4b6340bf4908c0abb1caa92c29015b042e946a2d": {
     "category": "community_signal",
@@ -25542,14 +25542,6 @@
     "source": "arXiv cs.AI",
     "title": "View-aware Semi-supervised Multi-task Learning Framework for Fetal Cardiac Ultrasound",
     "title_norm": "viewaware semisupervised multitask learning framework for fetal cardiac ultrasound"
-  },
-  "34d598638c33dd8cf78af4cd2bb1f612270452176275510fe6a8ef64b8584d6e": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-21T17:36:29.611997+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "PostgreSQL Extensions in Go",
-    "title_norm": "postgresql extensions in go"
   },
   "34d78083054e695b38cb831f46230e32f6d5b8304c78d08a3c831ca117227963": {
     "category": "community_signal",
@@ -37663,14 +37655,6 @@
     "title": "The \u2018Dune\u2019 Universe Hates AI Weapons. We All Should",
     "title_norm": "the dune universe hates ai weapons we all should"
   },
-  "4eba61f5e7ebde402fd8ff265e06d5db07ddf45f32faa8fa347dca6aad82e269": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-21T17:20:44.363324+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Antseed is a peer-to-peer network for AI services",
-    "title_norm": "antseed is a peertopeer network for ai services"
-  },
   "4ebc9184a9cba8e54858f017c94a8c9132dd08a6e96d2d8b8dcb5771271df68c": {
     "category": "community_signal",
     "posted": false,
@@ -43839,6 +43823,14 @@
     "title": "How engineers at Nextdoor use Codex to build without limits",
     "title_norm": "how engineers at nextdoor use codex to build without limits"
   },
+  "5b83d0ae708ba0bdaf0a0c91d51aabe477fbef7a26d582c3354c9474b01b59ae": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-21T17:36:46.214836+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "AI Just Split Memory from Thinking. That's Why Anthropic Hit the Brakes",
+    "title_norm": "ai just split memory from thinking thats why anthropic hit the brakes"
+  },
   "5b89a2db7f60ae9099b72ca73768977f61c082125cbaf94b72c9c9bced5f17aa": {
     "category": "official_labs",
     "posted": false,
@@ -44518,6 +44510,14 @@
     "source": "arXiv cs.AI",
     "title": "MultiChartNet: Task-Aware Data Generation for Multi-Panel Chart Understanding",
     "title_norm": "multichartnet taskaware data generation for multipanel chart understanding"
+  },
+  "5cc96a65f76fa24294d003f5053604651108ba9d1ba1953393aa4ac6b7482432": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-21T17:36:46.214721+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Pi Roam",
+    "title_norm": "pi roam"
   },
   "5cc9a0c1035a6b89b55615ee1d7bb77dcb1a4c38fde9f818ff5387f4b60f7cf2": {
     "category": "research",
@@ -69990,6 +69990,14 @@
     "source": "arXiv cs.AI",
     "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
     "title_norm": "edgeexpert vla efficient multiview integration for visionlanguageaction models"
+  },
+  "93b612d4b3e78ad5e45b8e17fc8b5fbdde9dff4927833d638a3ce923dde035c6": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-21T17:36:46.214819+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Five Human Limits AI Could Break in 2027",
+    "title_norm": "five human limits ai could break in 2027"
   },
   "93b83a4453409f10a8f2807e96aa271e29c0300f4133ef665821e62438f6d010": {
     "category": "community_signal",
@@ -103934,14 +103942,6 @@
     "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
     "title_norm": "anchoropt structured runtime optimization in agent harnesses"
   },
-  "dc9ea25e9bbf0a05dd1d1f5a03e121db1337ff0a6aefedf21411968c113d86d7": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-21T17:20:44.363432+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "The Productivity Puzzle: What AI Is Changing in the Workplace",
-    "title_norm": "the productivity puzzle what ai is changing in the workplace"
-  },
   "dc9f384d01243eb3cbe3199e883b573939f91e893e557ae2736a6549ab64db91": {
     "category": "community_signal",
     "posted": false,
@@ -115478,14 +115478,6 @@
     "title": "Benchmarks' Last Exam",
     "title_norm": "benchmarks last exam"
   },
-  "f52216bdae320c5247f473be5abc7c369f06a052ffd4102b2fa18fd70bdf58af": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-21T17:36:29.611927+00:00",
-    "source": "TechCrunch AI",
-    "title": "Here are the top AI agents that can live in your text messages",
-    "title_norm": "here are the top ai agents that can live in your text messages"
-  },
   "f52fa4597b6a81ce57e414a17c0a64713e88ffffbfbd4721aacb099c0179004e": {
     "category": "research",
     "posted": false,
@@ -116989,14 +116981,6 @@
     "source": "arXiv cs.AI",
     "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
     "title_norm": "a proactive longitudinal clinical agent for icu monitoring"
-  },
-  "f8755aa98b9eddc8d9affab5af7208b963818d9c3fb8bf9d543e7d63d9889cf4": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-21T17:36:29.612020+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Actors Licensing AI Likenesses: A New Frontier for Hollywood Labor",
-    "title_norm": "actors licensing ai likenesses a new frontier for hollywood labor"
   },
   "f87567f9e04323975dfe16b05b941a95f575634e40038edfdd197dd3ad450396": {
     "category": "tech_news",
