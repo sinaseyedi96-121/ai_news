@@ -2927,6 +2927,14 @@
     "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
     "title_norm": "us cybersecurity firm kryptos logic provided code which powered predator spyware"
   },
+  "05e405a0363fe1b0d414ebf8970beb575c9ff7e92279b1ae74cb488e6f4d7fa7": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-21T16:36:38.750308+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "In debate over how to regulate AI, Anthropic hires lobbyists in states across US",
+    "title_norm": "in debate over how to regulate ai anthropic hires lobbyists in states across us"
+  },
   "05e828640474487ccc70fcd3ab74d34601c269e92135143c0219b8d7b7bdec9c": {
     "category": "community_signal",
     "posted": false,
@@ -29319,14 +29327,6 @@
     "title": "BEAVER: An Efficient Deterministic LLM Verifier",
     "title_norm": "beaver an efficient deterministic llm verifier"
   },
-  "3c9a7c1707903ce85ff94797bb7be4d31f4d6fb4e200668d99e031dca34e2f59": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-21T16:36:02.626490+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Large AI companies 'desperate for compute' are crowding out Canadian startups",
-    "title_norm": "large ai companies desperate for compute are crowding out canadian startups"
-  },
   "3c9da23c9928eeeb641f9af31911333b182bd70b93b70c5bc195ecd41377714b": {
     "category": "community_signal",
     "posted": false,
@@ -47815,6 +47815,14 @@
     "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
     "title_norm": "sprites yc w22 is hiring an ai harness engineer in san francisco"
   },
+  "6400feb681472530a689e8c59132cfe6d13f5863532ecd60e409a4825c59746b": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-21T16:36:38.750170+00:00",
+    "source": "OpenAI News",
+    "title": "What FDE means at OpenAI",
+    "title_norm": "what fde means at openai"
+  },
   "64025901dc991a1b3005520d3c3fb788b65779f7d0584fd71fb2048849654595": {
     "category": "official_labs",
     "posted": false,
@@ -50111,6 +50119,14 @@
     "title": "Avalon-M1: Reinforcement Learning from Collective Rewards",
     "title_norm": "avalonm1 reinforcement learning from collective rewards"
   },
+  "689d78c6e007ab8e2c4f1996bb4d798c0801548871029acd469c087e5a6afc90": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-21T16:36:38.750279+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Transformers now runs llama.cpp quants",
+    "title_norm": "transformers now runs llamacpp quants"
+  },
   "68a6c4a081fcc844a997b28748b820c533f6783b4a67e2825219dcba88c85b5d": {
     "category": "research",
     "posted": false,
@@ -51302,6 +51318,14 @@
     "source": "Hacker News AI keyword",
     "title": "Reducing Your Website's Carbon Footprint with AI",
     "title_norm": "reducing your websites carbon footprint with ai"
+  },
+  "6b3083011aeb49b1cc1d670c7a6b978a0e574dd3aa04f209e3cfec07c825f88d": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-21T16:36:38.750293+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Jun Kim, oMLX creator and maintainer, joins Hugging Face to support the MLX community",
+    "title_norm": "jun kim omlx creator and maintainer joins hugging face to support the mlx community"
   },
   "6b37e1b25a8d17b590bbb3b9cdf782b267e59a73f5138649ae6c12bd18349077": {
     "category": "community_signal",
@@ -67967,6 +67991,14 @@
     "title": "Learning from Failed Branches for Conflict-Driven Test-Time Reasoning",
     "title_norm": "learning from failed branches for conflictdriven testtime reasoning"
   },
+  "8f93170faf71fda6558b8b2fe173c510270a35c328858f29fd60d0b5eecac8cd": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-21T16:36:38.750260+00:00",
+    "source": "Google DeepMind Blog",
+    "title": "Beyond tree cover: mapping the world\u2019s forest types",
+    "title_norm": "beyond tree cover mapping the worlds forest types"
+  },
   "8f97d16d22b7ce489d151ce0d4d4299ebd2c0340a2872a0ae4ef665d2b1ab669": {
     "category": "community_signal",
     "posted": false,
@@ -68030,6 +68062,14 @@
     "source": "Hacker News AI keyword",
     "title": "The Night I Admitted Our AI Dev Team Wasn't Working",
     "title_norm": "the night i admitted our ai dev team wasnt working"
+  },
+  "8fe4474fdbb9c4c46a22f878515427114b676069cfc965f6786182578d7743d9": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-21T16:36:38.750237+00:00",
+    "source": "OpenAI News",
+    "title": "Higgsfield AI ships new video features in a day with GPT-6 Astra",
+    "title_norm": "higgsfield ai ships new video features in a day with gpt6 astra"
   },
   "8fe571ad384ef01f083e9297e100f504bc6f60f20d6f8feb1613ccdb17aaa5a1": {
     "category": "official_labs",
@@ -76821,6 +76861,14 @@
     "source": "arXiv cs.AI",
     "title": "Value Locality in Specialized Vision Transformers",
     "title_norm": "value locality in specialized vision transformers"
+  },
+  "a225d148e7f867c2843781ec05f58bb4e3632701b116519d31ffbb5218547b22": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-21T16:36:38.750322+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Percival \u2013 a local security scanner for AI-written web apps",
+    "title_norm": "show hn percival a local security scanner for aiwritten web apps"
   },
   "a228bfcd00744e7b52dc37233d2c7239f2508c55fdf9a51373f9f2e2b17c799b": {
     "category": "community_signal",
@@ -101805,14 +101853,6 @@
     "source": "arXiv cs.AI",
     "title": "Real-to-Sim-to-Real Apple Picking: Targeted Domain Randomization via System Identification",
     "title_norm": "realtosimtoreal apple picking targeted domain randomization via system identification"
-  },
-  "d8640923d243059235d8b3ddc0affc4e52748026f92e24b5f03000b32f0bffd3": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-21T16:36:02.626425+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Show HN: Zero C#, Power of C# without any GC",
-    "title_norm": "show hn zero c power of c without any gc"
   },
   "d8646adda889b7ba94dc1d40af48fae7bb4da907982f3237e9da4dbff2ee6378": {
     "category": "research",
