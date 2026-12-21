@@ -5103,14 +5103,6 @@
     "title": "AI attacks government unemployment sites and disrupts opertaions",
     "title_norm": "ai attacks government unemployment sites and disrupts opertaions"
   },
-  "09d0a5fb45db968bcf72ce859b2753aeed09171a704a4fe341076c492f52792f": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-21T20:35:50.263243+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Getting the mind to steer the body to steer you",
-    "title_norm": "getting the mind to steer the body to steer you"
-  },
   "09d1d26fa19dd694ec40f7bb3bc136d48191abcd2b19156a45d7567a4b7fa32e": {
     "category": "official_labs",
     "posted": false,
@@ -27799,6 +27791,14 @@
     "title": "When Do Attribution Graphs Recover Model Interactions? A Held-Out Audit for Feature Modules",
     "title_norm": "when do attribution graphs recover model interactions a heldout audit for feature modules"
   },
+  "39535e3a3c15f5b1559c88b6362e406da70618da71d1632e07597cec75c6f4d5": {
+    "category": "unofficial_lab_mirrors_VERIFY_FIRST",
+    "posted": false,
+    "seen_at": "2026-12-21T20:36:20.554924+00:00",
+    "source": "Cohere Blog (unofficial)",
+    "title": "Introducing Confidential Computing on Cohere Model Vault",
+    "title_norm": "introducing confidential computing on cohere model vault"
+  },
   "3957bbf31cefde914dc2da7deb87875980eb60eacef775ca8a09817d540a0964": {
     "category": "research",
     "posted": false,
@@ -30295,6 +30295,14 @@
     "title": "A day in the life of a wealth manager, with and without AI",
     "title_norm": "a day in the life of a wealth manager with and without ai"
   },
+  "3e92569dcf125d989e635d853d8b448efaded690d1d396069f110bd5a0217b3b": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-21T20:36:20.555059+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Signal2slop: Trending AI News",
+    "title_norm": "signal2slop trending ai news"
+  },
   "3e92e3e5d482d3022b110eabbead300b2e8bd1c5d7d6ed12bd49fec54520d18f": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
     "posted": false,
@@ -30990,6 +30998,14 @@
     "source": "OpenAI News",
     "title": "Reconstructing molecular structures with AI",
     "title_norm": "reconstructing molecular structures with ai"
+  },
+  "400b2fc5afa9f723ea37fbbd5ac773b3cba779ba71487d2bb7f0f7c656cc496a": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-21T20:36:20.555027+00:00",
+    "source": "Ars Technica AI",
+    "title": "Robots build solar farms as US solar power growth faces labor shortage",
+    "title_norm": "robots build solar farms as us solar power growth faces labor shortage"
   },
   "400c8653c5003f6b1cdadcaab1332ff4fdb0e19ccf8a04ce74b6f321c3d8454a": {
     "category": "community_signal",
@@ -35198,6 +35214,14 @@
     "source": "arXiv cs.CL",
     "title": "Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers",
     "title_norm": "temporal accuracy changes and prompt sensitivity in zeroshot llm classifiers"
+  },
+  "49857bbbb2f8af4d05865cdcc952a457647c1a69bfbf2811e642c9f583ca523d": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-21T20:36:20.554891+00:00",
+    "source": "OpenAI News",
+    "title": "How Codex became a collaborator for OpenAI\u2019s creative team",
+    "title_norm": "how codex became a collaborator for openais creative team"
   },
   "498a25d512fd45f1a55c67ac4ab9681f09a53129cb0ff65d81299f950d88e297": {
     "category": "research",
@@ -65119,6 +65143,14 @@
     "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
     "title_norm": "ask hn apple suspended my dev account 69 days ago and no human will respond"
   },
+  "891b7e0bbf66f86d27b770f3dc53e0fbecfc246eeadf29503262f6d9c70adad7": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-21T20:36:20.554746+00:00",
+    "source": "OpenAI News",
+    "title": "Build more responsive apps with the Decisions API",
+    "title_norm": "build more responsive apps with the decisions api"
+  },
   "891c4fe7c9428650acf0d5c1fa611ecb8d985520936ac3ba018a807e9d391ecd": {
     "category": "research",
     "posted": false,
@@ -90790,6 +90822,14 @@
     "title": "PsyAgent: Constructing Human-like Agents Based on Psychological Modeling and Contextual Interaction",
     "title_norm": "psyagent constructing humanlike agents based on psychological modeling and contextual interaction"
   },
+  "bf70d809f9542eeef4af8727140322b50521173b898dd368bf4dae652a9efd17": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-21T20:36:20.554865+00:00",
+    "source": "OpenAI News",
+    "title": "Launching Health in ChatGPT",
+    "title_norm": "launching health in chatgpt"
+  },
   "bf74a4a7357570caefecaf0a0a84ec2bb266b6e5c36b18f346bc571556102cad": {
     "category": "community_signal",
     "posted": false,
@@ -112054,6 +112094,14 @@
     "title": "Converging Evidence for AI's Role in Reshaping Empirical Research Practices",
     "title_norm": "converging evidence for ais role in reshaping empirical research practices"
   },
+  "eda525050cea8fce4b13823379a8b9659ff224375e0356616ea34596cdb17cc5": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-21T20:36:20.554829+00:00",
+    "source": "OpenAI News",
+    "title": "Uber brings ChatGPT Work to all employees with OpenAI",
+    "title_norm": "uber brings chatgpt work to all employees with openai"
+  },
   "edaed740a369273314dc42e4dff2df596a0a8e49624bd56b643d0c179465ea26": {
     "category": "official_labs",
     "posted": false,
@@ -117237,6 +117285,14 @@
     "source": "arXiv cs.AI",
     "title": "Semantic Representations Across Imagery Conditions in EEG Decoding",
     "title_norm": "semantic representations across imagery conditions in eeg decoding"
+  },
+  "f8cf633b9ff6be2de889dc10509cdb3ba0b09578a7801c1ea1226313014360d7": {
+    "category": "unofficial_lab_mirrors_VERIFY_FIRST",
+    "posted": false,
+    "seen_at": "2026-12-21T20:36:20.554951+00:00",
+    "source": "Cohere Blog (unofficial)",
+    "title": "Inside Cohere Model Vault: Building a verifiable confidential AI inference",
+    "title_norm": "inside cohere model vault building a verifiable confidential ai inference"
   },
   "f8cfcd15498e6bb59ced6302f27938cc77f01448b767ebb34efc7a4149b48037": {
     "category": "research",
