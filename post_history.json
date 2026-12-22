@@ -5047,14 +5047,6 @@
     "title": "STORM-0817: Iran-linked malware and scraping activity",
     "title_norm": "storm0817 iranlinked malware and scraping activity"
   },
-  "09a0a08b61de4cc62a9f76c387d9bb6440799af6eebd911310289d79c2d56c42": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-22T11:09:50.548304+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Confident predictions and verdicts about AI, and what happened next [video]",
-    "title_norm": "confident predictions and verdicts about ai and what happened next video"
-  },
   "09a0a965634f1ce6d17a675baf8e4b8d71371188c2aadf17c09ed99ea5e78441": {
     "category": "official_labs",
     "posted": false,
@@ -46415,6 +46407,14 @@
     "title": "The state of mathematics and AI [video]",
     "title_norm": "the state of mathematics and ai video"
   },
+  "6097368bb0ac6f3f247b2b556187206264ce994c7eaa63553986463d01eb75d7": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-22T11:10:16.155434+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Unofficial My Dacia (Renault) API \u2013 auth flow, 96 endpoint templates, CLI",
+    "title_norm": "unofficial my dacia renault api auth flow 96 endpoint templates cli"
+  },
   "609a0d85661ec877869e54012b556460014332a5632f55174a1df4f28e9635c4": {
     "category": "community_signal",
     "posted": false,
@@ -50223,6 +50223,14 @@
     "title": "STAIR: Semantic-Temporal Automaton for Interpretable Reasoning in Temporal Question Answering",
     "title_norm": "stair semantictemporal automaton for interpretable reasoning in temporal question answering"
   },
+  "687acfdbb58c5fd2d2f7fb59b8f615f59b8d557d6f27b29b73f7e9eccf747c1a": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-22T11:10:16.155465+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Astra Refuses to Write Code",
+    "title_norm": "astra refuses to write code"
+  },
   "687b574949c4511db83aa7f21f68ddfd4a4f1ddfef22bf5f911997a7ffc7de04": {
     "category": "community_signal",
     "posted": false,
@@ -51550,14 +51558,6 @@
     "source": "arXiv cs.AI",
     "title": "Decentralized Autoregressive Generation",
     "title_norm": "decentralized autoregressive generation"
-  },
-  "6b55ef71c32ff32b2089b0415fc71165f70547e575a828f7e25c6058f7629bbc": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-22T11:09:50.548239+00:00",
-    "source": "Wired AI",
-    "title": "Banks Have Had It Up to Here With Your AI Agent",
-    "title_norm": "banks have had it up to here with your ai agent"
   },
   "6b59dff17823aa26af890af8bec1062d3cc4ff72dca412a94783fc9fec53156d": {
     "category": "research",
@@ -63607,14 +63607,6 @@
     "title": "Cohere\u2019s Command R Model Series Is Now Available on OCI",
     "title_norm": "coheres command r model series is now available on oci"
   },
-  "855d31a636b15ee64b8f88c034e65f286e192d6ea0a6273efb6b6f3d9a5561c0": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-22T11:09:50.548349+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI People Are Extremely Rich",
-    "title_norm": "ai people are extremely rich"
-  },
   "855db08b75f6ecdec51e99c29ae69891f728d628f1aaf51e27e6f4497ca596cf": {
     "category": "official_labs",
     "posted": false,
@@ -70271,6 +70263,14 @@
     "title": "MultAttnAttrib: Training-Free Multimodal Attribution in Long Document Question Answering",
     "title_norm": "multattnattrib trainingfree multimodal attribution in long document question answering"
   },
+  "9396fdd34a2805d54192ba87861eba4c792946054f6cfc561b4a57035a9e3354": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-22T11:10:16.155400+00:00",
+    "source": "Wired AI",
+    "title": "Audiences Don\u2019t Want AI. Hollywood Should Listen to Them",
+    "title_norm": "audiences dont want ai hollywood should listen to them"
+  },
   "939a906a9d0526a9531cc552446e80917c90c8c91f1662a3b13f7933de934f73": {
     "category": "community_signal",
     "posted": false,
@@ -76243,7 +76243,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-22-10"
+    "last_slot": "2026-12-22-12"
   },
   "_queue": [],
   "a002569099ea452d314429d0dbae3932e49f050f3a4ce872cd598b313df58a43": {
@@ -96781,6 +96781,14 @@
     "source": "arXiv cs.AI",
     "title": "Is Your LLM Really Mastering the Concept? A Multi-Agent Benchmark",
     "title_norm": "is your llm really mastering the concept a multiagent benchmark"
+  },
+  "cc1108cc3182595c338533458e30ce70766186958a2399ccd42eec0c7b3a87aa": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-22T11:10:16.155339+00:00",
+    "source": "The Verge AI",
+    "title": "Meta Muses can now talk to each other",
+    "title_norm": "meta muses can now talk to each other"
   },
   "cc1729875938751b41a662f6f73a168222d3c2ab4cc10cddab2e906b165b8b92": {
     "category": "community_signal",
