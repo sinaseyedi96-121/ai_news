@@ -2871,14 +2871,6 @@
     "title": "Deloitte banned from WA government work over AI-tarnished report",
     "title_norm": "deloitte banned from wa government work over aitarnished report"
   },
-  "05c5362f634c0d6d3a5264d0e7e822d05885565e7068aea7575bc39f688414c9": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-23T18:14:30.125039+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Open-source local AI shop for small businesses across Telegram, WhatsApp and web",
-    "title_norm": "opensource local ai shop for small businesses across telegram whatsapp and web"
-  },
   "05cc5248a1205be26cd96442557d685d24d8f08db765813aceaf0e0a5d7ff007": {
     "category": "community_signal",
     "posted": false,
@@ -3742,6 +3734,14 @@
     "source": "OpenAI News",
     "title": "Is insurance the answer?",
     "title_norm": "is insurance the answer"
+  },
+  "0765deb144589280c16b6c389f4ff0fb7d519b5edcb7c4cad6d5247ca7a27572": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-23T18:26:08.058586+00:00",
+    "source": "OpenAI News",
+    "title": "Airbnb widens access to GPT-6 Astra and OpenAI frontier models",
+    "title_norm": "airbnb widens access to gpt6 astra and openai frontier models"
   },
   "076a31435fcbbde25ed7fd3a694544af10c676f9a8eebb8928fe238f07565e72": {
     "category": "community_signal",
@@ -21807,6 +21807,14 @@
     "title": "Show HN: MiniVidCut \u2013 AI turns long videos into shorts, runs locally",
     "title_norm": "show hn minividcut ai turns long videos into shorts runs locally"
   },
+  "2c289ed596b8445aed65aa2a3b2d048eebb362e93d221d55cd3e25973eb25717": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-23T18:26:08.058639+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "500 Days and Counting: No Human or AI Has Collected Our $10k Security Bounty Yet",
+    "title_norm": "500 days and counting no human or ai has collected our 10k security bounty yet"
+  },
   "2c298b456a1fc6324d8dba4acd199b622474222ec9138f0e2df1fb28fe315834": {
     "category": "research",
     "posted": false,
@@ -24103,6 +24111,14 @@
     "title": "Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models",
     "title_norm": "dont shoot from one end a preplay planner for frozen jepa world models"
   },
+  "3052cba64c345a1aa457b9766a18cae04651505957860358c7e5a055aeaf86d4": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-23T18:26:08.058676+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Jobs That AI Will Take over First (Is Yours on the List?)",
+    "title_norm": "jobs that ai will take over first is yours on the list"
+  },
   "3057c1692fc87eb12e35921152d2c3d2a01aa637973bb95c5a424c853ceae46f": {
     "category": "tech_news",
     "posted": false,
@@ -25871,14 +25887,6 @@
     "title": "Semantic Gravity Wells: Why Negative Constraints Backfire",
     "title_norm": "semantic gravity wells why negative constraints backfire"
   },
-  "33f52f255c11186a195aab14596af0d65baa3da291c72fd5d75ccb7f103857b0": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-23T18:14:30.124974+00:00",
-    "source": "Wired AI",
-    "title": "Jensen Huang Is Back and So Is Nvidia\u2019s Stock",
-    "title_norm": "jensen huang is back and so is nvidias stock"
-  },
   "33f75fa8623c51b024d4cc1cc44ad641e11ebcb3c2e0ad4f134c343594e8db03": {
     "category": "official_labs",
     "posted": false,
@@ -26102,6 +26110,14 @@
     "source": "Hacker News AI keyword",
     "title": "Ask HN: Are junior developer roles disappearing because of AI?",
     "title_norm": "ask hn are junior developer roles disappearing because of ai"
+  },
+  "347b65ce144a221e189c1995b6f8e902fff172db7617e6d8030d51c8740ce826": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-23T18:26:08.058469+00:00",
+    "source": "OpenAI News",
+    "title": "Sam Altman\u2019s remarks at the United Nations Security Council",
+    "title_norm": "sam altmans remarks at the united nations security council"
   },
   "347cccd7e6347d99863e03922fbaf70947809ebd08718ccdd7cc604ab3a0e04f": {
     "category": "official_labs",
@@ -30726,6 +30742,14 @@
     "source": "Cohere Blog (unofficial)",
     "title": "Cohere acquires Reliant AI to expand sovereign enterprise AI for the global biopharma and healthcare sectors",
     "title_norm": "cohere acquires reliant ai to expand sovereign enterprise ai for the global biopharma and healthcare sectors"
+  },
+  "3d7b9aab56c8f4fe22c00cc0057db0cb0a00b0a30d0d99d476abe36917bfac64": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-23T18:26:08.058538+00:00",
+    "source": "OpenAI News",
+    "title": "Introducing MentalHealthBench",
+    "title_norm": "introducing mentalhealthbench"
   },
   "3d837a93510cc3fa8b3c7006d013f7f1f801d5ede5f04e7b672d3e2a11add6d6": {
     "category": "research",
@@ -36871,14 +36895,6 @@
     "title": "Calibrate, Don't Retrain: Decomposing the Value of Annotator Disagreement in Cyberbullying Severity Prediction",
     "title_norm": "calibrate dont retrain decomposing the value of annotator disagreement in cyberbullying severity prediction"
   },
-  "4aa489ee2a12fc5985d1fa90b74d3d2fd242e93da118374fbed03511d800f5ff": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-23T18:14:30.124878+00:00",
-    "source": "TechCrunch AI",
-    "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
-    "title_norm": "jensen huang scheduled to testify next week in senate following reinstatement as nvidia ceo"
-  },
   "4aa4cb3e885307a6bf55df598337a5ee74032788e78aa3ade8d30a00fee2cb8a": {
     "category": "research",
     "posted": false,
@@ -38526,6 +38542,14 @@
     "source": "arXiv cs.AI",
     "title": "Task Singular Vectors go Functional: Model Merging in the Data Metric",
     "title_norm": "task singular vectors go functional model merging in the data metric"
+  },
+  "4df77aa83452e4440202ec8726f41ad98395a3826d04da1c722519cfd4e2bc3f": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-23T18:26:08.058607+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Ask HN: AI \"agents\" (not chatbots) for regular office work (not coding)",
+    "title_norm": "ask hn ai agents not chatbots for regular office work not coding"
   },
   "4df8e51cae93fe19b42b14ee89199634238322a3be55ffd034661bc37e8e13dd": {
     "category": "official_labs",
@@ -46350,14 +46374,6 @@
     "source": "Hacker News Frontpage",
     "title": "9/UX: a Macintosh-inspired desktop for 9front",
     "title_norm": "9ux a macintoshinspired desktop for 9front"
-  },
-  "5d4fbf8ddc9ca1d0bc5dc31109d0e60dce01650734c3f276fd8c93ad5492fb97": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-23T18:14:30.125016+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Kagi Mail is here (Public Beta)",
-    "title_norm": "kagi mail is here public beta"
   },
   "5d6392635f45e981b5ffd75b7503b17eafd59f045ed47cc3021a906714473610": {
     "category": "community_signal",
@@ -56231,14 +56247,6 @@
     "title": "TAIL: Efficient Task-Specific Fine-Tuning Data Selection via Token-Level Attention-Guided In-Context Learning",
     "title_norm": "tail efficient taskspecific finetuning data selection via tokenlevel attentionguided incontext learning"
   },
-  "7197ea2f6bb707693d9ca4343a85de4042516b912064593c1af34fb3954a3ec1": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-23T18:14:30.125120+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: MCPfolio \u2013 see which AI prompts recommend your MCP server",
-    "title_norm": "show hn mcpfolio see which ai prompts recommend your mcp server"
-  },
   "719ea4e0bf68791853fb54fdf890a30c6fb1d826963f215f6b23a12a91ed8bda": {
     "category": "official_labs",
     "posted": false,
@@ -56534,14 +56542,6 @@
     "source": "Hacker News AI keyword",
     "title": "Best AI model for making games",
     "title_norm": "best ai model for making games"
-  },
-  "723330910400b4176158f3da50af1110054a031ef0c3e22850a88484290e836f": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-23T18:14:30.125100+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Teaching a 1998 LED Sign New Tricks, with an AI Riding Shotgun",
-    "title_norm": "teaching a 1998 led sign new tricks with an ai riding shotgun"
   },
   "723b3c1433e9af1cbb17f2d43eda329a4f2be89ca4914ed5d3c52f6fd5d4441b": {
     "category": "research",
@@ -61302,6 +61302,14 @@
     "source": "arXiv cs.CL",
     "title": "A Comparative Study of Geminate Duration in Arabic: Mandarin Speakers' Production Patterns",
     "title_norm": "a comparative study of geminate duration in arabic mandarin speakers production patterns"
+  },
+  "7c33baa1294f4b01f726b62145883c0b8520b0c30c9ec0cb2050d92427990dda": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-23T18:26:08.058658+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Saypace \u2013 Offline 45-IPA American English Audio Lab and Android AI",
+    "title_norm": "show hn saypace offline 45ipa american english audio lab and android ai"
   },
   "7c349d82698647319d0c600f24de4119445270604a58bb861dfcfacbd4af35b6": {
     "category": "research",
@@ -76423,14 +76431,6 @@
     "title": "STRIVE: Probing Reasoning Limits in Graded Plausibility Generation and Evaluation",
     "title_norm": "strive probing reasoning limits in graded plausibility generation and evaluation"
   },
-  "9b40ace3a75f580356675e9132c2d88e3cba4732deb6550591ef8505adc03e66": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-23T18:14:30.125079+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: An in-browser checker for AI agent transcripts (nothing is uploaded)",
-    "title_norm": "show hn an inbrowser checker for ai agent transcripts nothing is uploaded"
-  },
   "9b433d5c955c2516f172497c36414f046b81879afb011c7a382b0e3f69511e4b": {
     "category": "research",
     "posted": false,
@@ -89078,14 +89078,6 @@
     "title": "Show HN: SplitNest \u2013 The Windows terminal workspace built for AI coding agents",
     "title_norm": "show hn splitnest the windows terminal workspace built for ai coding agents"
   },
-  "b57890942b27b253575f60c147111a00c37cdeac4e4963b6764485e135a9007f": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-23T18:14:30.125060+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI that can teach better than Professors",
-    "title_norm": "ai that can teach better than professors"
-  },
   "b57e7db20503bf5529391672c54b885fe7a8da155a07db209e59809de137f788": {
     "category": "research",
     "posted": false,
@@ -91957,6 +91949,14 @@
     "source": "arXiv cs.AI",
     "title": "NVAlign: Direct-Gradient Optimization for Non-Verbal Control in Continuous Autoregressive Flow Matching Text-to-Speech",
     "title_norm": "nvalign directgradient optimization for nonverbal control in continuous autoregressive flow matching texttospeech"
+  },
+  "bb71e409dd7f29f762c233b6b0e3a367ed44a43dd4b05ce6408a8edddeb7b53b": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-23T18:26:08.058564+00:00",
+    "source": "OpenAI News",
+    "title": "ChatGPT Ads expands to Southeast Asia and Taiwan",
+    "title_norm": "chatgpt ads expands to southeast asia and taiwan"
   },
   "bb783546324d00f2a4b1561a150055cf1f222d80be4f8de8ac358be66e6df753": {
     "category": "research",
