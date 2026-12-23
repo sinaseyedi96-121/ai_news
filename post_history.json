@@ -22983,14 +22983,6 @@
     "title": "Draft Calibration for Speculative Decoding: Accelerating LLM Serving by Matching Draft and Target Distributions",
     "title_norm": "draft calibration for speculative decoding accelerating llm serving by matching draft and target distributions"
   },
-  "2e3b0b8d96be2cedf3581d31d961246f385c630d7cd6144c18651986688ed6b3": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-23T19:09:42.334088+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "CrowdStrike to buy Zscaler in $44B deal as AI supercharges cyberattacks",
-    "title_norm": "crowdstrike to buy zscaler in 44b deal as ai supercharges cyberattacks"
-  },
   "2e3cb685650596b8eb83a2ae4300b31321d879e984f91480ef8eb7955820f5aa": {
     "category": "community_signal",
     "posted": false,
@@ -26830,6 +26822,14 @@
     "source": "OpenAI News",
     "title": "ChatGPT Ads increases its market presence in 44 countries",
     "title_norm": "chatgpt ads increases its market presence in 44 countries"
+  },
+  "35c053ef5aa351b1b71da8027e4568d7a2824b1ad51b1eeaf266ea9088796d10": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-23T19:09:48.785481+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Tillpad \u2013 Ephemeral workspaces and hard spend caps for AI agents",
+    "title_norm": "show hn tillpad ephemeral workspaces and hard spend caps for ai agents"
   },
   "35c0543bf67bfeda0de03dd8fe7f80f08a4c23166b99c51b375545bb5b16e250": {
     "category": "research",
@@ -41359,14 +41359,6 @@
     "title": "What Does Logit Distillation Preserve in Pre-Trained Class-Incremental Learning?",
     "title_norm": "what does logit distillation preserve in pretrained classincremental learning"
   },
-  "53510b5370cd80960ab8250e123b312345841468a3b22814514e01aea5809d70": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-23T19:09:42.334046+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Dario is hyping the dangers so OSS models are illegal and *he* stays in control",
-    "title_norm": "dario is hyping the dangers so oss models are illegal and he stays in control"
-  },
   "53522c306faf3c3338a9b6e8a572035054c3ea057ab2718eb9e07aeeae8dd4c8": {
     "category": "community_signal",
     "posted": false,
@@ -50022,14 +50014,6 @@
     "source": "arXiv cs.AI",
     "title": "ATLAS: Scaffold-Free Algorithm Synthesis by LLMs via Embedding-Guided Quality-Diversity Search",
     "title_norm": "atlas scaffoldfree algorithm synthesis by llms via embeddingguided qualitydiversity search"
-  },
-  "64e294cd2e041ee0f86749a7c78e5ad2af3a2d9dfc1bc90b0355117532c7768f": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-23T19:09:42.334138+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Apple Risks Losing the AI Agent War With an Outdated Playbook",
-    "title_norm": "apple risks losing the ai agent war with an outdated playbook"
   },
   "64e5c0442d5830ff94911b1a45b25704d930f0938522f12984871fca20b70071": {
     "category": "research",
@@ -66383,14 +66367,6 @@
     "title": "BriConstrain: Geometrically Constrained Decoding for Autoregressive Brick Assembly Generation",
     "title_norm": "briconstrain geometrically constrained decoding for autoregressive brick assembly generation"
   },
-  "86e9f5c95662b124f9f362f6b08c6081891c0a64d4c961d3ffa3280de0bf8eab": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-23T18:49:52.629368+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "How should an LLM see a computer?",
-    "title_norm": "how should an llm see a computer"
-  },
   "86f653408ad593a1e17f1896f57758edbb796e14373cec5fbe8cafb0d04875c0": {
     "category": "research",
     "posted": false,
@@ -67606,14 +67582,6 @@
     "source": "arXiv cs.AI",
     "title": "Treating Reasoning as a Cost in Open-World Agentic Planning",
     "title_norm": "treating reasoning as a cost in openworld agentic planning"
-  },
-  "89859b71aef0c12ca91b3bff7ae1f3f17cd3e3617ad7f8ac54486f2ceeafae35": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-23T19:09:42.334152+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Jevons Paradox in AI: Cheaper Tokens Won't Pay for Capex",
-    "title_norm": "jevons paradox in ai cheaper tokens wont pay for capex"
   },
   "8985e63b62ec7a9d1ccf1036f02eccb9066e712cdaebbd5c3342d4162f6c23fd": {
     "category": "community_signal",
@@ -78231,14 +78199,6 @@
     "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
     "title_norm": "medlean a modest step toward reviving formal medical verification as a safety world model in the era of mllms"
   },
-  "9f183e9f9f75c876517d366d7fb45051ec4e567c991541f72de64b752f6f9794": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-23T19:09:42.334070+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
-    "title_norm": "nariq bf16level qwen3827b in a 10 gb file"
-  },
   "9f18d6664052a301d4f905dd6bcb8ce7147db517bcd62749897fa62996d8af9e": {
     "category": "research",
     "posted": false,
@@ -78715,7 +78675,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-23-18"
+    "last_slot": "2026-12-23-20"
   },
   "_queue": [],
   "a0028e1867d01d28e7c8deef307a764428f24e730131639b2ebf88b2a4addcf2": {
@@ -89702,14 +89662,6 @@
     "title": "Breaking HDCP 2.x \u2013 Part 1: Keys in the Firmware",
     "title_norm": "breaking hdcp 2x part 1 keys in the firmware"
   },
-  "b6c6d82fe5173fc48401383b3591b4984c1a9c511687813206144393e418dfce": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-23T19:09:42.334106+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Google Wants to Make a 24/7 AI TV Channel. You'll Be the Main Character",
-    "title_norm": "google wants to make a 247 ai tv channel youll be the main character"
-  },
   "b6c7b92f06d3fb11dc8baf589c28836b8453b304cb7fa1681768dacd303ca452": {
     "category": "research",
     "posted": false,
@@ -92101,14 +92053,6 @@
     "source": "arXiv cs.AI",
     "title": "Where Verdicts Form and Hazards Get Lost: Causal Tracing of Safety in Vision-Language Models",
     "title_norm": "where verdicts form and hazards get lost causal tracing of safety in visionlanguage models"
-  },
-  "bb9b68b7eb7dea1c610eb316715e6395f03c723bad0f955520666b5ad465608b": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-23T18:49:52.629398+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "RL Infrastructure at Microsoft AI",
-    "title_norm": "rl infrastructure at microsoft ai"
   },
   "bb9da84a9c3c24b4f7485954a1268b8c64ff4a5d2773b2279d73dfad913ee3df": {
     "category": "research",
@@ -107078,14 +107022,6 @@
     "title": "Pre-Crime for Agents, at the Last Second: Probing When a Recruited Agent Gives In",
     "title_norm": "precrime for agents at the last second probing when a recruited agent gives in"
   },
-  "dad1a0527b4c51843b44675114a27c3bc1ff74153de1e7cbf2a6cce20d3174e2": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-23T19:09:42.334123+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Observability platforms shifting towards context layers for AI agents",
-    "title_norm": "observability platforms shifting towards context layers for ai agents"
-  },
   "dad32c1c7c72de43375c18b0a0e9562540cbb3fe3fcd3280cc4cd299b9a38d74": {
     "category": "research",
     "posted": false,
@@ -112973,6 +112909,14 @@
     "source": "Hacker News Frontpage",
     "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
     "title_norm": "daemonlessio over 160 native freebsd oci containers"
+  },
+  "e6b031edacd42ec55fc4dd370c8d9e70ab0f9fc5382755a0c6e81ce76ebd4211": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-23T19:09:48.785410+00:00",
+    "source": "TechCrunch AI",
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "title_norm": "inside anthropic ai agents run the show and humans try to catch up"
   },
   "e6b31fe8b000c0a827db420ae39b7d0362ac0e29f3b0ee7e219419eb092f01a2": {
     "category": "research",
@@ -121565,14 +121509,6 @@
     "source": "Ars Technica AI",
     "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
     "title_norm": "gemini notebook upgrade promises 93 fewer hallucinations"
-  },
-  "f878ab62338f7472bd88c6d51c312757da47a83fc72bb9b2abd3fadb58b9f8b5": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-23T19:09:42.333973+00:00",
-    "source": "The Verge AI",
-    "title": "Nothing\u2019s upcoming Ear Note is a pair of earbuds with AI transcription",
-    "title_norm": "nothings upcoming ear note is a pair of earbuds with ai transcription"
   },
   "f887cdbe43f6324df2200e83ec7ecfdc4c1b3dce950e8a13af8f8020cb71d5b8": {
     "category": "research",
