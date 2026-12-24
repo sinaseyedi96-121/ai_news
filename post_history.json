@@ -24743,6 +24743,14 @@
     "title": "Show HN: Kram Relay \u2013 open-source AI agent harness in the browser tab",
     "title_norm": "show hn kram relay opensource ai agent harness in the browser tab"
   },
+  "309d0f0b491a4352731f09449ef8b941501cfbb98ccbd3bb36554adb442832e8": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-24T21:49:45.305260+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "US ambassador to Belgium threatens country",
+    "title_norm": "us ambassador to belgium threatens country"
+  },
   "30a036aad4e00f82b591a38e3939760221fb8e04a1bc9f08c63cf9642dfb0bab": {
     "category": "research",
     "posted": false,
@@ -48071,14 +48079,6 @@
     "title": "MergeHEIR: Mitigating Multimodal Hallucinations as the Tax of Model Merging",
     "title_norm": "mergeheir mitigating multimodal hallucinations as the tax of model merging"
   },
-  "5edc970ed59b587c1ee8c05d8489580ad3458325bacb4c7ffdab0abba660d73e": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-24T21:37:04.644636+00:00",
-    "source": "TechCrunch AI",
-    "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-    "title_norm": "walmart teams up with meta to bring black friday deals to ai agent muse"
-  },
   "5eddb14e7cb42a7315aeb15d74423579f21cfacab8e83d463fddd6d55d6e4ac9": {
     "category": "research",
     "posted": false,
@@ -59967,6 +59967,14 @@
     "title": "Constraining Autoregressive Language Models to Attested Token Transitions with a Corpus-Built Graph",
     "title_norm": "constraining autoregressive language models to attested token transitions with a corpusbuilt graph"
   },
+  "76c95cd852987031f9d74cac0c4196a0b720408dd9b0815aa14b07f6ec6f1b45": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-24T21:49:45.305201+00:00",
+    "source": "OpenAI News",
+    "title": "How loveholidays is making everyone a builder with Codex",
+    "title_norm": "how loveholidays is making everyone a builder with codex"
+  },
   "76cb8a6d545b0cd1fc0020af265aaeb1880534f690834b2ca541be86d7f3deec": {
     "category": "community_signal",
     "posted": false,
@@ -60294,6 +60302,14 @@
     "source": "arXiv cs.AI",
     "title": "LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation",
     "title_norm": "lifearcbench benchmarking personal agents on longhorizon everyday life delegation"
+  },
+  "77930173caafc18ae57eda17e2030da3083637d334f49e5cd5e40b6eb0e47a2b": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-24T21:49:45.305224+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Tell HN: Merry Christmas",
+    "title_norm": "tell hn merry christmas"
   },
   "7793c4ff8cb84e3bbc2cd4fb32b215df3f94d3392cfe4327e83784bad55d005c": {
     "category": "research",
@@ -67519,14 +67535,6 @@
     "title": "SteerTrace: Tracing How Target Attacks Steer World Action Models",
     "title_norm": "steertrace tracing how target attacks steer world action models"
   },
-  "86266e890e18a6d47c920ed128cf0539ded2b2699749520f974ca9e57e18dde4": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-24T21:37:04.644559+00:00",
-    "source": "TechCrunch AI",
-    "title": "Even the best AI agents struggle with everyday life",
-    "title_norm": "even the best ai agents struggle with everyday life"
-  },
   "862d0ca14d5924badf1e6382c83eda3ed7d198a33d60760227618d2b6ace5ce9": {
     "category": "research",
     "posted": false,
@@ -71326,14 +71334,6 @@
     "source": "Hacker News AI keyword",
     "title": "Vulnerabilities That Enabled a GVisor Escape: Defense in Depth in the AI Era",
     "title_norm": "vulnerabilities that enabled a gvisor escape defense in depth in the ai era"
-  },
-  "8e15aa4cc2227a5664b23ce996679b785c88fbe360f5747a8a9997d04536613b": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-24T21:37:04.644678+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Ask HN: Least cringe AI for natural language?",
-    "title_norm": "ask hn least cringe ai for natural language"
   },
   "8e1df32a548616f2d77f86684797891a6f83c2a19cd7f02200108c67f537e3f0": {
     "category": "research",
@@ -86701,6 +86701,14 @@
     "source": "Hacker News AI keyword",
     "title": "AI progress through programming contests: Astra 6.3 > Astra 6.2 >> anything else",
     "title_norm": "ai progress through programming contests astra 63 astra 62 anything else"
+  },
+  "ac2f786b30f6d45772c42167559dc1dfd027b2c713b30efaaeedeee5585de3fa": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-24T21:49:45.305129+00:00",
+    "source": "OpenAI News",
+    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "title_norm": "gpt6 models demonstrate intrinsic proteindesign capabilities"
   },
   "ac360e0aac1fd0f3439014580e9bdafab4d7a8a3a6c8607c7010c76f64034271": {
     "category": "research",
@@ -105501,14 +105509,6 @@
     "source": "arXiv cs.CL",
     "title": "Who Killed the Refinement Model? Revisiting the Transformer-based Architecture for Sequence Labeling",
     "title_norm": "who killed the refinement model revisiting the transformerbased architecture for sequence labeling"
-  },
-  "d2aaec51df802be86c5ddda1bf43443dea6fde55dcd1806cff26631ed189c05c": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-24T21:37:04.644662+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "The Problem Isn't AI. It's Lazy Creators",
-    "title_norm": "the problem isnt ai its lazy creators"
   },
   "d2ad2e50084b3feacea814f7d7947c73202c7cc8a6daf421da5b882dd1bf6605": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
