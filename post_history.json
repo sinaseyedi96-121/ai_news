@@ -13967,14 +13967,6 @@
     "title": "Build specialized multimodal models with LFM3",
     "title_norm": "build specialized multimodal models with lfm3"
   },
-  "1c5f73ee339ab613dc0c41f5bb3afea06743c0c353f2e96b98f80a35460265fc": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-24T16:50:10.538044+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Hackathon: Build an iOS app in 1 hour, $1k in AI credits",
-    "title_norm": "hackathon build an ios app in 1 hour 1k in ai credits"
-  },
   "1c5fd9f9a1bd3780163e14968ca3199f969e49da5fc38bbea57cd254d97f5724": {
     "category": "research",
     "posted": false,
@@ -33494,6 +33486,14 @@
     "source": "Hacker News AI keyword",
     "title": "Nemo \u2013 AI agents that test your web app like a human, inside YAML E2E tests",
     "title_norm": "nemo ai agents that test your web app like a human inside yaml e2e tests"
+  },
+  "4372abbd5f9a03dca6b4969e91e38bbf487255a0f45f647fc70e87a52575df3a": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-24T17:09:50.948486+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Bruno: A Note on AI-Generated PRs and Responsible Contributions",
+    "title_norm": "bruno a note on aigenerated prs and responsible contributions"
   },
   "4373515d07b7c0017776644bbe75e691b1413953d7f6dd1f5a300cef8aafc891": {
     "category": "community_signal",
@@ -55143,14 +55143,6 @@
     "title": "The Butterfly Effect of Language-Specific Components in Multilingual Vision-Language Models",
     "title_norm": "the butterfly effect of languagespecific components in multilingual visionlanguage models"
   },
-  "6f0f83d3e1c30af402d3fceb8d25b9efdfa2a98c88a8550bd061c37ae66ba280": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-24T16:50:10.537952+00:00",
-    "source": "TechCrunch AI",
-    "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
-    "title_norm": "tidal to ban and remove millions of aigenerated tracks as ai slop inundates music streaming"
-  },
   "6f10666975c7f923541dd9345a5a9a5c5a89a3ecdd712e79de5aefe3feda42d0": {
     "category": "research",
     "posted": false,
@@ -70871,6 +70863,14 @@
     "title": "STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation",
     "title_norm": "star counterfactual dualworld rollouts and spatial target adaptive reconstruction for visual onpolicy distillation"
   },
+  "90732c7d18e0c6a65a97811e1cd8199e35332ca0e1a173930e6618e08c58a475": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-24T17:09:50.948382+00:00",
+    "source": "Ars Technica AI",
+    "title": "Anthropic wants to solve biology. It needs scientists\u2019 help.",
+    "title_norm": "anthropic wants to solve biology it needs scientists help"
+  },
   "9078f44f3d9e601ccf2d0af04e6057765d8e88af75f1561f8f68f39b7da8bb6b": {
     "category": "research",
     "posted": false,
@@ -78715,7 +78715,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-24-16"
+    "last_slot": "2026-12-24-18"
   },
   "_queue": [],
   "a0028e1867d01d28e7c8deef307a764428f24e730131639b2ebf88b2a4addcf2": {
@@ -95758,14 +95758,6 @@
     "title": "Towards Realistic Evaluation of Uncertainty Quantification for LLM-Based Recommender Systems",
     "title_norm": "towards realistic evaluation of uncertainty quantification for llmbased recommender systems"
   },
-  "c323da16e5377644064a8e864416b76df5d0a8f37b289e5b22eb0965168611ca": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-24T16:50:10.538014+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Cyberattack Campaign Compromising Check Point Servers Across 22 Organizations",
-    "title_norm": "cyberattack campaign compromising check point servers across 22 organizations"
-  },
   "c326bf241bed07cdf9b343f0cbe37576a04da121dc714ddcdfb24d3a7f36d427": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
     "posted": false,
@@ -103013,6 +103005,14 @@
     "source": "arXiv cs.AI",
     "title": "Similar yet Better Apart: Learning Routable and Specialized CLIP Experts for General Continual Learning",
     "title_norm": "similar yet better apart learning routable and specialized clip experts for general continual learning"
+  },
+  "d2a08fac318b13f4584aed8e03675704c642f7e5f9eb2e5c6deeca1199f14295": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-24T17:09:50.948514+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "AI finds Arbitrary Code Execution in NES Super Mario Bros (sub-1 min credits)",
+    "title_norm": "ai finds arbitrary code execution in nes super mario bros sub1 min credits"
   },
   "d2a0acc0c4386be87cd6cddd2c367c7908d71d94b742b31b82f7d18b96dff73c": {
     "category": "research",
@@ -110557,14 +110557,6 @@
     "source": "Hacker News AI keyword",
     "title": "Six Experts on Reclaiming AI for the Public Good",
     "title_norm": "six experts on reclaiming ai for the public good"
-  },
-  "e22bed3a884251ed6a45b689186fdc80b30aacfb64da595416d045ecd3a0385c": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-24T16:50:10.538031+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Ex-Nvidia partner Megaspeed hit with U.S. Commerce Department export ban",
-    "title_norm": "exnvidia partner megaspeed hit with us commerce department export ban"
   },
   "e22c94b18802bd84aecec265df44085ea757773cf96334c5fb5e38f4d770e8cf": {
     "category": "research",
