@@ -11919,14 +11919,6 @@
     "title": "Introducing Stargate Norway",
     "title_norm": "introducing stargate norway"
   },
-  "17d56fab2cccb7a0451937ee493999f85c0c927901a074c7f510e1a37ef292c2": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-26T18:49:45.650057+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "SAP considers at least 10,000 job cuts in AI restructuring, Bloomberg reports",
-    "title_norm": "sap considers at least 10000 job cuts in ai restructuring bloomberg reports"
-  },
   "17ed63382734bfc3ef5cccb42808afc4ed6a0425a8a7dbdec11df7c84a41a439": {
     "category": "tech_news",
     "posted": false,
@@ -14030,6 +14022,14 @@
     "source": "Hacker News Frontpage",
     "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
     "title_norm": "undocumented credits easter egg in windows nt 40s avi driver mciavi32dll"
+  },
+  "1c5b51464767c2ad29498f22c3230eb67bc2e05dfccf5184d942345b7a68fe50": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-26T19:08:21.381572+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Build specialized multimodal models with LFM3",
+    "title_norm": "build specialized multimodal models with lfm3"
   },
   "1c5feac3f9c5f298be639a40260d41fbff200b616d70e40db03b2cb319224018": {
     "category": "research",
@@ -26591,6 +26591,14 @@
     "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
     "title_norm": "publishers say meta planned bookscanning operation to train ai on millions of titles"
   },
+  "34e62ff4c7cf4defda5bd7747a692840f7012595a2eb1a543614fdc32b51c94b": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-26T19:08:21.381446+00:00",
+    "source": "OpenAI News",
+    "title": "The Hugging Face incident and the road ahead",
+    "title_norm": "the hugging face incident and the road ahead"
+  },
   "34e7d62615202d0de65fe802c6c6ca14703e67df603d58e71ec501e575fe9eda": {
     "category": "official_labs",
     "posted": false,
@@ -29838,6 +29846,14 @@
     "source": "arXiv cs.AI",
     "title": "SetGRPO: Calibrating Grader-Induced Policy Optimization",
     "title_norm": "setgrpo calibrating graderinduced policy optimization"
+  },
+  "3b5a2a6a27ab5490f80a687648b2065a68ce67e05adc25593f1750ad9e5136e3": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-26T19:08:21.381329+00:00",
+    "source": "OpenAI News",
+    "title": "Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live",
+    "title_norm": "anima helps clinics cut call waits by 75 with gpt6 and gptlive"
   },
   "3b601806e50ea4100b9067aac2a04f43db0584aaa067eba91b6e7d0ef4d64933": {
     "category": "tech_news",
@@ -46270,6 +46286,14 @@
     "source": "Hacker News AI keyword",
     "title": "FAA officials push for AI to take some air traffic control duties",
     "title_norm": "faa officials push for ai to take some air traffic control duties"
+  },
+  "5c8d75ef9c12c05961137bb4431a14c551ac90466a167ec85821c6aa78285922": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-26T19:08:21.381372+00:00",
+    "source": "OpenAI News",
+    "title": "Better answers, broader thinking: What students gain from ChatGPT and critical-thinking training",
+    "title_norm": "better answers broader thinking what students gain from chatgpt and criticalthinking training"
   },
   "5c924965c4cf44b47d347b455c0fa6f4f29bcfae5e81087c13c146b7df7a1f68": {
     "category": "research",
@@ -71535,6 +71559,14 @@
     "title": "A US-China Net Assessment in AI Compute",
     "title_norm": "a uschina net assessment in ai compute"
   },
+  "90ba20dc32b53edf52ab24a1495bdf5c2efdd55baaf375e673bcc92bdc711912": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-26T19:08:21.381506+00:00",
+    "source": "Google DeepMind Blog",
+    "title": "Gemini Omni 1.1 Flash lets you build with more control",
+    "title_norm": "gemini omni 11 flash lets you build with more control"
+  },
   "90bc3fd16551760de9c3ab65f08bfc1bd376347b19335c81773e1d623ebe656d": {
     "category": "research",
     "posted": false,
@@ -79299,7 +79331,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-26-18"
+    "last_slot": "2026-12-26-20"
   },
   "_queue": [],
   "a0028e1867d01d28e7c8deef307a764428f24e730131639b2ebf88b2a4addcf2": {
@@ -91934,14 +91966,6 @@
     "title": "Ask HN: AI-Made Predictions for 2027?",
     "title_norm": "ask hn aimade predictions for 2027"
   },
-  "b9a922b9838e4c7daa3f0ce03068a42acffbf63cc1a55a510ad080ee3e3edeae": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-26T18:49:45.649997+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Show HN: SimDrop \u2013 Running iOS simulators in the macOS Finder sidebar",
-    "title_norm": "show hn simdrop running ios simulators in the macos finder sidebar"
-  },
   "b9aa31faef1b3a40102ce834399153c5ab882e26a65f25e0d7f5e18e3dac0f35": {
     "category": "research",
     "posted": false,
@@ -95062,6 +95086,14 @@
     "title": "FashionDraft: Resolving Structural Ambiguity in Text-To-Image Fashion Generation",
     "title_norm": "fashiondraft resolving structural ambiguity in texttoimage fashion generation"
   },
+  "c01d10538dfb3b2c79c176e7fe5e0953905283c803acc023b5fc5b50aafbf323": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-26T19:08:21.381599+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Kray: An open-source K8s CLI for AI agents",
+    "title_norm": "kray an opensource k8s cli for ai agents"
+  },
   "c020e87acbf16509b829f3daa36cceda775f2dcd6ff3ead44610b198b809f1d2": {
     "category": "community_signal",
     "posted": false,
@@ -96829,6 +96861,14 @@
     "source": "TechCrunch AI",
     "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
     "title_norm": "metas muse can now make images and videos so brace for holiday ai slop"
+  },
+  "c417f8e3d39d0b893c07541bfe85fce19056b39882f88193551609651d5af4ff": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-26T19:08:21.381251+00:00",
+    "source": "OpenAI News",
+    "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
+    "title_norm": "openai expands partnership with oracle to bring its apps to chatgpt"
   },
   "c419067e864eae2b84f47240e0ddb77eebe3815eee7d3db61dd52e92c173e084": {
     "category": "research",
@@ -115174,6 +115214,14 @@
     "title": "Programming Vehicles in Games",
     "title_norm": "programming vehicles in games"
   },
+  "e960e8891f7d7ad86d1b82fb38dd6339695a2e548b1364f330e5b8eceb6d79af": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-26T19:08:21.381475+00:00",
+    "source": "Google DeepMind Blog",
+    "title": "Genie 4: A new generation of world simulation",
+    "title_norm": "genie 4 a new generation of world simulation"
+  },
   "e967b2d6fe9d742f861ebbd73a01ec11e9c11f6958e436a241c5031c5d68ff7c": {
     "category": "community_signal",
     "posted": false,
@@ -118789,6 +118837,14 @@
     "source": "arXiv cs.AI",
     "title": "Read Before You Use: Improving Visual Memory Utilization in Vision-Language Models",
     "title_norm": "read before you use improving visual memory utilization in visionlanguage models"
+  },
+  "f0dc85dcc6d3444f6482829995f5a83e6fdb56513a353598d7cfc58189cd6756": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-26T19:08:21.381542+00:00",
+    "source": "Google DeepMind Blog",
+    "title": "Piloting the world's first double-blind AI evaluations",
+    "title_norm": "piloting the worlds first doubleblind ai evaluations"
   },
   "f0f058d468075843418fb5799cc317571bfe61371fb99f38e400f96464f1358b": {
     "category": "research",
@@ -124925,6 +124981,14 @@
     "source": "arXiv cs.AI",
     "title": "Bridging Temporal Priors and Spatial Dependencies for Urban Computing: Graph Adaptation of Time-Series Foundation Models",
     "title_norm": "bridging temporal priors and spatial dependencies for urban computing graph adaptation of timeseries foundation models"
+  },
+  "fe23f369e01db08d4a0477172cd7e0c5a8e1ac1fb959a7f41cba80240e425604": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-26T19:08:21.381412+00:00",
+    "source": "OpenAI News",
+    "title": "Expanding OpenAI\u2019s presence in Brazil",
+    "title_norm": "expanding openais presence in brazil"
   },
   "fe25abbf7345a19ec60db30f6a657b4b1ca77ca2f9fb33b1991fca3f0e45a1c5": {
     "category": "research",
