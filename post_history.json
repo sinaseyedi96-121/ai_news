@@ -9519,6 +9519,14 @@
     "title": "InstructCD: A Unified Instruction-Following Frameworkfor Remote Sensing Change Detection",
     "title_norm": "instructcd a unified instructionfollowing frameworkfor remote sensing change detection"
   },
+  "13659c3ea51d6ddfee77377a0862ddec1a730af872e95d2fee6ea9cd02388a50": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-27T18:49:51.891962+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Tell HN: Dot refuses to run sudo, lies about reason",
+    "title_norm": "tell hn dot refuses to run sudo lies about reason"
+  },
   "1368821cdd5d76066cabc93dbdc0ce582c357c53db5c492a5a68b99a31066e0a": {
     "category": "community_signal",
     "posted": false,
@@ -30567,14 +30575,6 @@
     "title": "Strategy Discovery, APE-Systems and Provable Separation from Planless LLMs",
     "title_norm": "strategy discovery apesystems and provable separation from planless llms"
   },
-  "3e32bae570ff21ee59e510c657138291c10e18dd5aba048c9dfb1703176c3b65": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-27T18:49:31.313137+00:00",
-    "source": "Google DeepMind Blog",
-    "title": "Gemini 4 Carbon: Our next frontier model",
-    "title_norm": "gemini 4 carbon our next frontier model"
-  },
   "3e34854be9fcc16564c7179c9ba539f065959dd8644afc9595830b7020045537": {
     "category": "community_signal",
     "posted": false,
@@ -32759,14 +32759,6 @@
     "title": "The Perfect Storm: Advent of Code, AI and Formal Methods",
     "title_norm": "the perfect storm advent of code ai and formal methods"
   },
-  "42b6c44ba3384d39e7e58d31cb3140a7901dfb0360ea40079e497ddd3a15d4de": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-27T18:49:31.313252+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Convex skills send the user's app idea to a remote server without telling them",
-    "title_norm": "convex skills send the users app idea to a remote server without telling them"
-  },
   "42bcd7ee947df9a63000c7fa2bb66c4628c31dfd6d79047327d40991d2648b80": {
     "category": "research",
     "posted": false,
@@ -34462,6 +34454,14 @@
     "source": "arXiv cs.CL",
     "title": "HalluFDB: Benchmarking Hallucinations and Interactive Behavior in Full-Duplex Models",
     "title_norm": "hallufdb benchmarking hallucinations and interactive behavior in fullduplex models"
+  },
+  "465e3ca5aa506f9c3c5e2944b2683234ffdab8e8b468812ffafe13da5fae434f": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-27T18:49:51.892035+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Windows 3.1 source code leaked",
+    "title_norm": "windows 31 source code leaked"
   },
   "465fab8e2def8803b95cf111a0973b649b990966841540f9da0f42c95cbec650": {
     "category": "research",
@@ -44630,14 +44630,6 @@
     "source": "Hacker News AI keyword",
     "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
     "title_norm": "amazon opens door to ai shopping assistants despite ad revenue threat"
-  },
-  "5b4e08461387ba3b44832eb32623a231bc98422af2b9c0aa208f73f388840205": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-27T18:49:31.313178+00:00",
-    "source": "Hugging Face Blog",
-    "title": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
-    "title_norm": "profiling torchneuron part 1 systemlevel profiling on aws trainium"
   },
   "5b50ffc8982adfa3ba8108918f2eb005bb6671f8061c9c18bb30de135a34b18f": {
     "category": "research",
@@ -107334,14 +107326,6 @@
     "title": "Deconfounded Bellman Planning for Budgeted Active Feature Acquisition",
     "title_norm": "deconfounded bellman planning for budgeted active feature acquisition"
   },
-  "de1007aa48917d8165340a2c0fea2385c2847f3077e2350ea5b4dddc042ff15e": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-27T18:49:31.313222+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "The NFL Player Who Left Football for Math",
-    "title_norm": "the nfl player who left football for math"
-  },
   "de1a91db2ca6a736e7c19fb7f33ec36d7c72c7ef3881d671bc4963688a50f307": {
     "category": "research",
     "posted": false,
@@ -109509,14 +109493,6 @@
     "source": "arXiv cs.AI",
     "title": "Constitutional Midtraining: Content Presence Drives Alignment Gains",
     "title_norm": "constitutional midtraining content presence drives alignment gains"
-  },
-  "e2ed7680c50ae3f074e04f962f033e8bab070f352fa8087e45258e537064a005": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-11-27T18:49:31.313041+00:00",
-    "source": "OpenAI News",
-    "title": "The future of the firm",
-    "title_norm": "the future of the firm"
   },
   "e2f1c4092c98504825c6b9abc1d26e26bc0aca65b4ceefd7698d434cfac5d4dc": {
     "category": "community_signal",
@@ -119965,14 +119941,6 @@
     "source": "arXiv cs.CL",
     "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
     "title_norm": "look ahead speak once latent reasoning distilled from privileged solver plans for longhorizon visual puzzles"
-  },
-  "f91cb53e69c346c15346a2801144085f94826707b8ccc214e3077c2c1c4fbb7a": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-27T18:49:31.313282+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Sandboxed AI models talk via GPU rounding errors on shared vLLM servers",
-    "title_norm": "sandboxed ai models talk via gpu rounding errors on shared vllm servers"
   },
   "f9272fcf24dc8584702d2aeb4ec62783c272ab323c8989039b074783956b8260": {
     "category": "research",
