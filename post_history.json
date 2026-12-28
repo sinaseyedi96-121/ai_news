@@ -743,14 +743,6 @@
     "title": "How Well Do Clinical Foundation Models Leverage Structured Health Data and Waveforms?",
     "title_norm": "how well do clinical foundation models leverage structured health data and waveforms"
   },
-  "018f7d4bcb3db2385af0c4e273072da79dca3d6ca2befc39c7bd330b12243434": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-28T13:20:40.211453+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Nations Must Die",
-    "title_norm": "nations must die"
-  },
   "0195dccbc5c7320d3e34152771b200c4f317609eea0144a4230567b940ebe23a": {
     "category": "research",
     "posted": false,
@@ -5086,6 +5078,14 @@
     "source": "Hacker News AI keyword",
     "title": "AI attacks government unemployment sites and disrupts opertaions",
     "title_norm": "ai attacks government unemployment sites and disrupts opertaions"
+  },
+  "09d1d26fa19dd694ec40f7bb3bc136d48191abcd2b19156a45d7567a4b7fa32e": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-28T13:24:30.924503+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Holo4: powering generalist computer-use agents",
+    "title_norm": "holo4 powering generalist computeruse agents"
   },
   "09d29a7485dd5e9552d017873f02e74e14aa3695fd528594ffd0c25abf898b90": {
     "category": "community_signal",
@@ -11287,6 +11287,14 @@
     "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
     "title_norm": "ai goes mainstream the scaling era and the rise of generative ai"
   },
+  "17177c100c9150295f9a783a1f42c5ab7f67d636429664b84dc83f06cd3f4a18": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-28T13:24:30.924540+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Training and Finetuning Multi-Vector Embedding Models with Sentence Transformers",
+    "title_norm": "training and finetuning multivector embedding models with sentence transformers"
+  },
   "171a3add69e388edb6d5846f25a84655c4a5bc79d727bb0d4ae8e49a3bfb6ab9": {
     "category": "research",
     "posted": false,
@@ -13966,6 +13974,14 @@
     "source": "Hacker News AI keyword",
     "title": "Alipay's owner Ant Group released an AI model that ban Anthropic from using it",
     "title_norm": "alipays owner ant group released an ai model that ban anthropic from using it"
+  },
+  "1cb235fae63983df5648e711de889546749d2923471227547b9ebf4e7aafb1da": {
+    "category": "unofficial_lab_mirrors_VERIFY_FIRST",
+    "posted": false,
+    "seen_at": "2026-12-28T13:24:30.924606+00:00",
+    "source": "Cohere Blog (unofficial)",
+    "title": "Build a financial research assistant with Cohere on AWS",
+    "title_norm": "build a financial research assistant with cohere on aws"
   },
   "1cb35dbc591cb0e192462f9caa87beeeb2c6673fe81449bba01a8c72f7af2299": {
     "category": "research",
@@ -28214,14 +28230,6 @@
     "source": "Hacker News AI keyword",
     "title": "Building a True AI Max CPU",
     "title_norm": "building a true ai max cpu"
-  },
-  "3943e7576c939fdab53c50738725f2c56a226d649c98cf362942630b1fe97130": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-28T13:20:40.211396+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
-    "title_norm": "show hn luciole mono terminal font designed for legibility"
   },
   "394475ebb23c8637e4f02fd4e6fceb3a88f4e066f93eabff1029539d0aaf8934": {
     "category": "community_signal",
@@ -44215,6 +44223,14 @@
     "title": "AI Agents Can Optimize Machine Code Beyond -O3, with Equivalence Proved in Lean4",
     "title_norm": "ai agents can optimize machine code beyond o3 with equivalence proved in lean4"
   },
+  "5a5a3ce35c17703f7934de00cec9dfb7ac4c32f286b8643790e0566a3ef76ccf": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-28T13:24:30.924635+00:00",
+    "source": "The Verge AI",
+    "title": "I\u2019m ready to hand my inbox over to AI",
+    "title_norm": "im ready to hand my inbox over to ai"
+  },
   "5a5c75df7644023042581fc58be91d6f917805ca26e3f8466b8c099ca5270492": {
     "category": "research",
     "posted": false,
@@ -48759,6 +48775,14 @@
     "title": "CWE-bench v2: More coverage, quality, and transparency",
     "title_norm": "cwebench v2 more coverage quality and transparency"
   },
+  "6394645bd5105adc5435eb92d86f0a9234c4d9608ebffb6215783e8187d812db": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-28T13:24:30.924466+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
+    "title_norm": "introducing anyspeechrecognizer and anydecisionmodel open models for speech and decisions on apple platforms"
+  },
   "639d0216b2b4687d01f3a0ca16b9bd4944ec3aa0d131f87577c452de5ba0feaa": {
     "category": "research",
     "posted": false,
@@ -51318,6 +51342,14 @@
     "source": "arXiv cs.CL",
     "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
     "title_norm": "right answer wrong register evaluating frontier llms on codeswitched moroccan darija"
+  },
+  "68bd2e32c09542cb22fc0e9cb7e8924fbe09bed5f190bd32b4c03a4e4190efe4": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-28T13:24:30.924405+00:00",
+    "source": "OpenAI News",
+    "title": "Introducing Intelligence Age",
+    "title_norm": "introducing intelligence age"
   },
   "68c1c87730e7f8ec382059e639ab3ce7c182122c35289437adff7fadbdc05a9f": {
     "category": "research",
@@ -63375,6 +63407,14 @@
     "title": "Karkhana \u2013 AI agents that state their code's promises, checked by a gate",
     "title_norm": "karkhana ai agents that state their codes promises checked by a gate"
   },
+  "824b5ba22f1e74f57103cf97c6ccba2fd0427fcaf3709c76d98de2dd553286e5": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-28T13:24:30.924436+00:00",
+    "source": "OpenAI News",
+    "title": "Scientific computing in the age of agentic AI",
+    "title_norm": "scientific computing in the age of agentic ai"
+  },
   "824c03b970f1dc58cad676334e63167d2af3b369add30c83b73e4ecb318d913d": {
     "category": "official_labs",
     "posted": false,
@@ -63590,14 +63630,6 @@
     "source": "The Verge AI",
     "title": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
     "title_norm": "meta employees knew ai answers might drive traffic away from publishers"
-  },
-  "82d791fb8b445f867df4b900dafea46b4c644ccda7c50c31b996f86a13ddc4a8": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-28T13:20:40.211464+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Claude Code sabotage: preliminary benchmarking",
-    "title_norm": "claude code sabotage preliminary benchmarking"
   },
   "82da8f5cac15258652bdf08ea63ace237835aee4724c7eddcc53780e26d3aa9a": {
     "category": "research",
@@ -79653,6 +79685,14 @@
     "source": "arXiv cs.AI",
     "title": "DUNE: Keeping Derived Memories Consistent with Changing Facts",
     "title_norm": "dune keeping derived memories consistent with changing facts"
+  },
+  "a395c7da350b5086cc15f6b616a71f222298172ced3c491458f1fd1d38e79b77": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-28T13:24:30.924284+00:00",
+    "source": "OpenAI News",
+    "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
+    "title_norm": "openai and servicenow expand partnership across enterprise workflows"
   },
   "a396599f46c1a3e17ec417f8eac1bd5b15d24e82f844a06235dbd66b55ddda18": {
     "category": "research",
@@ -98510,6 +98550,14 @@
     "title": "One-shot imitation learning",
     "title_norm": "oneshot imitation learning"
   },
+  "cb1db0d5c74b6e9eeb890e2ee46bb06c7f0b7f7e54363ac96a62606a772bbfa5": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-28T13:24:30.924361+00:00",
+    "source": "OpenAI News",
+    "title": "Supporting Thailand\u2019s next generation of AI startups",
+    "title_norm": "supporting thailands next generation of ai startups"
+  },
   "cb208239b46c2862b8061f3cb9a0b3cb8b6b52625c4f7ff532e34456f8a8671f": {
     "category": "research",
     "posted": false,
@@ -101629,6 +101677,14 @@
     "source": "arXiv cs.AI",
     "title": "Activation Flow: Manufacturing Activations for Steering by Lifting Logit Paths",
     "title_norm": "activation flow manufacturing activations for steering by lifting logit paths"
+  },
+  "d21068479952e40383665c65fe6b8de94dbcd998c34b8b8d4618ffe8cce61e93": {
+    "category": "official_labs",
+    "posted": false,
+    "seen_at": "2026-12-28T13:24:30.924577+00:00",
+    "source": "Hugging Face Blog",
+    "title": "Granite 4.2 LLMs: How They're Built",
+    "title_norm": "granite 42 llms how theyre built"
   },
   "d21447b170ab433de91fc3d40152b804d3de33733439de8cb68550f036e94e7b": {
     "category": "community_signal",
@@ -112669,14 +112725,6 @@
     "source": "OpenAI News",
     "title": "Separating signal from noise in coding evaluations",
     "title_norm": "separating signal from noise in coding evaluations"
-  },
-  "e91a6890d2f555ae81d3a4f5f31451f43b6dcbb031fca5c5761c075e6374f5bb": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-28T13:20:40.211472+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Mailfact \u2013 DMARC you can curl, grep, and give to your AI",
-    "title_norm": "mailfact dmarc you can curl grep and give to your ai"
   },
   "e91b6ffd2308a7cadb70407b9ae31992390e279e25fdb41bdf545dac95555961": {
     "category": "research",
