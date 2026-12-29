@@ -199,6 +199,14 @@
     "title": "Logic Theorist",
     "title_norm": "logic theorist"
   },
+  "006b02b26bb9b9960d985f35865f58b68db588bab063991781c1d570f58bd253": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-29T16:12:29.454648+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Obscurify AI: Anonymous, Private AI Chat with No Chat Logs",
+    "title_norm": "obscurify ai anonymous private ai chat with no chat logs"
+  },
   "00785ef317f0d66e262466dae675975e913f3f0a03ba5dd6eaeeb361b3f193df": {
     "category": "community_signal",
     "posted": false,
@@ -13326,6 +13334,14 @@
     "source": "arXiv cs.AI",
     "title": "Improving MiniCPM5-1B Reasoning with Dual-Track Distillation, Tiny Giant, and Mosaic Decode",
     "title_norm": "improving minicpm51b reasoning with dualtrack distillation tiny giant and mosaic decode"
+  },
+  "1b541ee49c9594c2a85f775d77fa4a2bbfce9c9f88ac0690ec5c0628f6692d50": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-29T16:12:29.454487+00:00",
+    "source": "TechCrunch AI",
+    "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
+    "title_norm": "nvidias biggest startup bets since 2023 from ai labs to robots"
   },
   "1b587d17f4daef7082c9f7d886abedbd31413d19e1e8e56214badd42b1e31c6a": {
     "category": "community_signal",
@@ -53591,14 +53607,6 @@
     "title": "DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization",
     "title_norm": "duetq jointly optimizing codebooks and assignments for lowbit posttraining quantization"
   },
-  "6d05ce2db964327c758b45840c4df1fbf053074775720ee538ed20f01e56c5c9": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-29T16:12:13.835637+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Can outsourcing companies survive AI?",
-    "title_norm": "can outsourcing companies survive ai"
-  },
   "6d069840e0e77aaf1636a808f5e4259d453820daa9922f30038c5611e23faf27": {
     "category": "research",
     "posted": false,
@@ -54174,6 +54182,14 @@
     "source": "arXiv cs.AI",
     "title": "Right Paper, Wrong Answer: Evidence Use and Computational Intelligence in Scientific Question Answering",
     "title_norm": "right paper wrong answer evidence use and computational intelligence in scientific question answering"
+  },
+  "6e2af77177adf76b72a792815e70d33366a197016be521dd599877c30a9a320e": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-29T16:12:29.454668+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Software, Mathematics, and AI",
+    "title_norm": "software mathematics and ai"
   },
   "6e308eb5c98521e503f092e51894a3dc54d2fb5e0c3cfbe8cec6b77f836410dd": {
     "category": "research",
@@ -57078,6 +57094,14 @@
     "source": "arXiv cs.AI",
     "title": "Drift-Proof RAG: Contrastive Hypothesis and Debate for Robust Rare Disease Diagnosis",
     "title_norm": "driftproof rag contrastive hypothesis and debate for robust rare disease diagnosis"
+  },
+  "74533c66aa4ec120df46ac24730f230ea13a04e8c84bf2cffa6772b73e91249c": {
+    "category": "tech_news",
+    "posted": false,
+    "seen_at": "2026-12-29T16:12:29.454544+00:00",
+    "source": "TechCrunch AI",
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "title_norm": "ai will get cheaper to use and pricier to build in 2027"
   },
   "7456a730898d9dc2cecdfd739dd228c83ade7815c9739b10d7497954a262bbb1": {
     "category": "community_signal",
@@ -68343,6 +68367,14 @@
     "title": "How AI is warping the job market for software developers",
     "title_norm": "how ai is warping the job market for software developers"
   },
+  "8c2e4dc5ab512d3e21c987fade6ea9450b61ef8befda5256ae8bba5f5dd15172": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-29T16:12:29.454658+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "TopologicPy: AI-Powered Spatial Modelling and Analysis Software and Library",
+    "title_norm": "topologicpy aipowered spatial modelling and analysis software and library"
+  },
   "8c2e9c63ca3c19685443ab493c92277063e18adbf2bda558be114068bd7f2656": {
     "category": "research",
     "posted": false,
@@ -77255,6 +77287,14 @@
     "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
     "title_norm": "plami efficient robot agents for longhorizon manipulation"
   },
+  "9e4fe34f136e09483ecee95808ef348e6b320ce6c4f58e0f6df0fa3b02250ed8": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-29T16:12:29.454566+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.",
+    "title_norm": "in a first top asian automakers set to outsell detroits big 3 in us"
+  },
   "9e5718ec6cb8c09e5c851df19dd5385d70789e1d79faf71ffab139d4eb430168": {
     "category": "official_labs",
     "posted": false,
@@ -86013,6 +86053,14 @@
     "source": "arXiv cs.AI",
     "title": "Follow the Gradient: Tracing Safety Degradation Back to Training Data",
     "title_norm": "follow the gradient tracing safety degradation back to training data"
+  },
+  "aff7d12319ca2adaf722a205990770028f78fb980ededb7b93ab2232b8098153": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-29T16:12:29.454605+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Stop Taking AI CEOs at Face Value",
+    "title_norm": "stop taking ai ceos at face value"
   },
   "affc2b525acb42fcb308ba8a1d38ff7f83b2db0a0f774dc0ee0a0570c57be7c3": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
@@ -105078,6 +105126,14 @@
     "title": "SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination",
     "title_norm": "sonoarena formulating and benchmarking agentic decisionmaking in ultrasound examination"
   },
+  "d83fd58e86c184e84046802e1a022f001065af2c8b2354f8c9bdb312fe6c3343": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-29T16:12:29.454618+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Abliteration AI",
+    "title_norm": "abliteration ai"
+  },
   "d841b401027ce7207daed30df16003495da0a1d5b34957949c7d26adc515033e": {
     "category": "research",
     "posted": false,
@@ -110469,6 +110525,14 @@
     "source": "arXiv cs.AI",
     "title": "How Much Information Can We Fit inside a Transformer?",
     "title_norm": "how much information can we fit inside a transformer"
+  },
+  "e37a7ef576f088521cecb1ab3a1bb91fcbf7fcaa67e4fa5560aaa85273188ab8": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-29T16:12:29.454587+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "1700 rave tapes uploaded to the Internet Archive",
+    "title_norm": "1700 rave tapes uploaded to the internet archive"
   },
   "e37ae43a5e15b52516b1453318bcfdc3eb4d597dc63575d4836dc2fef486c579": {
     "category": "research",
@@ -123429,6 +123493,14 @@
     "source": "Hacker News Frontpage",
     "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
     "title_norm": "rozz games quits the game industry after someone used chatgpt to clone his game"
+  },
+  "fef56afb3a5ab26317ee102a5cba259b3b2fb98ebe275844ec47a92ded4d45f1": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-29T16:12:29.454632+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Autobahn \u2013 local AI workstation and personal assistant",
+    "title_norm": "autobahn local ai workstation and personal assistant"
   },
   "fef84662ae2b1ad692e17a9af492f9145893a1243876ef0cb235a36cf5746b7f": {
     "category": "research",
