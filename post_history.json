@@ -26439,14 +26439,6 @@
     "title": "Plants That Live Off Fungi",
     "title_norm": "plants that live off fungi"
   },
-  "357dfc9cdadffc92dfd9a93ad021bc7bc8b85d6d663105818bd8ae1be7b15890": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-29T15:36:18.723248+00:00",
-    "source": "TechCrunch AI",
-    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-    "title_norm": "rocket an indian rival to lovable and replit is shutting down"
-  },
   "3594eabb80d3df90f7baf27223851e4213c35a50da5a45f7b663a2dbb674e4d7": {
     "category": "research",
     "posted": false,
@@ -28910,6 +28902,14 @@
     "source": "arXiv cs.AI",
     "title": "AfriNameBench: Evaluating Cultural Understanding and Fairness of Large Language Models on African Personal Names",
     "title_norm": "afrinamebench evaluating cultural understanding and fairness of large language models on african personal names"
+  },
+  "3ac32d9c5176c3f3cd0716e034249820455245285f425c213cee75919638e89c": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-29T15:36:21.620615+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+    "title_norm": "be careful you cannot trust vibe coded projects even if they are open source"
   },
   "3ac537332a4b58056cf833e0873640a0f580925728458de134e7b0b0a9b65686": {
     "category": "community_signal",
@@ -35974,6 +35974,14 @@
     "source": "arXiv cs.AI",
     "title": "Count what repeats, spell what is rare: memories filled by counting mostly recall seen text",
     "title_norm": "count what repeats spell what is rare memories filled by counting mostly recall seen text"
+  },
+  "499de1950cf6b4090685b77788cbe602af5e8d0c2668499bd801248705ce6768": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-29T15:36:21.620722+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Zero-Trust Memory for AI Agents",
+    "title_norm": "zerotrust memory for ai agents"
   },
   "499e08f548f5097fd18e32edc6ef8eb44eb7722a9f412b6f506daaea8abe1126": {
     "category": "community_signal",
@@ -46294,6 +46302,14 @@
     "source": "arXiv cs.AI",
     "title": "Graph-Looped Transformer",
     "title_norm": "graphlooped transformer"
+  },
+  "5e3abcf3e85208efb028a34dbe369cffc7adfad2f60f8b3d1d177f6cf6fc50cc": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-29T15:36:21.620741+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "The Psychology of Waiting for AI Results",
+    "title_norm": "the psychology of waiting for ai results"
   },
   "5e404f214a2f9374049778da8b537b53e29b715955827ec919227466ad5330d2": {
     "category": "research",
@@ -56934,6 +56950,14 @@
     "source": "Cohere Blog (unofficial)",
     "title": "Learn to build generative AI applications with Cohere on AWS",
     "title_norm": "learn to build generative ai applications with cohere on aws"
+  },
+  "741486eaeeaefb69032e9c94623ba490dca7ca601068bc550c63f1576cc36347": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-29T15:36:21.620782+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Open-source rubric and MCP index auditing 1,473 APIs for AI agents",
+    "title_norm": "show hn opensource rubric and mcp index auditing 1473 apis for ai agents"
   },
   "7421282d21c4bc208082a2865a6a2a33f208d0f24cd1efcb536686c4652ca51b": {
     "category": "community_signal",
@@ -73607,6 +73631,14 @@
     "title": "Strong Post-Training from Permissive, Reasoning-Dominant, Web-Scale Pretraining",
     "title_norm": "strong posttraining from permissive reasoningdominant webscale pretraining"
   },
+  "96e2a92300be6b9e91334211a37d1c80dbf9a4d820b1865d8a1cf46bc8baff49": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-29T15:36:21.620693+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "title_norm": "im starting to feel like i need a lawyer present when talking to claude"
+  },
   "96e9e6de39ccbbeb69bfe9141e6481d5771e74cc2a4d069ae6459c2bbaf5d6c6": {
     "category": "research",
     "posted": false,
@@ -83725,6 +83757,14 @@
     "source": "arXiv cs.AI",
     "title": "Hierarchical Structural Uncertainty: A General Framework for Representing Uncertainty in Predictive Models",
     "title_norm": "hierarchical structural uncertainty a general framework for representing uncertainty in predictive models"
+  },
+  "ab72577bd606a45fe2cdc3c1a85986ff5fc7f1bb1cbb68b395bb59ca5cbe5309": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-29T15:36:21.620807+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Three Levels of AI Independene",
+    "title_norm": "three levels of ai independene"
   },
   "ab773f91ed74e1b163747d36c2aec44703c4692f321da8d3cf7f5e824b284d64": {
     "category": "research",
@@ -107349,6 +107389,14 @@
     "source": "arXiv cs.AI",
     "title": "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench",
     "title_norm": "agentic aerospace engineering design case study using genai workbench"
+  },
+  "dcf049ce12e1d6c1f643fcd9901c6fc83d157c7d762828397d1ed53fc7de923e": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-29T15:36:21.620756+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Show HN: Policy Feed \u2013 Zero-JS, zero-AI CPSC/FDA recall screener (7,477 recalls)",
+    "title_norm": "show hn policy feed zerojs zeroai cpscfda recall screener 7477 recalls"
   },
   "dcf83c73837b861a7276ddd41375c0b4fa6110a4fac50c5041f70607b28ce0e9": {
     "category": "research",
