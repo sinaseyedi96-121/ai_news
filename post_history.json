@@ -78315,7 +78315,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2026-12-29-18"
+    "last_slot": "2026-12-29-20"
   },
   "_queue": [],
   "a0028e1867d01d28e7c8deef307a764428f24e730131639b2ebf88b2a4addcf2": {
@@ -100397,6 +100397,14 @@
     "source": "Hacker News AI keyword",
     "title": "The LLM Stack: A Practical Guide to Understanding AI",
     "title_norm": "the llm stack a practical guide to understanding ai"
+  },
+  "ce2ffe5e2601e0ab78a0925407124bc1735394113b3c64984b340d5595a0de13": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-29T19:08:56.478360+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+    "title_norm": "anthropic the terrible horrible no good bad company"
   },
   "ce30ae0edd357d69604eb6f9149f4d84a38414a02d4e1b14db9ec528083efb89": {
     "category": "research",
