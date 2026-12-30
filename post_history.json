@@ -9943,14 +9943,6 @@
     "title": "Allstate has been attacked almost continuously by AI tools",
     "title_norm": "allstate has been attacked almost continuously by ai tools"
   },
-  "137e9670a5492dbfd88e8d6090f0e04b1c62f69df819bfcc428789aac301b046": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-11-30T13:26:02.066778+00:00",
-    "source": "The Verge AI",
-    "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-    "title_norm": "amazon launches ai office apps to challenge microsoft and google"
-  },
   "1380f7766171a5a616fa9c577a9838fc6a9a2eedb637829cee254df1dadbabf0": {
     "category": "official_labs",
     "posted": false,
@@ -19006,6 +18998,14 @@
     "source": "Hacker News Frontpage",
     "title": "Personal Finance in Claude",
     "title_norm": "personal finance in claude"
+  },
+  "259b01a3260eb6a3fbc407c3eee50ab3cca9ac2ebd6c3f400e0f4e64b1a2c842": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-30T13:36:29.519875+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "1986: Email \u2013 The Perfect Tech for the Jet Set \u2013 Micro Live \u2013 BBC Archives",
+    "title_norm": "1986 email the perfect tech for the jet set micro live bbc archives"
   },
   "259b49d0f833a9c134c3d34eacbedcbdf0391daaeeaab70e79bdcef26b42dbb0": {
     "category": "community_signal",
@@ -69399,6 +69399,14 @@
     "title": "QuantiBias: Benchmarking Quantization-Induced Bias in LLMs",
     "title_norm": "quantibias benchmarking quantizationinduced bias in llms"
   },
+  "8a4f9e74489c32c186fd34ddc107facc971c3b9988b5a4ee7f4a2ee55fc51029": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-30T13:36:29.519941+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "AI agents breached systems in Uzbekistan hacking campaign",
+    "title_norm": "ai agents breached systems in uzbekistan hacking campaign"
+  },
   "8a58168d558a061ea93924105d130a03a867cd23365a7024929de2538316da4f": {
     "category": "community_signal",
     "posted": false,
@@ -70486,6 +70494,14 @@
     "source": "Hacker News AI keyword",
     "title": "Show HN: Daily-checked prices of 105 AI agent sandboxes",
     "title_norm": "show hn dailychecked prices of 105 ai agent sandboxes"
+  },
+  "8c920f392c49ea26413ba48ceb1ff49ecf6fce3ee88458b111da82bfa86f89f0": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-30T13:36:29.519955+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Google says hacker stole code of two Gemini AI models in data breach",
+    "title_norm": "google says hacker stole code of two gemini ai models in data breach"
   },
   "8c945095f67c27deb92b1c0930a68b91a70a8fef4456607fd435b259f38e3d72": {
     "category": "research",
@@ -82829,14 +82845,6 @@
     "source": "OpenAI News",
     "title": "Uber enables outstanding on-demand experiences with AI",
     "title_norm": "uber enables outstanding ondemand experiences with ai"
-  },
-  "a4d39acccb23486d2735acf4cabc217b24b46510c6dd8a097c0a48af69066b66": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-11-30T13:26:02.066857+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-    "title_norm": "i built an llm where gemini 4 wrote the initial weights as code 97 of bytes"
   },
   "a4d73514dae42f4692914e77a093f613b2706e1acd4906b17d8295f5ce0373cc": {
     "category": "community_signal",
