@@ -25831,14 +25831,6 @@
     "title": "Entropy-Constrained Adaptive Stochastic Quantization",
     "title_norm": "entropyconstrained adaptive stochastic quantization"
   },
-  "34e24d1ff8e5a2ec0835fac67f4c7db74bfee41db9d3c0f9e6315578b828b3f4": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-01T09:43:39.631361+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Bob's Company",
-    "title_norm": "bobs company"
-  },
   "34e3f7bbc21577ad158e3541a0fad514af56c586c27dbc5075490cc1622699b9": {
     "category": "tech_news",
     "posted": false,
@@ -44662,6 +44654,14 @@
     "source": "Hacker News AI keyword",
     "title": "Hala AI",
     "title_norm": "hala ai"
+  },
+  "5c2e9d880874fa0742ea555829c9bebd5f12818e3470fcbe28f8dea4fa87276e": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-31T09:50:10.255361+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Alan Kay's True OOP: Building an AI from Tiny Computers (The Road Not Taken) [video]",
+    "title_norm": "alan kays true oop building an ai from tiny computers the road not taken video"
   },
   "5c31b3c65f6a4b783afa66994f1e87450f7132b9eac180f92bc4292a6ef680b5": {
     "category": "community_signal",
@@ -76119,6 +76119,14 @@
     "title": "Staircase Mechanisms: Optimal Additive Noise for Differential Privacy in Any Dimension",
     "title_norm": "staircase mechanisms optimal additive noise for differential privacy in any dimension"
   },
+  "9e9b132b09d07e3b2eb5d4ae28dc84fec94f244b5ef241fa1b363e63b380a359": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-31T09:50:10.255281+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Ask HN: Where I can read about AI assisted decompilation?",
+    "title_norm": "ask hn where i can read about ai assisted decompilation"
+  },
   "9e9c48aa0e76483e3fcf3280c3225274d7ed7e6b217e85b24eeb7c52646b44d0": {
     "category": "community_signal",
     "posted": false,
@@ -90213,14 +90221,6 @@
     "source": "arXiv cs.AI",
     "title": "Formally Verifying Signal's Security at the Machine-Code Level",
     "title_norm": "formally verifying signals security at the machinecode level"
-  },
-  "bc3bfb78cc471dff2e5532d02543fc9fe92ea149da19976b50ca5b853c258caa": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-01T09:43:39.631373+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Get in losers, we're building AI",
-    "title_norm": "get in losers were building ai"
   },
   "bc41677f0fa4edaafb8e502f0a465f01aa2bc1a08b9f1f033f4fec34138f8ea9": {
     "category": "community_signal",
@@ -108773,14 +108773,6 @@
     "source": "arXiv cs.CL",
     "title": "Self-Correcting Extraction from Handwritten Forms via External Verifiers",
     "title_norm": "selfcorrecting extraction from handwritten forms via external verifiers"
-  },
-  "e43c5fff712c1a32e64ea97ecb9ad7fff7a5328ad1a73ab3b0efb113d9d87ea9": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-01T09:43:39.631312+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Hetzner Inference API",
-    "title_norm": "hetzner inference api"
   },
   "e441e1dfe04a3ff4b9d68af6d730a7da08d955d69dce8170fcf2e759a5ccbe25": {
     "category": "research",
