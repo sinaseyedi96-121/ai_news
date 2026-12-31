@@ -3903,14 +3903,6 @@
     "title": "Australia Post Hacked",
     "title_norm": "australia post hacked"
   },
-  "07bbd68f7fe4dcf83d6d0a6d0382f510af86a29ed75199b0a20f330359481844": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-01T19:51:19.408786+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Harness optimization for AI agents in Strands Evals",
-    "title_norm": "harness optimization for ai agents in strands evals"
-  },
   "07c780df024274989a0f7ca05aefbec634f27712ab6a612a833ccac1c380f6b6": {
     "category": "research",
     "posted": false,
@@ -76640,8 +76632,8 @@
     "title_norm": "what do extra llm calls buy a breakeven analysis of voting discussion and cascades in financial numerical qa"
   },
   "_digest_state": {
-    "daily_digest_date": "2026-12-30",
-    "daily_digest_date_fa": "2026-12-30",
+    "daily_digest_date": "2026-12-31",
+    "daily_digest_date_fa": "2026-12-31",
     "weekly_digest_date": "2026-12-27",
     "weekly_digest_date_fa": "2026-12-27"
   },
@@ -78237,14 +78229,6 @@
     "source": "arXiv cs.CL",
     "title": "Speech-LLM for Faithful Disfluency-aware L2 Transcription",
     "title_norm": "speechllm for faithful disfluencyaware l2 transcription"
-  },
-  "a3378f99c2f0caeb36af280353ec4c9f858634ab5e8b856f5f6219c2976f54de": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-01T19:51:19.408859+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "New York Governor Kathy Hochul signs ban on AI chatbot toys",
-    "title_norm": "new york governor kathy hochul signs ban on ai chatbot toys"
   },
   "a337fba42b7b4f42d615e2cf84f0b9086b2f59c3ed0fcab44188e1ad3c7c0975": {
     "category": "community_signal",
@@ -119325,6 +119309,14 @@
     "source": "Hacker News Frontpage",
     "title": "Show HN: GitHub Unwrapped \u2013 any GitHub profile as an animated story, no login",
     "title_norm": "show hn github unwrapped any github profile as an animated story no login"
+  },
+  "fb76d997eb167cf0c2e3ff9d47d66f7fe80b35c6a8291421b226a517568405a9": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2026-12-31T20:10:55.862625+00:00",
+    "source": "Hacker News Frontpage",
+    "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+    "title_norm": "anchorsort simple stable inplace on log n sorting"
   },
   "fb7af1fe1ae44862e29d53abf2fc25b9978c0b2806cf7949c5f6924312aeb7c1": {
     "category": "tech_news",
