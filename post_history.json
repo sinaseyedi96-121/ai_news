@@ -2695,14 +2695,6 @@
     "title": "The Art of the Holzhausen",
     "title_norm": "the art of the holzhausen"
   },
-  "056fa1be8b007179adb80b90d1ac4c47958496298b5db7dd0a8bae4003335278": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-12-02T14:54:43.537041+00:00",
-    "source": "The Verge AI",
-    "title": "OpenAI just dropped the cost of Dots by $80 a month",
-    "title_norm": "openai just dropped the cost of dots by 80 a month"
-  },
   "0572c0921715ea4aa031f6230d9badfbecdd57234f66584a64b75aba78dd1a45": {
     "category": "research",
     "posted": false,
@@ -14822,6 +14814,14 @@
     "source": "arXiv cs.AI",
     "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
     "title_norm": "parasiticfree threefrequency laws for positive relaxation ports"
+  },
+  "1ef791d1e9fcd5811d2f17f750b7b031a2f982b81a91a0eb877a771794705a5e": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2027-01-01T15:10:17.362927+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Catching AI agent failures before the first line of code",
+    "title_norm": "catching ai agent failures before the first line of code"
   },
   "1f00df3dd3cc8fd1afc156204b52212c7adfa6f882828e4ca18ac6585d97bc97": {
     "category": "research",
@@ -32319,14 +32319,6 @@
     "title": "When Predictive Weights Look Causal: An Audit Protocol for Interpretability-Based Discovery",
     "title_norm": "when predictive weights look causal an audit protocol for interpretabilitybased discovery"
   },
-  "42a2e308ebe30f1508c74360fec844491295b108c80e15a81b36852537738b9b": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-02T14:54:43.537101+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "The Perfect Storm: Advent of Code, AI and Formal Methods",
-    "title_norm": "the perfect storm advent of code ai and formal methods"
-  },
   "42bcd7ee947df9a63000c7fa2bb66c4628c31dfd6d79047327d40991d2648b80": {
     "category": "research",
     "posted": false,
@@ -38774,6 +38766,14 @@
     "source": "Hacker News AI keyword",
     "title": "Show HN: Japan AI List, an Automatic Tracker and Directory of Japan's AI Market",
     "title_norm": "show hn japan ai list an automatic tracker and directory of japans ai market"
+  },
+  "5061ef521fbd6e5492951e75409f9f70e89a42b0daea29b723d9e1c2161ba3fc": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2027-01-01T15:10:17.362944+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Rogue AI Agent Incidents of 2026",
+    "title_norm": "rogue ai agent incidents of 2026"
   },
   "506897dade422ccdb2eef219fd385777b3978c7220c144574ccfc667c6a07834": {
     "category": "tech_news",
@@ -56910,6 +56910,14 @@
     "source": "Hacker News AI keyword",
     "title": "Mental Models for Building with AI",
     "title_norm": "mental models for building with ai"
+  },
+  "76827ba187889bec73b47d2bb6f1c6c7e8c138728ba8a165b3bd26a2fc5e75d0": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2027-01-01T15:10:17.362849+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+    "title_norm": "silicon valleys obsession with ai looks a lot like religion 2024"
   },
   "768514e348b6eb89b0431e133bf47b4a2e4c60d139fce0961e5cb36e370fdd61": {
     "category": "research",
@@ -76379,7 +76387,7 @@
     "posts_today_by_category": {}
   },
   "_publish_state": {
-    "last_slot": "2027-01-01-14"
+    "last_slot": "2027-01-01-16"
   },
   "_queue": [],
   "a0028e1867d01d28e7c8deef307a764428f24e730131639b2ebf88b2a4addcf2": {
@@ -103021,6 +103029,14 @@
     "source": "OpenAI News",
     "title": "How Ropes & Gray is developing AI for transactional diligence",
     "title_norm": "how ropes gray is developing ai for transactional diligence"
+  },
+  "d94a589cff4e13a22efafa4cb3ea4d795134fde530c8f7652df57295b329bfb7": {
+    "category": "community_signal",
+    "posted": false,
+    "seen_at": "2027-01-01T15:10:17.362956+00:00",
+    "source": "Hacker News AI keyword",
+    "title": "Should Frontier AI Be Regulated Like Weapons?",
+    "title_norm": "should frontier ai be regulated like weapons"
   },
   "d94a9a2c2f8cc1b4fbd7683be405645f831d74da5992a0179af44eb43cadd619": {
     "category": "research",
