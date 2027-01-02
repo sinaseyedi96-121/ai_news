@@ -271,14 +271,6 @@
     "title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
     "title_norm": "beyond source records benchmarking memory control in llm agents"
   },
-  "00a89ea9bfd30c70d6a0ad6b5f300a522fc63ae0c3c8f54adb9b81e5b255537c": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274588+00:00",
-    "source": "arXiv cs.CL",
-    "title": "InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence",
-    "title_norm": "infixv1 new progressive training paradigm towards costefficient frontier intelligence"
-  },
   "00a9e9f8f0a85d7d892f4b8b365c2d20151965b08195553a46cddffc9e5b82dc": {
     "category": "research",
     "posted": false,
@@ -1358,14 +1350,6 @@
     "source": "arXiv cs.AI",
     "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
     "title_norm": "mind and hand unifying visual imagination and tool use for visual reasoning"
-  },
-  "028ebcc322b2ec79c9b1510c5a2a47ddfc1d3ea9871ebcf16e61dc73d5908783": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273146+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Far, Not Just Long: What Limits Long-Context Speculative Decoding",
-    "title_norm": "far not just long what limits longcontext speculative decoding"
   },
   "029325e8d4e6515c4cf7751bb9e618c94458258f1d1ffa7db7d0ec944bc89595": {
     "category": "research",
@@ -3895,14 +3879,6 @@
     "title": "Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models",
     "title_norm": "argument strength at scale bayesian relevance vs conditional probability in large language models"
   },
-  "07a782914e130292221409b24732a3e5a88fb566fa52293180eab00c48272194": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273613+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context",
-    "title_norm": "guardrailing in context how agentic behavior with policy design protects users in context"
-  },
   "07aa5a8a45a2217e5772972678fa56c02f77d49321e968f0a655c7418e20c696": {
     "category": "official_labs",
     "posted": false,
@@ -4271,22 +4247,6 @@
     "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
     "title_norm": "dune director says theres no ai in the film"
   },
-  "086612b20954f2857ed4a32c1a93bff114f91def81570904313c68f6ebc6f9a6": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273599+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Identifiability of LLaMA-style decoders",
-    "title_norm": "identifiability of llamastyle decoders"
-  },
-  "0867f7c3bcbe4e3b4c8c697099d2113f1d1aa5d33d79d2d53020d12350931409": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274523+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Multi-Agent Harness Optimization Across Node, Edge, and Graph",
-    "title_norm": "multiagent harness optimization across node edge and graph"
-  },
   "0869366599d4b2be7335601e8463f98537cee73e0300d302c555ebcf65c7c896": {
     "category": "community_signal",
     "posted": false,
@@ -4422,14 +4382,6 @@
     "source": "arXiv cs.AI",
     "title": "When Seeing Overrides Hearing: Mitigating Visual Dominance and Cross-Modal Hallucination in Audio-Visual LLMs",
     "title_norm": "when seeing overrides hearing mitigating visual dominance and crossmodal hallucination in audiovisual llms"
-  },
-  "08a181301b42e538fecd18bfddcbfba70edfea33cce374aa993d9b06cb18c490": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272823+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs",
-    "title_norm": "remember me enhancing longterm character persistence in llmgenerated stories using knowledge graphs"
   },
   "08a920a8718fa0e5ddc9511bfb9fe361d25d11452b117b867912f18e421ca55c": {
     "category": "official_labs",
@@ -5143,14 +5095,6 @@
     "title": "Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy",
     "title_norm": "evaluating llm translation into firstorder logic surface similarity and prover accuracy"
   },
-  "09e5fb682505fa6c160cbcd05466693870b0a7a0d02127605552dec53f6ee3c1": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275462+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "OpenAI warns employees not to use AI on factoring, discrete log, crypto math",
-    "title_norm": "openai warns employees not to use ai on factoring discrete log crypto math"
-  },
   "09e9b5695c6008bca49d872a2af3f721259561ccc1345da51836623f83ecad5a": {
     "category": "community_signal",
     "posted": false,
@@ -5398,14 +5342,6 @@
     "source": "OpenAI News",
     "title": "Building a data-driven, efficient culture with AI",
     "title_norm": "building a datadriven efficient culture with ai"
-  },
-  "0a6809a81b233d8628ece0aa42421300c86e43476dfd7fbf0f1e3e4395d4a7f2": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274777+00:00",
-    "source": "arXiv cs.CL",
-    "title": "SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging",
-    "title_norm": "sleepvlm a rulegrounded visionlanguage model for auditable sleep staging"
   },
   "0a6b5e016a44c4e7a45c1dfe7b9ac94101618c055984fa51054957980cc5a92f": {
     "category": "community_signal",
@@ -5815,14 +5751,6 @@
     "title": "IG-Search: Step-Level Information Gain Rewards for Search-Augmented Reasoning",
     "title_norm": "igsearch steplevel information gain rewards for searchaugmented reasoning"
   },
-  "0b3a846de0b6f819a7fa4535e20440fe2276af04d18012b5ece3d745fd88f44b": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274315+00:00",
-    "source": "arXiv cs.CL",
-    "title": "PhantomBench: Benchmarking the Non-existential Threat of Language Models",
-    "title_norm": "phantombench benchmarking the nonexistential threat of language models"
-  },
   "0b3bb9ee029b76221ad8280a48feb94c65be98925597988bcf7dd1d3a5489370": {
     "category": "official_labs",
     "posted": false,
@@ -6198,14 +6126,6 @@
     "source": "Hacker News AI keyword",
     "title": "Stop the AI Race",
     "title_norm": "stop the ai race"
-  },
-  "0c1bcdebce571acb333c6d8063912c05852b739aa6b34ba618e660513e7c46ca": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273009+00:00",
-    "source": "arXiv cs.CL",
-    "title": "SHEMA: Learning to Listen with Temporal-Depth Prefixes for Frozen SpeechLLMs",
-    "title_norm": "shema learning to listen with temporaldepth prefixes for frozen speechllms"
   },
   "0c2934ef966014941d1026348c0a3a82a029769a0eacc0d0c648e42d45b3e54e": {
     "category": "research",
@@ -6679,14 +6599,6 @@
     "title": "RTSGameBench: Evaluating VLMs for Strategic Reasoning in Game Environments",
     "title_norm": "rtsgamebench evaluating vlms for strategic reasoning in game environments"
   },
-  "0d2660735665c475fd678b1eedafa08625f21f070026ec928c4037d663ae6ba0": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275209+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "We moved 1.7 TB off pgvector to our own Rust search engine",
-    "title_norm": "we moved 17 tb off pgvector to our own rust search engine"
-  },
   "0d297090385ad5a7245151aa36b61200b4bbf9fa9e2ae1ab47c6dc913703fe4d": {
     "category": "official_labs",
     "posted": false,
@@ -7071,14 +6983,6 @@
     "title": "What Comes Next? Teens Learning About and Designing Markov Chains Through Unplugged AI Activities",
     "title_norm": "what comes next teens learning about and designing markov chains through unplugged ai activities"
   },
-  "0dfd6fcf1b4cacf15ac1d5f253b17b1c2278c45290131c7b4f6c794677918a4a": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272939+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
-    "title_norm": "distilling modelinherent reasoning circuit for large language models"
-  },
   "0e095a915d6bcb342bef5be23ca05905a3324ca750aa1a5abadd2887629ae4ff": {
     "category": "official_labs",
     "posted": false,
@@ -7086,14 +6990,6 @@
     "source": "Google DeepMind Blog",
     "title": "Co-Scientist: A multi-agent AI partner to accelerate research",
     "title_norm": "coscientist a multiagent ai partner to accelerate research"
-  },
-  "0e0c4d13ca85ba85ae085f518235b5ffff1f969a0160e0bd91cfb13688189054": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275019+00:00",
-    "source": "arXiv cs.CL",
-    "title": "PaperAnchor: Trust the Writing Agent, Recompute Its Numbers",
-    "title_norm": "paperanchor trust the writing agent recompute its numbers"
   },
   "0e0f1db2fe1ccfebe74c678183e7a96c281fc2616349c2efd0f631324dd3f025": {
     "category": "community_signal",
@@ -7399,14 +7295,6 @@
     "title": "People selectively humanize AI speakers during speech comprehension",
     "title_norm": "people selectively humanize ai speakers during speech comprehension"
   },
-  "0ebc61e33958e28f140b5cdc6a2b26466b002fdc9e555566b9e6a6ca09e04498": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273536+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
-    "title_norm": "language models under false lean 4 reports initial decisions and final proofs"
-  },
   "0ec1aa4d25c6af09dde1efad23e4142b543a621671636338947442477e238914": {
     "category": "official_labs",
     "posted": false,
@@ -7654,14 +7542,6 @@
     "source": "OpenAI News",
     "title": "Introducing ChatGPT Images 2.0",
     "title_norm": "introducing chatgpt images 20"
-  },
-  "0f6aee44e6d676ed81a80a3a65a8f6fa2c7d43b16c7413d148f820e9354eeebc": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275104+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
-    "title_norm": "jiga yc w21 is hiring staff product manager to make manufacturing great again"
   },
   "0f76600caa99059710d1fe377d2db2601f72b0caff86b80a3529ed45aacf26c9": {
     "category": "community_signal",
@@ -10079,14 +9959,6 @@
     "title": "URLdn \u2013 A URL shortener with a built-in AI analyst",
     "title_norm": "urldn a url shortener with a builtin ai analyst"
   },
-  "1499759d0421415ce4c84066a547cfc347eee200850f859ddac763e4bcfd8f4c": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274905+00:00",
-    "source": "arXiv cs.CL",
-    "title": "BEACON: Behavior-Anchored Cross-Source Knowledge Graph Construction for Cyber Threat Intelligence",
-    "title_norm": "beacon behavioranchored crosssource knowledge graph construction for cyber threat intelligence"
-  },
   "149d1adbdffa59459917f28957190892eb69c3ee7604700a2cb77e6c3bc66c0f": {
     "category": "community_signal",
     "posted": false,
@@ -10366,14 +10238,6 @@
     "source": "arXiv cs.AI",
     "title": "Locking and Unlocking Modules: Contextual Inference From Motor Learning for Adaptive Agents",
     "title_norm": "locking and unlocking modules contextual inference from motor learning for adaptive agents"
-  },
-  "1555059504bad14c1d1ec987e9e165482149054b9a62af502dbdfda2ab167ba6": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275511+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Let me be clear: AI is a national emergency",
-    "title_norm": "let me be clear ai is a national emergency"
   },
   "155505a63da20a8588942102648acf87f279f1757e0534861c9feb127c19cd72": {
     "category": "community_signal",
@@ -12223,14 +12087,6 @@
     "title": "Why Google's search chief insists AI is 'best thing that's ever happened'",
     "title_norm": "why googles search chief insists ai is best thing thats ever happened"
   },
-  "18bddd4a039f9f0cceb22af34e7f50e58513fda9a4faeda33d52bfd6baf1a577": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272840+00:00",
-    "source": "arXiv cs.CL",
-    "title": "LLMs Probe, Experts Decide: Disagreement-Guided Taxonomy Refinement",
-    "title_norm": "llms probe experts decide disagreementguided taxonomy refinement"
-  },
   "18bf79a5bb7e32b8000f4b7f7c41933187a3a1e8ebd7c66893b24554b77f3a2f": {
     "category": "research",
     "posted": false,
@@ -13823,14 +13679,6 @@
     "title": "EliseAI improves housing and healthcare efficiency with AI",
     "title_norm": "eliseai improves housing and healthcare efficiency with ai"
   },
-  "1c6ba9802ba065dfd705e899c0d3d540ca4b0e573f1e9594a87377cd79faf2ca": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272956+00:00",
-    "source": "arXiv cs.CL",
-    "title": "UI-Redline-bench: A Benchmark for Web UI Code Modification based on Redline Instructions",
-    "title_norm": "uiredlinebench a benchmark for web ui code modification based on redline instructions"
-  },
   "1c6c6493915a8db810d8342ab4a908a54660c46a117aa5b750229a25c55aa2d9": {
     "category": "research",
     "posted": false,
@@ -14127,14 +13975,6 @@
     "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
     "title_norm": "decodingtrustlab a unified redteaming platform for scientific llm agents"
   },
-  "1d1a8606687c46c78f141e0227757d96d3b133e6b2ae17e16717efb969d3306d": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273762+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Nuqta OCR: Open Vision-Language Models for Arabic Document OCR with Faithful Diacritics (Tashkeel)",
-    "title_norm": "nuqta ocr open visionlanguage models for arabic document ocr with faithful diacritics tashkeel"
-  },
   "1d1ac97a4468ca1880e8ed3eb8e211c5a52e05c84ea4442e467d16325a52ab9d": {
     "category": "research",
     "posted": false,
@@ -14246,14 +14086,6 @@
     "source": "arXiv cs.AI",
     "title": "Trace Bilevel Skills: Learning Reusable Agent Skills from Execution Traces",
     "title_norm": "trace bilevel skills learning reusable agent skills from execution traces"
-  },
-  "1d520644d4e8b6d47d8e3bd6e5b720649382975ecc8d306323b55409dd7e4b16": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275240+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: NexusTools \u2013 Local-first AI workspace for Markdown, PDFs, and text",
-    "title_norm": "show hn nexustools localfirst ai workspace for markdown pdfs and text"
   },
   "1d55fe5cd51ff137edd7a2e923cf8f1b9dab07ea86777e7275768a046bdc5b43": {
     "category": "research",
@@ -14510,14 +14342,6 @@
     "source": "OpenAI News",
     "title": "Solving complex problems with OpenAI o1 models",
     "title_norm": "solving complex problems with openai o1 models"
-  },
-  "1dcdc41633964ccb39b6dd3bc87731996bb61f33358829f0097f2652d4a9da92": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274120+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Measuring Human Values in Text With Classifiers: Decision Rules, Bias, and Group Comparisons",
-    "title_norm": "measuring human values in text with classifiers decision rules bias and group comparisons"
   },
   "1dcea8b0f8acab144d9449d9a882270327a9c7315cef0dad2195f7c1e05184af": {
     "category": "official_labs",
@@ -15534,14 +15358,6 @@
     "source": "TechCrunch AI",
     "title": "Nori launches an AI agent to help families manage their everyday lives",
     "title_norm": "nori launches an ai agent to help families manage their everyday lives"
-  },
-  "1fef03c544d614482880883574dc84b0161631f6f60b187874f4e64d2bcca16f": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273297+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
-    "title_norm": "recurloop transformer superposition across depth and tokens"
   },
   "1ff0cc7fbaf51104b975174e77ebab4182418cc6ecd8ad4f6d7447edc9c4e3b5": {
     "category": "research",
@@ -16646,14 +16462,6 @@
     "source": "arXiv cs.CL",
     "title": "ActionCap: Robot Action Logs as Free Supervision for Motion Captioning",
     "title_norm": "actioncap robot action logs as free supervision for motion captioning"
-  },
-  "222fa5b3eebebf182026525e3c3fc3f9ba31c45db1207c8bd399a3a196deb0d9": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273711+00:00",
-    "source": "arXiv cs.CL",
-    "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
-    "title_norm": "programgen scalable environment construction for longhorizon coding agents"
   },
   "223644b46c70e3346b076347efabc1b0f5268cb71ce022737046d1c12a8a1abf": {
     "category": "research",
@@ -17846,14 +17654,6 @@
     "source": "Hacker News Frontpage",
     "title": "Yes, P-256 is probably cooked",
     "title_norm": "yes p256 is probably cooked"
-  },
-  "24afdf24747d2e5c780aba27668ed2bf1c93dcfb2e027e46ce04e1eb059ce38d": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273436+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Variable-size Discovery and Representation of Atomic Propositions",
-    "title_norm": "variablesize discovery and representation of atomic propositions"
   },
   "24b01e22dbf01a8d4dbb2d2a8228ae9f767e83ddfd834d162ceedd85262642de": {
     "category": "research",
@@ -19319,14 +19119,6 @@
     "title": "OpenCode lets AI agents bypass file permissions and calls it a feature request",
     "title_norm": "opencode lets ai agents bypass file permissions and calls it a feature request"
   },
-  "27a94ae3e04dac3678ead9acc687d6071a490bb440b2ebd74481d5f3f0d97512": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274218+00:00",
-    "source": "arXiv cs.CL",
-    "title": "What Single-Prompt Accuracy Misses: A Multi-Variant Reliability Audit of Language Models",
-    "title_norm": "what singleprompt accuracy misses a multivariant reliability audit of language models"
-  },
   "27b050353d8f91ed1bedc663efde40ed29e9b0b4f2f9af888e33cb0c3bb70e5c": {
     "category": "research",
     "posted": false,
@@ -20158,14 +19950,6 @@
     "source": "Hacker News Frontpage",
     "title": "1Password Autofill Leaked Name, Email and Card Digits",
     "title_norm": "1password autofill leaked name email and card digits"
-  },
-  "29451cfad35c65c6713a33b409421b06941857224277c024a75bdcf8b6cb0593": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272539+00:00",
-    "source": "OpenAI News",
-    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-    "title_norm": "how godaddy brings openai daybreak into everyday security work"
   },
   "2947d1006b0c4d61a69c0efa7f6cbb4bda0fe83f8a593cc0d4a80b295dd21fe9": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
@@ -22479,14 +22263,6 @@
     "title": "SPQR: A Multi-Dimensional Benchmark for Safety Alignment under Benign Model Adaptation",
     "title_norm": "spqr a multidimensional benchmark for safety alignment under benign model adaptation"
   },
-  "2dc482b578bd272e17df6533a5b1d1367ee286e2bf0991279ca1444507590bbd": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274922+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Base Models Can Reason By Taking a Cue From Training Data",
-    "title_norm": "base models can reason by taking a cue from training data"
-  },
   "2dc5130df4849057326437c85f3bc797c88800abd9b6bc530ca75130821dfedb": {
     "category": "research",
     "posted": false,
@@ -22847,14 +22623,6 @@
     "title": "Collaborative Autonomy under Limited Communication: Planning, Reasoning, and Multi-Agent Coordination",
     "title_norm": "collaborative autonomy under limited communication planning reasoning and multiagent coordination"
   },
-  "2e7b0bff066f6180e69295cc7fa2e71925b7d8e1975a4d2e095ea30c82fe7cf6": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273164+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Where Language Lives: Investigating Code-Switching Across Modalities in Small Vision-Language Models",
-    "title_norm": "where language lives investigating codeswitching across modalities in small visionlanguage models"
-  },
   "2e7e9e4f8d7cdda23c289ad40dbe666a449f3f614d0453d4ff5831ae53865217": {
     "category": "research",
     "posted": false,
@@ -23054,14 +22822,6 @@
     "source": "TechCrunch AI",
     "title": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
     "title_norm": "openais skydive offers highspeed voicecontrolled computer use"
-  },
-  "2eec508ad0187cf226690050988a2235d90bdbb8035c21cbdd7d927b6f26cd75": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274299+00:00",
-    "source": "arXiv cs.CL",
-    "title": "SLMJury: Can Small Language Models Judge as Well as Large Ones?",
-    "title_norm": "slmjury can small language models judge as well as large ones"
   },
   "2eec5fb0bdd4c61fdaecb28758e61adb21681fe030ca7985c52d24049eb4ea7e": {
     "category": "research",
@@ -23286,14 +23046,6 @@
     "source": "arXiv cs.AI",
     "title": "GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation",
     "title_norm": "gcfsim learning goalconditioned functional similarity for mobile gui navigation"
-  },
-  "2f6834fb8633af1158246307303482bbb5e54e084340c6c2c67e1f5c4ed70a9f": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275071+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency",
-    "title_norm": "benchmarking small language models for legal retrievalaugmented generation structural validity citation compliance and inference efficiency"
   },
   "2f6cc7e98030c2576f746a1c9186baad2cca49057b317429e8131d62b962902a": {
     "category": "community_signal",
@@ -25103,14 +24855,6 @@
     "title": "eIQ Neutron: Redefining Edge-AI Inference with Integrated NPU and Compiler Innovations",
     "title_norm": "eiq neutron redefining edgeai inference with integrated npu and compiler innovations"
   },
-  "32fbad47c17812d0637833f62079978ddf4dca0a65cd3a072e7eb5e4e7a76257": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275316+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: I built an AI website generator with 38 minutes of human input",
-    "title_norm": "show hn i built an ai website generator with 38 minutes of human input"
-  },
   "32feadad0e1c696cf0d33941d113d76fb9573835b6bc2bc125b41416cabe3eb7": {
     "category": "research",
     "posted": false,
@@ -25999,14 +25743,6 @@
     "title": "The AI graveyard: a running list of projects and startups that didn\u2019t make it",
     "title_norm": "the ai graveyard a running list of projects and startups that didnt make it"
   },
-  "34caacbddef9f35266adbc96195d7d0f807dffac9a80ab95769b54127eba0e6a": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272974+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Paired Evaluation of Reader- and Question-Level Response Information for Eye-Tracking-Based Reading-Comprehension Prediction",
-    "title_norm": "paired evaluation of reader and questionlevel response information for eyetrackingbased readingcomprehension prediction"
-  },
   "34ccae7a4f7efc09417bea4e0cb9a827171efbeddff737f6ee4cb76259fde966": {
     "category": "research",
     "posted": false,
@@ -26815,14 +26551,6 @@
     "title": "Strengthening cyber resilience as AI capabilities advance",
     "title_norm": "strengthening cyber resilience as ai capabilities advance"
   },
-  "36659ee0277beac69a2d57ec9b5fc979ba19f5b9315b5805db80776c57fea949": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273043+00:00",
-    "source": "arXiv cs.CL",
-    "title": "RLEF: Reinforcement Learning from Ecosystem Feedback for LLM-Powered Industrial Retrieval",
-    "title_norm": "rlef reinforcement learning from ecosystem feedback for llmpowered industrial retrieval"
-  },
   "366e647eb4ad9d878e2117e85b663130a98de33c8488b3ce8bf99344ef8da8db": {
     "category": "community_signal",
     "posted": false,
@@ -27118,14 +26846,6 @@
     "source": "Hacker News Frontpage",
     "title": "Show HN: D20 Bench \u2013 Code-Graded Benchmark for LLMs as 5E Game Masters",
     "title_norm": "show hn d20 bench codegraded benchmark for llms as 5e game masters"
-  },
-  "3723a98e63324d1f565f63c028f6d7910ccf8dc34f164b134cc914bab1656544": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272768+00:00",
-    "source": "arXiv cs.CL",
-    "title": "LIM-Fuse: Automatic Lexical Hate Speech Detection through Anchor Identification and Multi-Source Fusion",
-    "title_norm": "limfuse automatic lexical hate speech detection through anchor identification and multisource fusion"
   },
   "372432e5739f9af51d084b01c325e11286a1a76a73d31f92eb48597fa7f5c432": {
     "category": "community_signal",
@@ -27591,14 +27311,6 @@
     "title": "How Diplomats See the World",
     "title_norm": "how diplomats see the world"
   },
-  "3816f0046d4a61e9a31d7bc7e9a741abf2b2c92a584b6c52f7d9845034bfd0fa": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273827+00:00",
-    "source": "arXiv cs.CL",
-    "title": "MedInstructBench: Vision-Audio-Language Benchmark Towards Procedural Step Segmentation and Captioning in Medical Instructional Videos",
-    "title_norm": "medinstructbench visionaudiolanguage benchmark towards procedural step segmentation and captioning in medical instructional videos"
-  },
   "3817147a6457b6fa5b20d1e2ceb3ca37cc61c1e721b443f4e09ec8e30294fbdd": {
     "category": "research",
     "posted": false,
@@ -27950,14 +27662,6 @@
     "source": "arXiv cs.AI",
     "title": "Beyond the Prompt Ceiling: Cost-Aware Edge-Cloud LLM Collaboration",
     "title_norm": "beyond the prompt ceiling costaware edgecloud llm collaboration"
-  },
-  "38ebc73222dbcda8758e7571c61b281ac2293c932282dea082f8a426f108b1c0": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275053+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
-    "title_norm": "pushing the error frontier recursive selfimprovement of longhorizon agents via frontieraligned selfdistillation"
   },
   "38ecc9cd9f7ba6672a5742e469387aa79e95507bbb350183f38ef1d649368400": {
     "category": "community_signal",
@@ -28719,14 +28423,6 @@
     "title": "Thailand to charge $13 entry fee",
     "title_norm": "thailand to charge 13 entry fee"
   },
-  "3a93e9178882a3c807138cbd4d0eb73ad47dd15a37253829103f7a786a4b0f5b": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272648+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Dissociating word retrieval from semantic control in lesioned language models",
-    "title_norm": "dissociating word retrieval from semantic control in lesioned language models"
-  },
   "3a98aa2d259b251ca53b20297a9a07e112609af511426013216e9d63db238ebc": {
     "category": "community_signal",
     "posted": false,
@@ -29463,14 +29159,6 @@
     "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
     "title_norm": "multifactor yc f25 is hiring an agent infrastructure engineer in san francisco"
   },
-  "3bf30f2daecb00aa81d3355212aae2f7fe83d452a1f3c296af254f432194271b": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272923+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Distilling Language Knowledge Across Generative Processes",
-    "title_norm": "distilling language knowledge across generative processes"
-  },
   "3bf3dd2118c3ff4f62e792ceb13309f98a34b74782d2580c7679ee65751b7a0d": {
     "category": "research",
     "posted": false,
@@ -29983,14 +29671,6 @@
     "title": "Geometric and algebraic inference in humans and neural networks",
     "title_norm": "geometric and algebraic inference in humans and neural networks"
   },
-  "3d13c67d891da6bf3c90f92c5b831db2642a371ff2c570ddc50e54081e7025fd": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273586+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Auditing VideoQA Benchmarks",
-    "title_norm": "auditing videoqa benchmarks"
-  },
   "3d13c9453cfade3d49e38bafe73d28ac7d1207c66715976bb7f41c8218dd5927": {
     "category": "official_labs",
     "posted": false,
@@ -30030,14 +29710,6 @@
     "source": "arXiv cs.AI",
     "title": "Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments",
     "title_norm": "explicit intelligence scaling realtime and closedloop codeaspolicies for robot deployments"
-  },
-  "3d1d62dd13ccac83d808dacab19a887f626fcbae0f055808bb130e6dff28a744": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274488+00:00",
-    "source": "arXiv cs.CL",
-    "title": "We Are What We Remember: Mental-State-Driven Memory for Long-Term Character Dialogue",
-    "title_norm": "we are what we remember mentalstatedriven memory for longterm character dialogue"
   },
   "3d1ee8dbb3feb09caeaa324b7ea28398da058eee99d1b0d15fc90d8d20137e91": {
     "category": "community_signal",
@@ -30206,14 +29878,6 @@
     "source": "arXiv cs.AI",
     "title": "IsoCal-TTA: Label-Free Online Calibration for Test-Time Adaptation (Student Abstract)",
     "title_norm": "isocaltta labelfree online calibration for testtime adaptation student abstract"
-  },
-  "3d53e8506e743a6f30cf77bca269e26c2c9bcb2d3c323d05bafa387c1243a26e": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275194+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "After a year of tinkering, my factory is finally running smoothly",
-    "title_norm": "after a year of tinkering my factory is finally running smoothly"
   },
   "3d53e88a6c7990a48646e2666fccf9e73c1c6b4091ab1824cf7e438cc0bbf7d5": {
     "category": "research",
@@ -32039,14 +31703,6 @@
     "title": "SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages",
     "title_norm": "spaleu measuring multilingual alignment with minimal pairs in twelve european languages"
   },
-  "41235fa2fee131f6386bf5a3d43669934c49f06f8cd5df5c10166ffb926a729f": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273264+00:00",
-    "source": "arXiv cs.CL",
-    "title": "DISSENT: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control",
-    "title_norm": "dissent breaking false consensus in multiagent debate via evidencegrounded adaptive control"
-  },
   "41247d15400336ce093869c19b98b8df7b94734c19e330d0d0d0f4a9492b7685": {
     "category": "research",
     "posted": false,
@@ -32543,14 +32199,6 @@
     "title": "Context as Action: Composable Language Interventions for Time-Series World Models",
     "title_norm": "context as action composable language interventions for timeseries world models"
   },
-  "4225d8e77be35d0964bad58d24da4fad993d110fdab47f8dbf239dff13e5cc43": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274505+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Can RAG-Based QA Stay Neutral? Selective Amplification of Informational Bias over Politically Framed Sources",
-    "title_norm": "can ragbased qa stay neutral selective amplification of informational bias over politically framed sources"
-  },
   "42398a2bb1305a4303b7c5a026d7461c815f7c7122af5a2886a5a2324389e9d0": {
     "category": "research",
     "posted": false,
@@ -32638,14 +32286,6 @@
     "source": "arXiv cs.AI",
     "title": "AI as Additional Intelligence: A Measurable Standard for Human Augmentation",
     "title_norm": "ai as additional intelligence a measurable standard for human augmentation"
-  },
-  "4259180270f637cd58e03f62511ba23936fc361707679c4b880f6cb30bd7b1ed": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275430+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
-    "title_norm": "show hn heyatom turning coding agent into a voice ai assistant"
   },
   "4261222e5288c1b5b20c8334390a012773e68674c8ec1c8aa23b63211d5a2d6d": {
     "category": "research",
@@ -32822,14 +32462,6 @@
     "source": "arXiv cs.CL",
     "title": "Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations",
     "title_norm": "auditing prosodic faithfulness in audiollm speech emotion explanations"
-  },
-  "430eb142892917139fd8d04892bf90b1772b9596574b8a72086ca5f01f25fbef": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274539+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Suppressed or Absent? A Statistical Test for Language Model Unlearning",
-    "title_norm": "suppressed or absent a statistical test for language model unlearning"
   },
   "4310cc758c5aeec9ff571484bded8a66748ce0c9daa2ec1b783ad4602f965494": {
     "category": "research",
@@ -33335,14 +32967,6 @@
     "title": "Learning the Cost of Reliable Inference",
     "title_norm": "learning the cost of reliable inference"
   },
-  "43ea29e1b28fcffcc18010db0f7e9c3104829c216286fcae21ba6f224f165544": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275150+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Jeff Dean's startup raises $1.2B",
-    "title_norm": "jeff deans startup raises 12b"
-  },
   "43ead83a8349b8c9c8cbae9a7a78e29ffade383f8e667d65f514ac7f8ab82051": {
     "category": "research",
     "posted": false,
@@ -33406,14 +33030,6 @@
     "source": "OpenAI News",
     "title": "How to connect AI usage to business value",
     "title_norm": "how to connect ai usage to business value"
-  },
-  "44124d1e0dab209c3b8d22a555b4f20ddf985ca1466f55bb14f8df21333f2a78": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273330+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning",
-    "title_norm": "beyond standard greek adapting whisper for greek dialects through curriculum multitask learning"
   },
   "441858ac4c6f0a1c6b8267cc44882cb62a279c52ba7335a5de4b365194f2861e": {
     "category": "community_signal",
@@ -34726,14 +34342,6 @@
     "source": "arXiv cs.AI",
     "title": "Deciding before AI advice: Greater perceived ownership, no later advantage in health-claim verification",
     "title_norm": "deciding before ai advice greater perceived ownership no later advantage in healthclaim verification"
-  },
-  "46f3c113fa88ae68aaf467b41cffef372cb1e91f691d52cd9f622e9c87a2bb17": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273126+00:00",
-    "source": "arXiv cs.CL",
-    "title": "One Token Flips the Verdict: Hypergraph Propagation and State Readout Dissociate in Selective Belief Revision",
-    "title_norm": "one token flips the verdict hypergraph propagation and state readout dissociate in selective belief revision"
   },
   "46f5e3ed71e74f41e1d71da711ac9f2a334c2d747cf325458c340a7530c13655": {
     "category": "research",
@@ -37263,14 +36871,6 @@
     "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
     "title_norm": "omniplexrl context compaction for native omnimodal agentic reinforcement learning"
   },
-  "4c711ace013735b88bfc81640721a056156d2e98392cbb05ddb45cf0e47b14f8": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274793+00:00",
-    "source": "arXiv cs.CL",
-    "title": "When Prompts Override Vision: Prompt-Induced Hallucinations in LVLMs",
-    "title_norm": "when prompts override vision promptinduced hallucinations in lvlms"
-  },
   "4c7a64b89a29d78bc5dda6dfd8fd7556c04c5fefb1b0374fb2b905b4c99659a4": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
     "posted": false,
@@ -37975,14 +37575,6 @@
     "title": "Industrial policy for the Intelligence Age",
     "title_norm": "industrial policy for the intelligence age"
   },
-  "4dbbe7aa1fb93c8105dc704baf483524d3ed1191504c644f644bce2dd5639431": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273198+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Counter with peace! Persona-guided Discrete Stochastic Processes for Conditioned Counterspeech Generation",
-    "title_norm": "counter with peace personaguided discrete stochastic processes for conditioned counterspeech generation"
-  },
   "4dbbee9a2b4f2ffe55b796ab35a7f02eb121f0ed273c89f1d5d348f67c6b1544": {
     "category": "research",
     "posted": false,
@@ -38150,14 +37742,6 @@
     "source": "arXiv cs.AI",
     "title": "Learning Task Completion: Unified Training for VLA and Egocentric Video",
     "title_norm": "learning task completion unified training for vla and egocentric video"
-  },
-  "4e14af171a5b0705623587b5a2343dc5480092d340425133dd35fa85d1d48ba9": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273486+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Catalytic P systems with one catalyst are computationally complete",
-    "title_norm": "catalytic p systems with one catalyst are computationally complete"
   },
   "4e15380ee7ce05b52ce0f9e57bdece7ab77b75b2f7ffc583299d1c50c253e6b0": {
     "category": "official_labs",
@@ -39183,14 +38767,6 @@
     "title": "What I learned about using AI to create a music video",
     "title_norm": "what i learned about using ai to create a music video"
   },
-  "50214190250e60860f82c2eedbe46347dd3fd89c1324860fc98a84edd60b7271": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274234+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Beyond LoRA vs. Full Fine-Tuning: Gradient-Guided Optimizer Routing for LLM Adaptation",
-    "title_norm": "beyond lora vs full finetuning gradientguided optimizer routing for llm adaptation"
-  },
   "5021e91c0d5247331ccb81fbc69dcf9b9df33a594f95e2a4dc525c34fd5acc32": {
     "category": "community_signal",
     "posted": false,
@@ -39655,14 +39231,6 @@
     "title": "EvoPart: An Open, Lightweight, and Strong Hypergraph Partitioner Evolved with LLM Coder",
     "title_norm": "evopart an open lightweight and strong hypergraph partitioner evolved with llm coder"
   },
-  "50f383144bdcac80f8428665da4000d627714e6ff438face4d7792653089d2fd": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274379+00:00",
-    "source": "arXiv cs.CL",
-    "title": "LightMem-Ego: Your AI Memory for Everyday Life",
-    "title_norm": "lightmemego your ai memory for everyday life"
-  },
   "50f519580dbcb53706e697afd8d6fa3c7db0556c9cd1fa2b37b43de2ff93a099": {
     "category": "research",
     "posted": false,
@@ -39918,14 +39486,6 @@
     "source": "arXiv cs.CL",
     "title": "ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA",
     "title_norm": "proofkv compiling complete evidence chains into reusable kv memory for structuredevidence qa"
-  },
-  "51a706b6e9791e8a18dc35f87ecdb199006bb9c2a8e5647856b7e95d618a9a00": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275089+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Time-Reversal On-Policy Distillation for Video LLMs",
-    "title_norm": "timereversal onpolicy distillation for video llms"
   },
   "51a741208226a7658724b7279c89dbffa5c9c6504c737c315a604e9cc3b0f475": {
     "category": "tech_news",
@@ -41455,14 +41015,6 @@
     "title": "Agentic AI for Automated Foundation Model Analysis in HEP",
     "title_norm": "agentic ai for automated foundation model analysis in hep"
   },
-  "5491146f004ed0943c66d5057f3539b8f3caff126817301f4e92981e3bdb218c": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275120+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Only 22% of new sites run WordPress",
-    "title_norm": "only 22 of new sites run wordpress"
-  },
   "54952978d3569e6a6023677975761612516816ed50ddef344f38bd320ca64d11": {
     "category": "research",
     "posted": false,
@@ -42559,14 +42111,6 @@
     "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
     "title_norm": "autosynthdata generating training data for enterprise agents"
   },
-  "56c93557d6e9104050a1f262ed2416236c4af4fde08bf8b2c80f61288d517bd6": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273629+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories",
-    "title_norm": "actions without reasons filling the reasoning gap in a largescale public dataset of real codingagent trajectories"
-  },
   "56c9784f343881429d2f27cf04eac2c077fa9bbfc3328e2fbb03eec6b745229d": {
     "category": "research",
     "posted": false,
@@ -42870,14 +42414,6 @@
     "source": "OpenAI News",
     "title": "Advancing the next era of national science",
     "title_norm": "advancing the next era of national science"
-  },
-  "577fbd4acb85f164dea65ca9a4a2d731345ed3940ddcd77bbb82d6d8523ae743": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272721+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Coh-Metrix for German: Development, Validation, and Cross-Linguistic Evaluation of a Multilevel Text Analysis Resource",
-    "title_norm": "cohmetrix for german development validation and crosslinguistic evaluation of a multilevel text analysis resource"
   },
   "5780555750b1313fda2b34050b3411b465b9380f5301802cf5ad4bf855f1340f": {
     "category": "research",
@@ -43679,14 +43215,6 @@
     "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
     "title_norm": "helios yc f26 is hiring a founding engineer in boston"
   },
-  "591e095ebe2b86047ca4aeaa0a811bf3c4b83e5ad7e519427488f336ee88e429": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274873+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Efficiently Representing Algorithms With Chain-of-Thought Transformers",
-    "title_norm": "efficiently representing algorithms with chainofthought transformers"
-  },
   "592154d4a31b9382c0a340c846f44da0ff1ea293105af3112eed9f21d0df80c0": {
     "category": "research",
     "posted": false,
@@ -44143,14 +43671,6 @@
     "title": "Show HN: XQc AI Academy \u2013 Swarming, bosses, tokens, resets, all of it",
     "title_norm": "show hn xqc ai academy swarming bosses tokens resets all of it"
   },
-  "5a25c8f2c389dc3dc730c6f5ef0aa986c6f936807a89a45d95701a1b1b0389f8": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273231+00:00",
-    "source": "arXiv cs.CL",
-    "title": "ALPS: Admissible Locality and Payload Semantics for Region-Based Parallel Mining",
-    "title_norm": "alps admissible locality and payload semantics for regionbased parallel mining"
-  },
   "5a2c169781588530376288cc1ab630313e9c92780bc4be2967d407c4fd5bdb8e": {
     "category": "research",
     "posted": false,
@@ -44158,14 +43678,6 @@
     "source": "arXiv cs.AI",
     "title": "AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents",
     "title_norm": "agentordeal a reproducible benchmark for security evaluation of autonomous ai agents"
-  },
-  "5a2cab0e59ff1cfebcfce3699c7073f6e8749ba0956ddc8f8a27465bb7820ab6": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273413+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning",
-    "title_norm": "multitask posttraining of small language models for industrial jobperson matching from sft coldstart to reinforcement learning"
   },
   "5a318fb376622964656cc4e33f0097f97eb140c79f9923e71134ce15b8ca2cd9": {
     "category": "research",
@@ -44990,14 +44502,6 @@
     "source": "OpenAI News",
     "title": "Lowe\u2019s leverages AI to power home improvement retail",
     "title_norm": "lowes leverages ai to power home improvement retail"
-  },
-  "5bd1befd09e03063d77ca0e1ad7f19077b0e3f78c3957ff50d7bbaa9b7ad3cc4": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272511+00:00",
-    "source": "OpenAI News",
-    "title": "Joint statement on transition to post-quantum cryptography",
-    "title_norm": "joint statement on transition to postquantum cryptography"
   },
   "5bd2099a08897cdc619f331ac3b60e955d6fe7d262b0266df2b084c53e6f1b1e": {
     "category": "community_signal",
@@ -46047,14 +45551,6 @@
     "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
     "title_norm": "innocent people are getting arrested because of ai facialrecognition flaws"
   },
-  "5df4e7ff51d0bacd1c2e5716b1a724d3214c28bd6180d8e924ed709e0d622023": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274716+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Life-Bench: A Benchmark and Knowledge Graph Framework for Multimodal Personalization Beyond Concept Recognition",
-    "title_norm": "lifebench a benchmark and knowledge graph framework for multimodal personalization beyond concept recognition"
-  },
   "5dfcf1ed7e2b0eab4924fc2847266dadd2d7df1d85d20975a33c7688e6f5a721": {
     "category": "community_signal",
     "posted": false,
@@ -46943,14 +46439,6 @@
     "title": "Learning to Reason Efficiently with Interventional Step Credit",
     "title_norm": "learning to reason efficiently with interventional step credit"
   },
-  "5fc9c653c134b436d80fa40a455a8a3f15b58f51321cd55a64fc6b84e525f6c9": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274554+00:00",
-    "source": "arXiv cs.CL",
-    "title": "The Patent Lottery: Generating a Structured Judgment Space from Single-Sample Examination",
-    "title_norm": "the patent lottery generating a structured judgment space from singlesample examination"
-  },
   "5fcfd48cec248eb4057d6697c98b1fcd80d708bff66ec7e5264ae589b96e6d27": {
     "category": "research",
     "posted": false,
@@ -47310,14 +46798,6 @@
     "source": "Hacker News AI keyword",
     "title": "HPE Takes Aim at AI Tokenomics",
     "title_norm": "hpe takes aim at ai tokenomics"
-  },
-  "60a845487ad36ce453e4f364213b6176f391728876ba61390f28592d4cb60c0c": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272614+00:00",
-    "source": "TechCrunch AI",
-    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    "title_norm": "openai reverses cursor cutoff after new deal with spacex"
   },
   "60b7d4355bd4515bedfe789505b026a6e21a4bea4e57f2774e4aef3b5f4583cf": {
     "category": "community_signal",
@@ -47862,14 +47342,6 @@
     "source": "arXiv cs.AI",
     "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
     "title_norm": "matduet agentic procedural material extraction from generative video models"
-  },
-  "61c712001709de06f98ed5fd851708116f4296cd5ec3df8589f2678e062f4d21": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273567+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
-    "title_norm": "answeronly accuracy measures the wrong construct an antiguessing verificationgap protocol for trustworthy olympiadmath evaluation"
   },
   "61cda4991ecdd461fab2bf58db58ce0ba058be6fa3bf2456fb81afe7b0fc21c1": {
     "category": "research",
@@ -49719,14 +49191,6 @@
     "title": "Emphasis Sensitivity in Speech Representations",
     "title_norm": "emphasis sensitivity in speech representations"
   },
-  "6576f8822230a4ffac12b86235c4a090719357fd3558304ac8dd3db3c76b46c7": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275394+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "MCP for AI Agents: Why your instructions probably never reach the model",
-    "title_norm": "mcp for ai agents why your instructions probably never reach the model"
-  },
   "657763a45372f1175101cefba5d7dcc41029bd8cb0885f8c44c9b81d755203a7": {
     "category": "community_signal",
     "posted": false,
@@ -50398,14 +49862,6 @@
     "source": "Hacker News AI keyword",
     "title": "Ask HN: What do you do while waiting for AI to finish its output?",
     "title_norm": "ask hn what do you do while waiting for ai to finish its output"
-  },
-  "66d78ec09b165c09e2a286a8890d6d45ae5e5e0151e9449580a0ed277c3f77da": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274809+00:00",
-    "source": "arXiv cs.CL",
-    "title": "MeditronFO: An Auditable Pipeline for Clinical LLMs",
-    "title_norm": "meditronfo an auditable pipeline for clinical llms"
   },
   "66d8d2a2b62d5fb3ba06d81460b70009e459ee16e771aaa1fc96e00368981b54": {
     "category": "tech_news",
@@ -51263,14 +50719,6 @@
     "title": "SafetyKit scales risk agents with OpenAI\u2019s most capable models",
     "title_norm": "safetykit scales risk agents with openais most capable models"
   },
-  "687d78f49a8cffa9dba33f06ab3abdb213e9c241e882c1f685ea352084cf178a": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274652+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Weighted Intra-Text Coherence as a Measure of Topic Models' Interpretability",
-    "title_norm": "weighted intratext coherence as a measure of topic models interpretability"
-  },
   "6883843c228001e0fc629cadc9f011c37c6aa02f6092be10305c3ba82ee77508": {
     "category": "official_labs",
     "posted": false,
@@ -51703,14 +51151,6 @@
     "title": "Beyond the Rollout Group: Training Language Agents with Credit from Past Decisions",
     "title_norm": "beyond the rollout group training language agents with credit from past decisions"
   },
-  "695766aafa5e5777e5fb6c434e19d5f7ed4feb998edc122fa4723a7f85684421": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274349+00:00",
-    "source": "arXiv cs.CL",
-    "title": "GRAPHEVAL: Quantifying Reasoning Uncertainty to Assess Trustworthiness in LLMs",
-    "title_norm": "grapheval quantifying reasoning uncertainty to assess trustworthiness in llms"
-  },
   "695c18a3380f06792b1e7111895eb6976796f62ac5578d224c830fa28c21196d": {
     "category": "community_signal",
     "posted": false,
@@ -51774,14 +51214,6 @@
     "source": "OpenAI News",
     "title": "Ten years",
     "title_norm": "ten years"
-  },
-  "697935811d300d405784d36d21c657df4569142e066f1ea012a2ac90eb9b5dd0": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272788+00:00",
-    "source": "arXiv cs.CL",
-    "title": "What Gets Lost in the Mix: Revisiting the Universal Refusal Direction under Multilingual Blending",
-    "title_norm": "what gets lost in the mix revisiting the universal refusal direction under multilingual blending"
   },
   "697d1c0097392a177fc6cd5eb2aef72c5c1898d71cf7112d647de7327d06f460": {
     "category": "community_signal",
@@ -51942,14 +51374,6 @@
     "source": "Meta AI Blog (unofficial)",
     "title": "How Inarix is using DINOv2 to revolutionize the agricultural supply chain",
     "title_norm": "how inarix is using dinov2 to revolutionize the agricultural supply chain"
-  },
-  "69c4beb7bea169e7daaf89139b185420e6d4605ea379df8c1e8903ca9fd9b63a": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275446+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Sanders Declares a National Emergency on AI",
-    "title_norm": "sanders declares a national emergency on ai"
   },
   "69c783cf274af6e98807f212604e41035483473578b00ab253042bf376870121": {
     "category": "research",
@@ -52495,14 +51919,6 @@
     "title": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
     "title_norm": "late activation a better rewarddiversity tradeoff for rltuned flow models"
   },
-  "6b1198a388959a756e1e8bc6a041fef05d5abbae65d16e8d41cb82196bb03e86": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274747+00:00",
-    "source": "arXiv cs.CL",
-    "title": "SarcasmReasoner: An LLM Post-Training Framework for Multimodal Sarcasm Reasoning",
-    "title_norm": "sarcasmreasoner an llm posttraining framework for multimodal sarcasm reasoning"
-  },
   "6b157c7757c3d78cfa8cb49302e055868462c70c9ad9b7f59ed32583278221ce": {
     "category": "tech_news",
     "posted": false,
@@ -52991,14 +52407,6 @@
     "title": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
     "title_norm": "fuabench benchmarking llm agents for direct tokamak plasma control"
   },
-  "6c3c0e27cdd84394d06fc412192bbb609f6ce6437822bba6d4db9e8cc7cbc428": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273025+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Coupled Activation Flow and Submodular Path Selection for Context-Bounded Knowledge Graph Question Answering",
-    "title_norm": "coupled activation flow and submodular path selection for contextbounded knowledge graph question answering"
-  },
   "6c3d69ba144290b6e6243b8ff94ee6c980092bfc9831501cc457c2baf7886292": {
     "category": "research",
     "posted": false,
@@ -53102,14 +52510,6 @@
     "source": "Hacker News AI keyword",
     "title": "Do I not want AI companies training on my content?",
     "title_norm": "do i not want ai companies training on my content"
-  },
-  "6c72877bc79a934ae3080065278f62df9cd088b505056f8092a58ca5898c3cfb": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274170+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Agentic Framework for Political Biography Extraction",
-    "title_norm": "agentic framework for political biography extraction"
   },
   "6c745a2fbffc2950ff706955ae62a43d71d0d801804eaede48f6dd5f9ee3ac61": {
     "category": "research",
@@ -54479,14 +53879,6 @@
     "title": "SurvGL: Dynamic Distributional Forecasting of Remaining Generation Length in Large Language Models",
     "title_norm": "survgl dynamic distributional forecasting of remaining generation length in large language models"
   },
-  "6f3df1b8a7713f35c5377b0ec2e1fe0997bc21099a7b5451e61a673913bd970b": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274023+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
-    "title_norm": "unwrite deleting records from linear attention memory without replay"
-  },
   "6f44748ab7a0fda0a5a8e820750e4bb378667df88eb3a5b75899b120d6e28bb5": {
     "category": "research",
     "posted": false,
@@ -55511,14 +54903,6 @@
     "title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
     "title_norm": "authoritykv preventing authority reversals in kvcache compression"
   },
-  "71a9da4721cada98b9d967c6010ffe0456d4dc723b8c89cee62bf989f6790ee5": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274841+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Neuron Populations Exhibit Divergent Selectivity with Scale",
-    "title_norm": "neuron populations exhibit divergent selectivity with scale"
-  },
   "71a9fa3bee5f0b3c84f473666f8c89983d52b88daac5493ca2cf296f8f0dc7ab": {
     "category": "research",
     "posted": false,
@@ -55622,14 +55006,6 @@
     "source": "arXiv cs.AI",
     "title": "PPlug with Behavioral Vectors: Time-Aware Individual Simulation Beyond Static Personas",
     "title_norm": "pplug with behavioral vectors timeaware individual simulation beyond static personas"
-  },
-  "71e9df62a443a02f1acad46285bf1afa453754e593bf2a3977460a0f57308380": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273346+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Chain-of-Thought Breaks at Small Output Vocabularies While Direct Answers Survive",
-    "title_norm": "chainofthought breaks at small output vocabularies while direct answers survive"
   },
   "71ed53a3536ec009681b5b3c23491cfcdb5379b034e94e2784401f85069a145c": {
     "category": "community_signal",
@@ -57095,14 +56471,6 @@
     "title": "Open-Source: Remove ?googsrc=AI-UK from URL Chrome extension",
     "title_norm": "opensource remove googsrcaiuk from url chrome extension"
   },
-  "75011babd22eb4faa8e055998bacfeb748e54ce462e4f8c949de441d4a30dbea": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273861+00:00",
-    "source": "arXiv cs.CL",
-    "title": "An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs",
-    "title_norm": "an approach to the external auditing of query fanout derived queries sources and observability in websearchenabled llm apis"
-  },
   "750290365ddc186691e8bc77902e0aae28740278ac76cfbd19c888e03ead6e1c": {
     "category": "research",
     "posted": false,
@@ -58183,14 +57551,6 @@
     "title": "Context-Aware Wireless Token Communication via Joint Token Masking and Detection",
     "title_norm": "contextaware wireless token communication via joint token masking and detection"
   },
-  "770a92418cb9bb72d69ddd847e5938602b7877b162a19b43f0fb2bbd95c6b705": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274668+00:00",
-    "source": "arXiv cs.CL",
-    "title": "CHAIR2: Learning Which of a Model's Answers to Trust from Designed Questions",
-    "title_norm": "chair2 learning which of a models answers to trust from designed questions"
-  },
   "770b565132155c1db52689d3c7e2d15606664e9befb1c7883da4b49711696a0e": {
     "category": "official_labs",
     "posted": false,
@@ -58238,14 +57598,6 @@
     "source": "arXiv cs.AI",
     "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
     "title_norm": "demencare caregivercentric metrics and pilot evaluation for informal dementia caregiver support"
-  },
-  "7745cc04cac1d0fe9d6c577203c10dab5b77054375dc781ace52adaf3d92b591": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274038+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Grounded Policy Learning for Computer Use Agents",
-    "title_norm": "grounded policy learning for computer use agents"
   },
   "7749e14275c58bb55aa135949fd3228ccbb698337a2b90968bdb39a445755b49": {
     "category": "research",
@@ -59390,14 +58742,6 @@
     "source": "arXiv cs.AI",
     "title": "Beyond Task Success: Benchmarking and Improving Manipulation Safety in Cluttered Scenes",
     "title_norm": "beyond task success benchmarking and improving manipulation safety in cluttered scenes"
-  },
-  "798e035651ffc05f0aa20583246a8e8cb9b9ad2969e248e44adf43b219d43040": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272704+00:00",
-    "source": "arXiv cs.CL",
-    "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
-    "title_norm": "dr tulu 2 scaling simulated environments for deep research agents"
   },
   "7995154983855103568063243d756936ece9bab036ae7a9d77f966269450ba54": {
     "category": "community_signal",
@@ -60743,14 +60087,6 @@
     "title": "Ask HN: Is anyone reading AI summary websites?",
     "title_norm": "ask hn is anyone reading ai summary websites"
   },
-  "7c7cdbf6dde5806e61f4bccea743796e50a65a7f69a6e4bdcf0a2cd6af612c83": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274888+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Same violence, different answer: how AI responds to coercive control against women across languages",
-    "title_norm": "same violence different answer how ai responds to coercive control against women across languages"
-  },
   "7c825765ca7384c2b9af201f68bd5efbdd9876541cc1cb4a1dab276e2f15b384": {
     "category": "official_labs",
     "posted": false,
@@ -61247,14 +60583,6 @@
     "title": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
     "title_norm": "anthropic wants scientists to test claudes thousands of biology discoveries"
   },
-  "7d4de58af0edfcedb95fb0beab36e723e2f08baa1dd34b41ae7b12b209a045b9": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274952+00:00",
-    "source": "arXiv cs.CL",
-    "title": "How Much Do Structural Tools Help Small Coding Agents? A Pre-Registered Scale Study of Code Localization",
-    "title_norm": "how much do structural tools help small coding agents a preregistered scale study of code localization"
-  },
   "7d52e6e324ce4b955c5f1d4195664bd6ebf8eeb7336f0474ccf980226697c29b": {
     "category": "research",
     "posted": false,
@@ -61639,14 +60967,6 @@
     "title": "Lngram: N-gram Conditional Memory in Latent Space",
     "title_norm": "lngram ngram conditional memory in latent space"
   },
-  "7dfd72361e24241cd60c97fb97c52efc706b628bf52d6eca6f3af7d0002b1618": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274701+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Cross-Platform Evaluation of Reasoning Capabilities in Foundation Models",
-    "title_norm": "crossplatform evaluation of reasoning capabilities in foundation models"
-  },
   "7e010f9dd9d6ae1a35d81380109d56d6ac664dd610e292ca7519aa9c460c7280": {
     "category": "research",
     "posted": false,
@@ -61742,14 +61062,6 @@
     "source": "Hacker News Frontpage",
     "title": "Viking Vandals of Maeshowe: are 900-year-old runic carvings graffiti?",
     "title_norm": "viking vandals of maeshowe are 900yearold runic carvings graffiti"
-  },
-  "7e4532a2a4986056c1172b2ed87c13c08bf5e0dbe43ba290ff00a1b536be3b11": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274408+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Dataset Scarcity Limits Robust Evaluation of Multilingual Embedding Models: A Case Study of Slavic Languages",
-    "title_norm": "dataset scarcity limits robust evaluation of multilingual embedding models a case study of slavic languages"
   },
   "7e4bda609cfe4368df86a8ce871de1ad100fe5317bc219aa9200da2096ade6e0": {
     "category": "official_labs",
@@ -62150,14 +61462,6 @@
     "source": "arXiv cs.AI",
     "title": "Deep Learning-Based Breast Cancer Detection in Mammography: A Multi-Center Validation Study in Thai Population",
     "title_norm": "deep learningbased breast cancer detection in mammography a multicenter validation study in thai population"
-  },
-  "7f497aa790dc041c63810f9687c0a6f7d999e3147c45a64e4ef7acdbee19ab55": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272686+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue",
-    "title_norm": "imagine before you answer inferencetime planning for multiturn dialogue"
   },
   "7f4d5812118487a0693d9b8acc8192feacb21c49489e685e5d60ab0c7ee0de6d": {
     "category": "research",
@@ -62567,14 +61871,6 @@
     "title": "OpenAI supporters",
     "title_norm": "openai supporters"
   },
-  "8010028bca7526e409d8b66c166e9322cc94d2931c9c685cc921f76f2e8ce318": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275261+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Wellbeing and AI use: A study of 2k Claude users",
-    "title_norm": "wellbeing and ai use a study of 2k claude users"
-  },
   "80128a657db24a50d953dde43264e9cc6b275eed0b0d00960d01ef3bd74e9d6c": {
     "category": "official_labs",
     "posted": false,
@@ -62702,14 +61998,6 @@
     "source": "arXiv cs.AI",
     "title": "When Unknowns Share the Domain: Semantic Exit Competition for CLIP-Based Open-Set Test-Time Adaptation",
     "title_norm": "when unknowns share the domain semantic exit competition for clipbased openset testtime adaptation"
-  },
-  "805c6d090dac768092c4f9a2abcb6158009a6bf5dd06026807ce63cb0b099abb": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273520+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Bipartite Edge Recovery in Formalized Mathematics",
-    "title_norm": "bipartite edge recovery in formalized mathematics"
   },
   "805de0b6bedc20e33158b7d9c8f2fb2acb69f67c9fe936321f19bf98860bea2a": {
     "category": "research",
@@ -63254,14 +62542,6 @@
     "source": "Hacker News Frontpage",
     "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
     "title_norm": "show hn egron an opensource macos firewall in the spirit of little snitch"
-  },
-  "81bdd839caad9ab20e309579dd46c41e2959a8cdc39c79c90d2ad025f70b0869": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274571+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Same Intent, Different Actions: Request Framing as a Safety Variable in LLM Agents",
-    "title_norm": "same intent different actions request framing as a safety variable in llm agents"
   },
   "81bf3207838cb1c13fb871fdffdd4147c970c2ebca8b308a1e0b49a70f490b1b": {
     "category": "community_signal",
@@ -64159,14 +63439,6 @@
     "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
     "title_norm": "plaideval a promptlevel axiscontrolled instruction dataset for instruction following with uniform evaluation verifiers"
   },
-  "839da9410b28ed4d01ca1a84e1b202a459f86071c8d14b7720f17d945578658e": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275134+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
-    "title_norm": "show hn selfhosted docker image registry one container two simple accounts"
-  },
   "839f7a51d7b587ae6fb6fad7749706514391475c0a696dde71fbacdaca270ce7": {
     "category": "official_labs",
     "posted": false,
@@ -64590,14 +63862,6 @@
     "source": "Hacker News AI keyword",
     "title": "A Lament About the State of Our Discourse on AI",
     "title_norm": "a lament about the state of our discourse on ai"
-  },
-  "84a72ec67e8847b1239c07d62e4a7bbd0ab4b8842b86258728110f91725114f4": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273181+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Web-to-Table: A Comparison of RAG Pipelines for Web-based Table Completion",
-    "title_norm": "webtotable a comparison of rag pipelines for webbased table completion"
   },
   "84aa16d996f1c8a4f0cfa8d382ae44a2ad015b4938b0990d452560d470ac4039": {
     "category": "research",
@@ -65622,14 +64886,6 @@
     "source": "Hacker News AI keyword",
     "title": "Greenlight \u2013 AI agents record mobile E2E tests, replays run agent-free",
     "title_norm": "greenlight ai agents record mobile e2e tests replays run agentfree"
-  },
-  "86b038565fd0fc80736bfc07ca6e12f46b376989c939deb2085449f61edd29c4": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273978+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
-    "title_norm": "cadence regulating the speculation externality in llm serving"
   },
   "86b8d66760bda8530a29796d81b0a82a5453ebfb3070aed65bd5cee3e2f4ab5e": {
     "category": "research",
@@ -66791,14 +66047,6 @@
     "title": "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers",
     "title_norm": "representing unseen tokens by direct weight editing an llmagent study on securitypatch classifiers"
   },
-  "89408a7fd4cae5b1e8c3e88994de615ccbcdc69db146edbb8a868ac8613be4c6": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275180+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Why the NSA Wants You to Hurry",
-    "title_norm": "why the nsa wants you to hurry"
-  },
   "89446ebd4c1de278005de8dc4ab787269fbc434fbfe95a1d23395f9c91438ff4": {
     "category": "research",
     "posted": false,
@@ -67183,14 +66431,6 @@
     "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
     "title_norm": "paname an opensource library for evaluating the privacy of ai models"
   },
-  "8a1c222c2e75ab21b45fbf04d23f5fc55ecbab486b3f7e69c63c8dee96964dbf": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274985+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Which Failure Does an Intervention Repair? When Agent Interventions Help, and Where Self-Evolving Skills Stall",
-    "title_norm": "which failure does an intervention repair when agent interventions help and where selfevolving skills stall"
-  },
   "8a1d720d05b3ee0801f6711722abb1991cd804b2a7afdb40e0666cd1751e2789": {
     "category": "community_signal",
     "posted": false,
@@ -67375,14 +66615,6 @@
     "title": "Why Codex Security Doesn\u2019t Include a SAST Report",
     "title_norm": "why codex security doesnt include a sast report"
   },
-  "8a890e0dc2ba0dcea592465ebcbf6f8af2082488d7b7d1f08c00feec13c3c099": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275527+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
-    "title_norm": "iran threatens to attack ai data centers us residents send facility addresses"
-  },
   "8a9267edc6c0b7d3fbff9a3c463f4c5c71aa8ffe7b9d8fb4dd3fd12bf2ab47c4": {
     "category": "research",
     "posted": false,
@@ -67446,14 +66678,6 @@
     "source": "arXiv cs.AI",
     "title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
     "title_norm": "bayesian models for clinical decisions over multimodal data in oncology"
-  },
-  "8abaa41ecb31db31ebf5d44194d1f1032d0f39bbcf8f0315cc7468a7fe9bb6fc": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274334+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Comparing Transformers and Hybrid Models at the Token Level",
-    "title_norm": "comparing transformers and hybrid models at the token level"
   },
   "8ac55e7e7998a0da3153768a677d539cebcbecd0a187b1ef83832ad8526c263d": {
     "category": "research",
@@ -69407,22 +68631,6 @@
     "title": "Show HN: StillSafe \u2013 Check what keys and source maps your AI-built app ships",
     "title_norm": "show hn stillsafe check what keys and source maps your aibuilt app ships"
   },
-  "8ed29da8b6a91d90dda16958702b743cdf88938fb8269f9ee5511a518b53d4ce": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274053+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Training Neural Networks as Recognizers of Formal Languages",
-    "title_norm": "training neural networks as recognizers of formal languages"
-  },
-  "8ed4e461f2c002864cfeb7246914b932e3db9268313ae60521a9f42a3488fe21": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272666+00:00",
-    "source": "arXiv cs.CL",
-    "title": "DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search",
-    "title_norm": "dualbo diversityaware candidate generation and semanticsbehavior coupled bayesian optimization for prompt search"
-  },
   "8ed95747ecf5a07904be9a36b9b253a2f068466faae9f64a8a9dff4fdf095df7": {
     "category": "research",
     "posted": false,
@@ -69462,14 +68670,6 @@
     "source": "Hacker News Frontpage",
     "title": "New Mistral Model",
     "title_norm": "new mistral model"
-  },
-  "8eebade9174b3b962269f992209cb07bf482058e2d7fc62cb1b2d099cf027520": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274010+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Generative Curriculum Learning",
-    "title_norm": "generative curriculum learning"
   },
   "8ef828e8101e7b84effcf0cc209be1ad13cf587ffc72e6f6bfcff5f249d1b5a4": {
     "category": "research",
@@ -69935,14 +69135,6 @@
     "title": "Higgsfield AI ships new video features in a day with GPT-6 Astra",
     "title_norm": "higgsfield ai ships new video features in a day with gpt6 astra"
   },
-  "8fe571ad384ef01f083e9297e100f504bc6f60f20d6f8feb1613ccdb17aaa5a1": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272597+00:00",
-    "source": "Hugging Face Blog",
-    "title": "Voice Code Bench joins the Open ASR Leaderboard",
-    "title_norm": "voice code bench joins the open asr leaderboard"
-  },
   "8fe8674e01953afa22e60a4a9fe0eb3d6b2029440b876e2b426a2d971b9ff3e7": {
     "category": "official_labs",
     "posted": false,
@@ -70062,14 +69254,6 @@
     "source": "arXiv cs.AI",
     "title": "Nobody Reads the Code Anymore. Time for Software Engineering!",
     "title_norm": "nobody reads the code anymore time for software engineering"
-  },
-  "902f6f227d01e7cf98a2fcd681b0848578e1bcc1a8aa12b32a85212b8a1d6afb": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273914+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
-    "title_norm": "optioaudiojev an open truly unified interface for audio decisions"
   },
   "903ad882e64a9df38b6e3a31dce865d19e7fc8042a2ab14823fe0d6567b64a2a": {
     "category": "official_labs",
@@ -70871,14 +70055,6 @@
     "title": "Show HN: Entrpy \u2013 Social Memory for AI",
     "title_norm": "show hn entrpy social memory for ai"
   },
-  "91cd5b73f19f890f2d617693b1f8a7ac77dae50d558b1f9b480530b81f1f4d89": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274969+00:00",
-    "source": "arXiv cs.CL",
-    "title": "AROMA: Adaptive Representation-Oriented Multimodal Actuation for Vision-Language Model Control",
-    "title_norm": "aroma adaptive representationoriented multimodal actuation for visionlanguage model control"
-  },
   "91cf55c9988fc1f588f40bca809445ef2b6740f07affb0fea734489406fa7fa5": {
     "category": "community_signal",
     "posted": false,
@@ -71415,14 +70591,6 @@
     "title": "Year end perspective: What does HN think of AI and Consequences?",
     "title_norm": "year end perspective what does hn think of ai and consequences"
   },
-  "9319322e015f7f4a3bd171d27cf83b3db04ce8a82fd06fcb1b9730d0048d4c65": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274685+00:00",
-    "source": "arXiv cs.CL",
-    "title": "FairSummEval: Unified Evaluator for Fairness in Abstractive Multi-document Summarization",
-    "title_norm": "fairsummeval unified evaluator for fairness in abstractive multidocument summarization"
-  },
   "9319f0523f0a8a63e6eb4ee7615bf632cf81e428492776d5d91d8c272b40a99a": {
     "category": "research",
     "posted": false,
@@ -71814,14 +70982,6 @@
     "source": "OpenAI News",
     "title": "Multimodal neurons in artificial neural networks",
     "title_norm": "multimodal neurons in artificial neural networks"
-  },
-  "93d76462df70b8cadbac075a4286f834dbcfc8a4d34f4c30b8bd8ce7bf715682": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275165+00:00",
-    "source": "Hacker News Frontpage",
-    "title": "Agent harnesses need their eBPF",
-    "title_norm": "agent harnesses need their ebpf"
   },
   "93dd2e8fc7ed9ea8ef4de799ed3058dff1f155ae53b17c774ae3d6c96c9ac8c8": {
     "category": "community_signal",
@@ -72439,14 +71599,6 @@
     "title": "SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies",
     "title_norm": "scilineage a structural framework for survey timing audit white space prediction and living domain genealogies"
   },
-  "951e2ed7e281f22564b65d81ec16f30cd08daf0e972adb444bd246b8e4298d22": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273780+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Guided Speaker Embedding Based Multiparty VAP",
-    "title_norm": "guided speaker embedding based multiparty vap"
-  },
   "951e44ff224f6c7ac9b0e0d39956293d03067774f1b424cfdc8404f4e8f0c9d4": {
     "category": "community_signal",
     "posted": false,
@@ -72702,22 +71854,6 @@
     "source": "arXiv cs.AI",
     "title": "Evaluation of LLMs from a Preparation for Teacher Recruitment",
     "title_norm": "evaluation of llms from a preparation for teacher recruitment"
-  },
-  "9591e9f7e8457e143e3be7356db079ee95c3ff0c0206d261eaddbfa077d28a7d": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273059+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Fewer Tokens Are Not Enough: A Devanagari Tokenizer with Protected Letter Units, Tested at the Model Level",
-    "title_norm": "fewer tokens are not enough a devanagari tokenizer with protected letter units tested at the model level"
-  },
-  "959885d0838b29a82f1f6611fa64391baa53af5cddaa83abe83962b21b0cb287": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273844+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Who's Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents",
-    "title_norm": "whos asking a roleconditioned benchmark for operational reasoning in enterprise agents"
   },
   "959e54bb444a49b6572f537ce4b8373be6666a7da1de8a5e89eae6e1d5617a1c": {
     "category": "research",
@@ -73959,14 +73095,6 @@
     "title": "Why Postgres synchronous replication doesn't have to cost 3x",
     "title_norm": "why postgres synchronous replication doesnt have to cost 3x"
   },
-  "97fe87747440b71c119191f72ace6a76d30477dd2f50fc8897ae51f30fe660b7": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274086+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Distilling Multilingual Vision-Language Models: When Smaller Models Stay Multilingual",
-    "title_norm": "distilling multilingual visionlanguage models when smaller models stay multilingual"
-  },
   "97ffa233a3852002c966c6aa6a7e5098e78b35ccc3adcd2e65d4f4a5c68d8796": {
     "category": "research",
     "posted": false,
@@ -74407,14 +73535,6 @@
     "title": "SQLConsensus: Confidence Estimation in Text-to-SQL from Structural and Execution Agreement",
     "title_norm": "sqlconsensus confidence estimation in texttosql from structural and execution agreement"
   },
-  "99008f7e6a7f43eccb3e470cdde10e6b9174b1c364aadb859db4938cb29a1634": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274858+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Why Tell an Audio Language Model What It Can Already Hear?",
-    "title_norm": "why tell an audio language model what it can already hear"
-  },
   "9902670fdcff1e89ff8de9beb00d54feb076fc705d94f9ef89f0abf86a0561d2": {
     "category": "community_signal",
     "posted": false,
@@ -74759,14 +73879,6 @@
     "title": "US Senate passes new chip export controls",
     "title_norm": "us senate passes new chip export controls"
   },
-  "9991c7f02e33ff6b706ce9252210fe2200d9c3588c3146de8777f79874351c66": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272906+00:00",
-    "source": "arXiv cs.CL",
-    "title": "UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models",
-    "title_norm": "uncommit unlearning overcommitment to reduce hallucinations in large language models"
-  },
   "9992c02f629066bcde2f895d3d5c5bae1a7dc48df038097684bd05959bf84f59": {
     "category": "official_labs",
     "posted": false,
@@ -74998,14 +74110,6 @@
     "source": "Hacker News Frontpage",
     "title": "3FS: High Performance Distributed Filesystem",
     "title_norm": "3fs high performance distributed filesystem"
-  },
-  "99ffc776d61d35cceec01fd6338c72943eda4748376a5d82aa801d49b78b56a1": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272992+00:00",
-    "source": "arXiv cs.CL",
-    "title": "VALIGN: A Corpus-to-Behavior Framework for Predicting Multilingual LLM Value Responses",
-    "title_norm": "valign a corpustobehavior framework for predicting multilingual llm value responses"
   },
   "9a064d95901e645ea065cfa704b4762ef050dfe46763269ed9ec0fab35c9cee2": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
@@ -76719,14 +75823,6 @@
     "title": "Cohere and the University of Toronto partner to advance responsible AI adoption at scale",
     "title_norm": "cohere and the university of toronto partner to advance responsible ai adoption at scale"
   },
-  "9dda64a37e732276dc10b8d6d9aa62db8b98035cbb64508ceeabfaa7f708c856": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274605+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
-    "title_norm": "millie 2 streaming a 177billionparameter language model on phones at milliontoken context"
-  },
   "9de028fbe46cac8b155a7c08a35dfcf47f00596edbfe763bda6c0737c9cb02fb": {
     "category": "official_labs",
     "posted": false,
@@ -76998,14 +76094,6 @@
     "source": "Hacker News Frontpage",
     "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
     "title_norm": "debian linux on 2020 ipad pro with a12z soc"
-  },
-  "9e908fecf02d30966924f36ab31fa3abc9e3221b4b28dabafea5bbe4e9a96cbc": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273647+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Thinking Needs Forgetting: A Quantum Language Model Cannot Afford To",
-    "title_norm": "thinking needs forgetting a quantum language model cannot afford to"
   },
   "9e9109d3b5e7c76ba767e26c0c2b6ba84b27dccae8289ae7ddea8f2da1c5ebfd": {
     "category": "research",
@@ -78454,14 +77542,6 @@
     "title": "Our commitment to community safety",
     "title_norm": "our commitment to community safety"
   },
-  "a165972632dd0214c7467c9c5276e82b704017cd92d5a3bb69f612dd271073be": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273679+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Seen but Overruled: Why Multimodal LLM Judges Miss Visual Errors and What Repairs Them",
-    "title_norm": "seen but overruled why multimodal llm judges miss visual errors and what repairs them"
-  },
   "a1666b5bcc08dcdcb8ecaea37994e8c983daa4bcbcff3c537adebb6b928c8624": {
     "category": "community_signal",
     "posted": false,
@@ -79790,14 +78870,6 @@
     "title": "AI, Legibility and Surveillance",
     "title_norm": "ai legibility and surveillance"
   },
-  "a3f733e3abbf4490ca527822f7ba0e72ec95dc67bf687586ead458c123166659": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274138+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Value Entanglement: Conflation Between Different Kinds of Good In (Some) Large Language Models",
-    "title_norm": "value entanglement conflation between different kinds of good in some large language models"
-  },
   "a3f9a457725a47d6caa649530740a3b4418bf6f9861d22172b4f47efdc47b08a": {
     "category": "research",
     "posted": false,
@@ -79933,14 +79005,6 @@
     "source": "arXiv cs.AI",
     "title": "BiasBreakers@CC-MMD 2026: Token-Level Graph Reasoning for Single-Culture Misogynous Meme Detection",
     "title_norm": "biasbreakersccmmd 2026 tokenlevel graph reasoning for singleculture misogynous meme detection"
-  },
-  "a44ba251a7151c018e6ec7d1a7e4dad39b2671bda1837d62baf3dfb1aaa2c51c": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273552+00:00",
-    "source": "arXiv cs.CL",
-    "title": "EpicCO: Evolving Frontier Solvers for Combinatorial Optimization with LLM Agents",
-    "title_norm": "epicco evolving frontier solvers for combinatorial optimization with llm agents"
   },
   "a452b2dc7f5d1496d4c8b71b5a578c45f4b79e264b19d35d7d7c2549269384ed": {
     "category": "official_labs",
@@ -80662,14 +79726,6 @@
     "title": "Safety and alignment in an era of long-horizon models",
     "title_norm": "safety and alignment in an era of longhorizon models"
   },
-  "a5b363dd73c609ff67aeca92fb79234b495dc4598bf90a3ae54a3b551b20cb5e": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273467+00:00",
-    "source": "arXiv cs.CL",
-    "title": "This Is Not a Competition: Modeling Interactions Between Word Senses in a Diachronic Polysemy Dataset Using Replicator Dynamics",
-    "title_norm": "this is not a competition modeling interactions between word senses in a diachronic polysemy dataset using replicator dynamics"
-  },
   "a5b8d9b511350f7eeeddd5250257ec8374dd4f85c9582e67fa1498e45a6c77ca": {
     "category": "research",
     "posted": false,
@@ -81086,14 +80142,6 @@
     "title": "The path to an AI-native SDLC: where and how to start",
     "title_norm": "the path to an ainative sdlc where and how to start"
   },
-  "a68f00583c7042516e892e24e2b89cf4b7aae9403aee1a8141ef319ba74118e8": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273109+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge",
-    "title_norm": "schemamem structured and evolving memory for longterm conversational knowledge"
-  },
   "a698c194d34d94b5a8b5c4b02baf171cb031ac3b1fc27ecdbc1ead9af620d584": {
     "category": "community_signal",
     "posted": false,
@@ -81213,14 +80261,6 @@
     "source": "arXiv cs.AI",
     "title": "DataGEMS - Next Generation Intelligent Dataset Search",
     "title_norm": "datagems next generation intelligent dataset search"
-  },
-  "a6cb54002590d12583c3dbe11e7c2fcf0fed2c10907ba4993d8095765a6e351d": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275335+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "AI Makes Individuals Faster but Teams Slower",
-    "title_norm": "ai makes individuals faster but teams slower"
   },
   "a6d090f141b07b5c0f11cfcd7587cbe144454520175ae84e0983db10ec1a2763": {
     "category": "tech_news",
@@ -82790,14 +81830,6 @@
     "title": "Anthropic Economic Index Undercurrents",
     "title_norm": "anthropic economic index undercurrents"
   },
-  "aa4a25d3208402e6b866cabcd6a202d4e80028886933142787d2dbb7a5c89889": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274937+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Copying Under Repetition: From Prefix Matching to Position Hashing",
-    "title_norm": "copying under repetition from prefix matching to position hashing"
-  },
   "aa5c891ea985424237bbef5f85fd0db9f48cc786377ce2e7e38da09dba7cf7ff": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
     "posted": false,
@@ -83206,14 +82238,6 @@
     "title": "Show HN: Saner.ai \u2013 a self-organizing planner for notes, todos, and calendar",
     "title_norm": "show hn sanerai a selforganizing planner for notes todos and calendar"
   },
-  "ab23fbddf0cbb0fe7850ffcce780f3dd3ed634d1fb8f5f0350fb9eda8886cd12": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274068+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Error-driven Data-efficient Large Multimodal Model Tuning",
-    "title_norm": "errordriven dataefficient large multimodal model tuning"
-  },
   "ab28c5ef74b476ea82e644f8368ab178216e817d9ff23d153ab54aaf98aee33e": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
     "posted": false,
@@ -83285,14 +82309,6 @@
     "source": "arXiv cs.AI",
     "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
     "title_norm": "learning without looking back spherical prototype routing and chebyshev adaptation for domainincremental learning"
-  },
-  "ab423b26cd8fbbb9f37c00b93b6b4ea47184005d7268fab436743c926930ddae": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274252+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Tool Calling is Linearly Readable and Steerable in Language Models",
-    "title_norm": "tool calling is linearly readable and steerable in language models"
   },
   "ab514f9576452e7ef67893ae3cc21dfe957a1b990dcddbd5cb03a7ea4653d718": {
     "category": "research",
@@ -85582,14 +84598,6 @@
     "title": "When the Shape Is Right but the Dots Are Wrong: A Small Verifier and a Real Benchmark for Sindhi OCR Errors",
     "title_norm": "when the shape is right but the dots are wrong a small verifier and a real benchmark for sindhi ocr errors"
   },
-  "b021d00b0c1a6836d47943be5c9e9ad10afda866dff59b444226d1c307b01e81": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274824+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Used Car Salesbots? Honesty and Credulity of LLMs as Bargaining Agents under Partial Information",
-    "title_norm": "used car salesbots honesty and credulity of llms as bargaining agents under partial information"
-  },
   "b024ba06f95182ba9c19fccddec838b89d4a1d1b62dbe76bd0589f0358650a7a": {
     "category": "official_labs",
     "posted": false,
@@ -85909,14 +84917,6 @@
     "source": "arXiv cs.CL",
     "title": "Pointwise KL Clipping and Late-Training Drift in On-Policy Self-Distillation",
     "title_norm": "pointwise kl clipping and latetraining drift in onpolicy selfdistillation"
-  },
-  "b0b0d8a03e09294cc39e6c1f7c5ee04a7579bbad3131b10ecbdb5ce99a6814ed": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272560+00:00",
-    "source": "OpenAI News",
-    "title": "Momentic builds software tests that adapt as products change",
-    "title_norm": "momentic builds software tests that adapt as products change"
   },
   "b0b44ceedf6c460af02f2913ae8ef40a3283dd3af44d76b052162c753adba6ad": {
     "category": "research",
@@ -88926,14 +87926,6 @@
     "title": "BMDS \u2013 Bare Metal Do Stuff",
     "title_norm": "bmds bare metal do stuff"
   },
-  "b700d115723e6fd94040508337b37e0f510dec7fceb7baba1eb5bb0c7c853804": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274763+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Semantic Invariance in Agentic AI",
-    "title_norm": "semantic invariance in agentic ai"
-  },
   "b70292788ca1f27c84b8c8dd10c32e65da6df9d4b0fc0d8ed42c592e77937f82": {
     "category": "research",
     "posted": false,
@@ -89461,14 +88453,6 @@
     "source": "arXiv cs.CL",
     "title": "SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads",
     "title_norm": "sievetok stateless exact gpu tokenization for batch and online workloads"
-  },
-  "b84e4500694e6def97d811ceac06e5810d2137f02d191bf8053c3c042d5b6975": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272805+00:00",
-    "source": "arXiv cs.CL",
-    "title": "A Brief Write Induces Sustained Reasoning: Jacobian Steering of Reasoning Modes",
-    "title_norm": "a brief write induces sustained reasoning jacobian steering of reasoning modes"
   },
   "b851d3f2a487feb82c8cada14b2266eb8481405974e715fc4861bcf3216f0c69": {
     "category": "community_signal",
@@ -90973,14 +89957,6 @@
     "source": "OpenAI News",
     "title": "ChatGPT Ads expands to Southeast Asia and Taiwan",
     "title_norm": "chatgpt ads expands to southeast asia and taiwan"
-  },
-  "bb783546324d00f2a4b1561a150055cf1f222d80be4f8de8ac358be66e6df753": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273280+00:00",
-    "source": "arXiv cs.CL",
-    "title": "EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation",
-    "title_norm": "egal evidencegrounded multiagent adversarial learning at inference time for research ideation"
   },
   "bb7be6d70e0792b3917a1dc68b3815c47a304aceb2a5d44ed8332070ad393517": {
     "category": "official_labs",
@@ -94526,14 +93502,6 @@
     "title": "AI keeps stranding hikers in the wilderness",
     "title_norm": "ai keeps stranding hikers in the wilderness"
   },
-  "c31294176be076d681d6b659ec9f7c8cefe5d247ee3159b78de9afefd5b9d0aa": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274364+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Holographic Neural PCFG for Unsupervised Parsing",
-    "title_norm": "holographic neural pcfg for unsupervised parsing"
-  },
   "c313a061d7a8c6398a44be1c84665574cc75960b7e6b9217df3c75e9588d1d41": {
     "category": "research",
     "posted": false,
@@ -95014,14 +93982,6 @@
     "title": "Show HN: German Enigma Machine Walkthrough",
     "title_norm": "show hn german enigma machine walkthrough"
   },
-  "c4436668ae1e30aa66b31b1ee87cfd2a845b3d94d785220da1f91a47eedc3192": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273898+00:00",
-    "source": "arXiv cs.CL",
-    "title": "RLVR Makes Old Answers More Common on MATH-Perturb but Not on New Problems",
-    "title_norm": "rlvr makes old answers more common on mathperturb but not on new problems"
-  },
   "c44a80a59c47f70ccdf206311616aeed091943ccfc93285bb522beb99f76a3b6": {
     "category": "research",
     "posted": false,
@@ -95269,14 +94229,6 @@
     "source": "arXiv cs.AI",
     "title": "A Trust Map for AI: Approaching Trustworthy AI as a Socio-Technical Research Practice",
     "title_norm": "a trust map for ai approaching trustworthy ai as a sociotechnical research practice"
-  },
-  "c4db717793c516115ff4f43d9fa595addf249f333ce307970426f54f8298631b": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272873+00:00",
-    "source": "arXiv cs.CL",
-    "title": "DLA: Decomposed Latent Attention for Looped Language Models",
-    "title_norm": "dla decomposed latent attention for looped language models"
   },
   "c4dd9981815b9f2544756238d05d525965672aec937dc64b1155bb59fa9b2fa8": {
     "category": "research",
@@ -95702,14 +94654,6 @@
     "title": "K2-Horizon: A Frontier Fleet of Open Source Language Models",
     "title_norm": "k2horizon a frontier fleet of open source language models"
   },
-  "c5aea95253f65372fe08d0860adc33b7183efd3b7583c7e9b77891de758bc160": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273363+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Multilingual Content Production with AI Assistance",
-    "title_norm": "multilingual content production with ai assistance"
-  },
   "c5b3fa9afd2cfde6c78a61a8b2003dca5a2a234309a54bab6dd071aced03cc5c": {
     "category": "research",
     "posted": false,
@@ -95717,14 +94661,6 @@
     "source": "arXiv cs.AI",
     "title": "Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges",
     "title_norm": "financial agents in the wild architectures evaluation and open challenges"
-  },
-  "c5bf8fb47c356726e3ba3cf8d0e839e91a6972b783d89dadd08b5c336293bfa0": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273794+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Beyond Recognition Accuracy: Efficient CPU Streaming ASR for Dysarthric Speech",
-    "title_norm": "beyond recognition accuracy efficient cpu streaming asr for dysarthric speech"
   },
   "c5bfbf7c3b3691e01a87347075d053cd6aaa06add2dc71532f0778d674d49cac": {
     "category": "research",
@@ -96494,14 +95430,6 @@
     "title": "One Does Not Simply Panic About Agentic AI",
     "title_norm": "one does not simply panic about agentic ai"
   },
-  "c7434d854d2744c7aeb37d23845bb2f3e8db92e3f1597aee316c47993f127cc8": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275351+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Free Online AI Christmas Card Maker \u2013 Editable Templates",
-    "title_norm": "free online ai christmas card maker editable templates"
-  },
   "c74777d4f69fc656194bfef5a71737cff292e9ecc51ced01c95706691084dd0c": {
     "category": "research",
     "posted": false,
@@ -96701,14 +95629,6 @@
     "source": "arXiv cs.AI",
     "title": "What Language Models Forget When They Train on Themselves",
     "title_norm": "what language models forget when they train on themselves"
-  },
-  "c7d2d8c8c37f73d56fc54da31c7bb5299fbef8238bdb429b3e25e2d630666701": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274457+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Interpreting Narrative Mechanisms in Language Models",
-    "title_norm": "interpreting narrative mechanisms in language models"
   },
   "c7d5254af23914535992036a4689d8eb2093016fe3ff5d8e8059c1328b162e39": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
@@ -97477,14 +96397,6 @@
     "source": "arXiv cs.AI",
     "title": "MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation",
     "title_norm": "metricbridge metric state readout from a frozen embodied model for multiembodiment manipulation"
-  },
-  "c96a39077b82d218bb41bcf340943080ad5544a053662d26ed15ea84f1a4d84d": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274621+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Explainable Oracle Bone Script Recognition via Multimodal Pictographic Reasoning",
-    "title_norm": "explainable oracle bone script recognition via multimodal pictographic reasoning"
   },
   "c96a6662a947822ad8847491c6c1f39f1d63166d91c38a1202b720ecf66e4750": {
     "category": "community_signal",
@@ -98486,14 +97398,6 @@
     "title": "Supporting Thailand\u2019s next generation of AI startups",
     "title_norm": "supporting thailands next generation of ai startups"
   },
-  "cb268dfcb2ffdabc133d69ee29f2a7d3edab069083c25f7f1d095719ebf8d1f6": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272422+00:00",
-    "source": "OpenAI News",
-    "title": "How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
-    "title_norm": "how leave a nests cio caught an outdated slide with his dot"
-  },
   "cb2c8402a34fb6a4da7edadfa390c87e4705f1b40b4ddae07ba33d8d06d08890": {
     "category": "research",
     "posted": false,
@@ -98710,14 +97614,6 @@
     "title": "Introducing Aya: An Open Science Initiative to Accelerate Multilingual AI Progress",
     "title_norm": "introducing aya an open science initiative to accelerate multilingual ai progress"
   },
-  "cbb2c90937e64c6ed8abef0db59c0c09b4d8ebfacbb8f8bf88fce77b76375bca": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274283+00:00",
-    "source": "arXiv cs.CL",
-    "title": "LLM Benchmark Compression via Maximum Independent Set Prompt Selection on Proximity Graphs",
-    "title_norm": "llm benchmark compression via maximum independent set prompt selection on proximity graphs"
-  },
   "cbbed87ff39d2794ee49733c3423403ae29025d99b818dfaa7f9e5f26965c44c": {
     "category": "research",
     "posted": false,
@@ -98773,14 +97669,6 @@
     "source": "arXiv cs.CL",
     "title": "Language Denoising Objectives Extend the Value of Limited Data",
     "title_norm": "language denoising objectives extend the value of limited data"
-  },
-  "cbe7fe7c43bf2c4248c737e94fa90c21f4695aa6b51e422f582ae43b664af0f9": {
-    "category": "official_labs",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272579+00:00",
-    "source": "Hugging Face Blog",
-    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-    "title_norm": "visionpsy2 pushing the sub1b frontier for ondevice vlms"
   },
   "cbef15c500ba50679cfe39bf5554d652b01d86dcc83fbc3f72a5ec4fc1eab1d4": {
     "category": "research",
@@ -100454,14 +99342,6 @@
     "title": "XMan-VLA: Training and Execution Recipes for Everyday Humanoid Manipulation",
     "title_norm": "xmanvla training and execution recipes for everyday humanoid manipulation"
   },
-  "cfba37fc2d1f8d9736a672b3fd8fde7d7ebe2afdcd07d1d00127f203d35a7913": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273247+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Keeping More Answers Can Lower Single-Draw Accuracy in Hierarchical Top-p Sampling",
-    "title_norm": "keeping more answers can lower singledraw accuracy in hierarchical topp sampling"
-  },
   "cfc0caf59afc4c977b68f6810db2fb852e46ebdc1e50b0aa79d28f9f79b59d26": {
     "category": "official_labs",
     "posted": false,
@@ -101030,14 +99910,6 @@
     "title": "ProCal: Inference-Time Proposal Calibration for Open-Vocabulary Object Detection",
     "title_norm": "procal inferencetime proposal calibration for openvocabulary object detection"
   },
-  "d0ed7c409bfe9a6e49d27472d1b8a951585127f5c2315f90d78b26bffd4fccf7": {
-    "category": "tech_news",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272630+00:00",
-    "source": "Wired AI",
-    "title": "New Human Rights Complaint Targets OpenAI\u2019s Emissions",
-    "title_norm": "new human rights complaint targets openais emissions"
-  },
   "d0ee7575edd5e27a5e1148efd8b48f83353ad0873bf805e65d258d3fa05c840b": {
     "category": "community_signal",
     "posted": false,
@@ -101398,14 +100270,6 @@
     "title": "What's in a Sign Token? Designing Motion Tokens for Multilingual Sign Language Generation",
     "title_norm": "whats in a sign token designing motion tokens for multilingual sign language generation"
   },
-  "d1a90c3eeb82470d9b203a76bddb0aa51c205a99fbb42aa28785bda809af82cd": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274472+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Auditing Safety Preference Supervision with Recorded Derivations",
-    "title_norm": "auditing safety preference supervision with recorded derivations"
-  },
   "d1b195486b15fe1ad6fbc95685a563820350ffb358003e071676fc0cc78bb752": {
     "category": "research",
     "posted": false,
@@ -101565,14 +100429,6 @@
     "source": "arXiv cs.CL",
     "title": "Training-Free Correlation-Aware Parallel Decoding for Diffusion Language Models",
     "title_norm": "trainingfree correlationaware parallel decoding for diffusion language models"
-  },
-  "d221d22353bc32a8f75f2108887c5a7a02b903172758f32449c23d9294cb6f57": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273312+00:00",
-    "source": "arXiv cs.CL",
-    "title": "When Does Preference Optimization Transfer to Reasoning? A Preference-Signal Ablation on Llama-3.2-3B-Instruct",
-    "title_norm": "when does preference optimization transfer to reasoning a preferencesignal ablation on llama323binstruct"
   },
   "d22242e9ff04969fed2d7a4e8322e09ce92cac7e2659abecc68a16ec551c9f43": {
     "category": "community_signal",
@@ -102830,14 +101686,6 @@
     "title": "Before You Hand Your Inbox to an AI Agent, Ask a Roman Merchant",
     "title_norm": "before you hand your inbox to an ai agent ask a roman merchant"
   },
-  "d4dfd2c42fe5a64a7718bbd97a486a364097c5749a4d31b99bc7dba7eccd3c21": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272857+00:00",
-    "source": "arXiv cs.CL",
-    "title": "PreLat: Prefill States as Latent Messages Between Model Families",
-    "title_norm": "prelat prefill states as latent messages between model families"
-  },
   "d4e117ca61b3c36f3fa4abf56cbed321818d312a5f7af96f3f7109a68fd3fe9a": {
     "category": "community_signal",
     "posted": false,
@@ -102853,14 +101701,6 @@
     "source": "Hacker News AI keyword",
     "title": "PromptLayer is shutting down after attackers stole customer AI API keys",
     "title_norm": "promptlayer is shutting down after attackers stole customer ai api keys"
-  },
-  "d4e32443b95163a660d6832a23c72313010f645358e6c14766985c9ad805bf1d": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274636+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Sublanguage Alignment: A Linguistically-Grounded Evaluation Method for Domain-Specific Text Generation",
-    "title_norm": "sublanguage alignment a linguisticallygrounded evaluation method for domainspecific text generation"
   },
   "d4f0415c72dd2701c3d04d6668b3c339abbc06ccc231817b64c5d125a79cbd12": {
     "category": "research",
@@ -103094,14 +101934,6 @@
     "title": "Sierra completes 3 months of work in 2 days with Codex",
     "title_norm": "sierra completes 3 months of work in 2 days with codex"
   },
-  "d55918efc1104c26b6f847a6557f7c9c7685ff7595eb33e4a09e18a46302290e": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273663+00:00",
-    "source": "arXiv cs.CL",
-    "title": "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring",
-    "title_norm": "dog sniffing out overconfidence in llm agents via posthoc trajectory restructuring"
-  },
   "d55c251305dfc1e3eddbeef3ab88c867bebaeeac80fe89f28c25848d01b62c11": {
     "category": "research",
     "posted": false,
@@ -103133,14 +101965,6 @@
     "source": "arXiv cs.CL",
     "title": "Mining Community Profiles in LLM-Contaminated Social Data",
     "title_norm": "mining community profiles in llmcontaminated social data"
-  },
-  "d5625280e39759c9a64392253de1fa3fed7bb289ef9cdbbf75d3bd0efa48bd9d": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275002+00:00",
-    "source": "arXiv cs.CL",
-    "title": "ScientistCrew: A Multi-Agent Crew of AI Scientists That Writes, Checks, and Polishes Your Paper",
-    "title_norm": "scientistcrew a multiagent crew of ai scientists that writes checks and polishes your paper"
   },
   "d565a6855e951d74fb6ea992eedbdd7b57363cf5dbb2ecd12a9314ea5ed18fff": {
     "category": "community_signal",
@@ -103670,14 +102494,6 @@
     "title": "MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing",
     "title_norm": "mergereadybench evaluating and improving coding agents beyond test passing"
   },
-  "d678e782350346e15d18d1bd0e6c44fa77e610b322178a590d2155383a14868d": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275413+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: Arclab, Practice AI-assisted coding interviews",
-    "title_norm": "show hn arclab practice aiassisted coding interviews"
-  },
   "d67a389d646e2a8bc311c3f2996be830da6ea30ce1c9a6cdd8a606852fec2450": {
     "category": "research",
     "posted": false,
@@ -103845,14 +102661,6 @@
     "source": "arXiv cs.AI",
     "title": "Can Slow-thinking LLMs Reason Over Time? Empirical Studies in Time Series Forecasting",
     "title_norm": "can slowthinking llms reason over time empirical studies in time series forecasting"
-  },
-  "d6cbb46de96b1ac81bb7bd41938dfe7113c19f61bd60e6b4caad3784d04ada11": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273994+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
-    "title_norm": "multi surface attack an agent is only as safe as its weakest surface"
   },
   "d6cbe203fb814f2821e03ef0b29584d9bafc8e8adca950b2a28f0a37ba3b194b": {
     "category": "community_signal",
@@ -104830,14 +103638,6 @@
     "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
     "title_norm": "granite docling v2 compact visionlanguage models for endtoend document conversion"
   },
-  "d8ce8c8c19209922a2d4b708085e0743f9e19912338ec43e6b25d72f02f429be": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274426+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Evaluating Communicative Success in Machine-Translated Conversation",
-    "title_norm": "evaluating communicative success in machinetranslated conversation"
-  },
   "d8d888a6db4312690dd6e90e8fbf7026e60fedc56d81cc49de87724889e32603": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
     "posted": false,
@@ -104925,14 +103725,6 @@
     "source": "Hacker News AI keyword",
     "title": "Show HN: DiodeBug \u2013 Open-source AI reviewer for PCB schematics",
     "title_norm": "show hn diodebug opensource ai reviewer for pcb schematics"
-  },
-  "d90079e6f79cb76404ef721f72cdb201c9ff6cda2e2a12828b1fada1b0dfc99a": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275369+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: A local SQL workspace for CSVs and databases, for you and your AI agent",
-    "title_norm": "show hn a local sql workspace for csvs and databases for you and your ai agent"
   },
   "d9066cb0bbfd58f4f64a2204fdfc9f1287ae721b36b4e93b41d46b34066e3e0e": {
     "category": "community_signal",
@@ -105150,14 +103942,6 @@
     "title": "Gemini 4 Argon for Robotics",
     "title_norm": "gemini 4 argon for robotics"
   },
-  "d97069bd6b412c9887af6786dc33443e841f89de2e5c7a0f603da7e24d760a9e": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274155+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Stepwise Penalization for Length-Efficient Chain-of-Thought Reasoning",
-    "title_norm": "stepwise penalization for lengthefficient chainofthought reasoning"
-  },
   "d97b87254ff21f8d0ff66a76fa53817641760a6a5cd0e8ac81d092a4f067732a": {
     "category": "research",
     "posted": false,
@@ -105301,14 +104085,6 @@
     "source": "arXiv cs.AI",
     "title": "Self-Improving Agentic Data Generation",
     "title_norm": "selfimproving agentic data generation"
-  },
-  "d9d09969f3cc9180245085a6cda8c1a3f72c4e7686a5e8196d943d97910a765d": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.272888+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Guide as You Go: Experience-Driven Streaming Guidance for Mathematical Reasoning",
-    "title_norm": "guide as you go experiencedriven streaming guidance for mathematical reasoning"
   },
   "d9d12853c3c150aaf587d2e401faea05e5f302ed35bb0974a19579a789de4729": {
     "category": "community_signal",
@@ -106398,14 +105174,6 @@
     "title": "A new generation of futexes",
     "title_norm": "a new generation of futexes"
   },
-  "dbaaab4e0bd6cbe66c3a707e7e7b0ba15d64eb9703106c924ca6f601875713fb": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273963+00:00",
-    "source": "arXiv cs.CL",
-    "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
-    "title_norm": "what survives preregistered testing in multiagent handoffs"
-  },
   "dbab11aa3b84565610db2d87e0fea4d4584adae737bf44859ae0cc625cfb28c6": {
     "category": "research",
     "posted": false,
@@ -107030,14 +105798,6 @@
     "title": "SCALECUA: Scaling Computer Use Agents with Verifiable Task Synthesis and Efficient Online RL",
     "title_norm": "scalecua scaling computer use agents with verifiable task synthesis and efficient online rl"
   },
-  "dd142e18a5417bb455689f9ef87bf15905991ad15e7da1409dde864f58a9233d": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275497+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Ask: Devin AI Replacement?",
-    "title_norm": "ask devin ai replacement"
-  },
   "dd1509c139eb8ef6d7d50aa9e7afbc2f90e8d013866b6d52cbef5219ac361a92": {
     "category": "community_signal",
     "posted": false,
@@ -107525,14 +106285,6 @@
     "source": "arXiv cs.AI",
     "title": "Dual-Mode Low-Rank Learner with Bridge-Prototype Ensemble for Vision-Language Class-Incremental Learning",
     "title_norm": "dualmode lowrank learner with bridgeprototype ensemble for visionlanguage classincremental learning"
-  },
-  "ddfae9a159a41a85c7b3b48227c4bc44364189cefadbe620e520d65e51755ca6": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274185+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Translate or Simplify First: An Analysis of Cross-lingual Text Simplification in English and French",
-    "title_norm": "translate or simplify first an analysis of crosslingual text simplification in english and french"
   },
   "ddfd3dea30ddc89d3cd11ce8e3f72664478142b5cfb49ace7c8e6f859fb9f871": {
     "category": "community_signal",
@@ -108221,14 +106973,6 @@
     "source": "Hacker News Frontpage",
     "title": "BX3D Engine for NES",
     "title_norm": "bx3d engine for nes"
-  },
-  "df93f69ac479446456aefcb7a22d2e92e371495c8a90b9573d21f98f77e12862": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274267+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Beyond Captions: Context-Grounded Reconstruction for Biomedical Multimodal Continued Pretraining",
-    "title_norm": "beyond captions contextgrounded reconstruction for biomedical multimodal continued pretraining"
   },
   "df9c29f7f4188bc2deac8392693540de54a45c987e9d230907ab41e88ee52528": {
     "category": "research",
@@ -109142,14 +107886,6 @@
     "title": "TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making",
     "title_norm": "tradingteam programmatic multiagent orchestration for financial decision making"
   },
-  "e16cb6cd9ce371dffd04be11076c2a2aaeccdd8924ae992df5fcf73c798af02a": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273502+00:00",
-    "source": "arXiv cs.CL",
-    "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
-    "title_norm": "what the judge sees decides what it measures checking training labels with llm judges on verifiable financial qa"
-  },
   "e17d0bf107811c3dfa1ad3364682f92f874e4b119ea1664592eca358d6d263c1": {
     "category": "official_labs",
     "posted": false,
@@ -109574,14 +108310,6 @@
     "title": "Ten advances in mathematics and theoretical computer science",
     "title_norm": "ten advances in mathematics and theoretical computer science"
   },
-  "e29ac7423c7e9b71d0c31073416ab609cb4dd0d939fb5aec06fb5abc28cc4bac": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273091+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Mixture-of-Readers (MoRe): Enabling Scanpath Generation for Different Reader Groups",
-    "title_norm": "mixtureofreaders more enabling scanpath generation for different reader groups"
-  },
   "e29da902c2b9fa7449a4db7d65e07290793e22a20f76506349fe8d5f3c29530e": {
     "category": "research",
     "posted": false,
@@ -109821,14 +108549,6 @@
     "source": "OpenAI News",
     "title": "Tort Report: Abusive reporting activity",
     "title_norm": "tort report abusive reporting activity"
-  },
-  "e2fc242dee6327d3c2e86973c829d395b158d0d7a9c87a765db6eff13f8b5049": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275225+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Filmmakers aim to release Val Kilmer AI-generated performance next year",
-    "title_norm": "filmmakers aim to release val kilmer aigenerated performance next year"
   },
   "e30626bac1ac4cfc9eda1b2d74b2274fc1f67ee489f05d07c234d8a35ea66955": {
     "category": "research",
@@ -113854,14 +112574,6 @@
     "title": "Go 1.28 Release Candidate is released",
     "title_norm": "go 128 release candidate is released"
   },
-  "eb5e61c40a2dd4e8935750cc14cd55645fc546440e920225505709df8dbc0e06": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275278+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Ask HN: What does your current platform for AI and AI agents look like?",
-    "title_norm": "ask hn what does your current platform for ai and ai agents look like"
-  },
   "eb5fb6b97ac124c56a271f33f5af92f5d972186f0484adb4c6e34ec94044111d": {
     "category": "research",
     "posted": false,
@@ -114926,14 +113638,6 @@
     "title": "LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design",
     "title_norm": "llm tool use over mcp toollevel experience and crossserver interoperability in engineering design"
   },
-  "ed7b0bc0ce652f6b48540a4f2e4e31afca8607758ee77bce4ec11e890fcb814d": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273811+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM Generation",
-    "title_norm": "exploratory decoding navigating continuous behavioral spaces for diverse openended llm generation"
-  },
   "ed7c1fff45e900b3927c34151f066013973e5cdb118ca1c338ae3555e6996e1d": {
     "category": "unofficial_lab_mirrors_VERIFY_FIRST",
     "posted": false,
@@ -115405,14 +114109,6 @@
     "source": "Hacker News AI keyword",
     "title": "Local-first search across your workspace, built for humans and AI agents",
     "title_norm": "localfirst search across your workspace built for humans and ai agents"
-  },
-  "ee69605ec519c72fd253f20677ebaa4bd76f2a6e7daf2cdc97b7477be5638573": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275034+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Absent from the Brain or Absent from the Recording? How Neural Sampling and Noise Shape Reverse Predictivity",
-    "title_norm": "absent from the brain or absent from the recording how neural sampling and noise shape reverse predictivity"
   },
   "ee6fa3592778491e5f844786ede150a237042c9456075cbb348cc5e9c37a72dc": {
     "category": "research",
@@ -116118,14 +114814,6 @@
     "title": "Nations build new spy agencies for era of gray-zone attacks and AI upheaval",
     "title_norm": "nations build new spy agencies for era of grayzone attacks and ai upheaval"
   },
-  "efbdd0a247ebd3059d67f48d4108598265fa4f755a7d1695be6aad8f0f715d10": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273695+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Beyond Decodability: Visual-JEV for Auditing Frozen Multimodal Decisions",
-    "title_norm": "beyond decodability visualjev for auditing frozen multimodal decisions"
-  },
   "efce84e13d5282f8e441ee7e30441af17fbbba0550dbb92f487546a9ee8d0aa9": {
     "category": "research",
     "posted": false,
@@ -116758,14 +115446,6 @@
     "title": "Scaling Semantic Search Systems with Pinecone and Cohere",
     "title_norm": "scaling semantic search systems with pinecone and cohere"
   },
-  "f133902b778c74ee935a50c0b59a4d042a782c658931ad5261d254de9f326a40": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274103+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Where Knowledge Collides: A Mechanistic Study of Intra-Memory Knowledge Conflict in Language Models",
-    "title_norm": "where knowledge collides a mechanistic study of intramemory knowledge conflict in language models"
-  },
   "f135d089e9c850991431f40f7512cffbba79f672e426525f511ed82b521a532f": {
     "category": "research",
     "posted": false,
@@ -116917,14 +115597,6 @@
     "source": "Hacker News AI keyword",
     "title": "Show HN: RedactLatch \u2013 Local, zero-network secret redactor for AI chats",
     "title_norm": "show hn redactlatch local zeronetwork secret redactor for ai chats"
-  },
-  "f1a1ed03e178777c31f90d532010c5f0d1ce6ef059f8acabec495bd0e46bc425": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274202+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Learn Less, Evolve More: Data Selection for Self-Improving LLM Agents",
-    "title_norm": "learn less evolve more data selection for selfimproving llm agents"
   },
   "f1a701c72a8c1fe7ebcdb271a464d7a6e492aeb6b2668fe3da37d6d1974ebb13": {
     "category": "community_signal",
@@ -117390,14 +116062,6 @@
     "title": "Ask HN: How much do you review AI code?",
     "title_norm": "ask hn how much do you review ai code"
   },
-  "f287e78a8917a47caf041014b8c097faa81a2a5fb3280211dfdf1a61c89b0c8f": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273881+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Early Depression Detection from Social Media Hierarchical Post-Reply Threads via Longitudinal Conversational Graph Learning",
-    "title_norm": "early depression detection from social media hierarchical postreply threads via longitudinal conversational graph learning"
-  },
   "f29079f41e0abca923168af372f38296a52d5a98514a4d7640273aa1a19e29f9": {
     "category": "community_signal",
     "posted": false,
@@ -117853,14 +116517,6 @@
     "source": "Hacker News AI keyword",
     "title": "Benchmarking AI pentesting: ARTEX vs. a 450-line Python script",
     "title_norm": "benchmarking ai pentesting artex vs a 450line python script"
-  },
-  "f370deeea5786a962df837d187f5397144997bd91a144f77dc9eb7239589dd4f": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.274441+00:00",
-    "source": "arXiv cs.CL",
-    "title": "InfiMed2: Medical MLLMs from Heterogeneous Evidence and Stability-Aware Explanatory Supervision",
-    "title_norm": "infimed2 medical mllms from heterogeneous evidence and stabilityaware explanatory supervision"
   },
   "f374f4b3cc7ab3856f35f7c55ac0d05a7d84a1a9de55f562188323ccef2c8d1d": {
     "category": "community_signal",
@@ -118518,14 +117174,6 @@
     "title": "CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting",
     "title_norm": "coresplat coverageaware scaffold refinement for feedforward 3d gaussian splatting"
   },
-  "f4e46e761ca9ec6b88b486b5035af17634515dd3c1352dbc95d2a01e584729a7": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273741+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Looking Is Not Grounding: Better-Localized Attention Does Not Ensure Grounded VLM Behavior",
-    "title_norm": "looking is not grounding betterlocalized attention does not ensure grounded vlm behavior"
-  },
   "f4ef3bb1fddf0a0aceaa01a7e9b09dd91110d1555ebf8dad7872d3038c70679f": {
     "category": "research",
     "posted": false,
@@ -118589,14 +117237,6 @@
     "source": "OpenAI News",
     "title": "Best practices for deploying language models",
     "title_norm": "best practices for deploying language models"
-  },
-  "f5190f4f942200d546d0c6ee1c6083b60c3bc8adc34720d2e8cae53fb353eddf": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273215+00:00",
-    "source": "arXiv cs.CL",
-    "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
-    "title_norm": "lean lightweight evidence extraction for advanced context compression through goalaligned training"
   },
   "f520e138a2f9dc0ac856ce7f4de3e94de5123d2eb2e2529edfc0b0be541af53a": {
     "category": "community_signal",
@@ -119981,14 +118621,6 @@
     "source": "arXiv cs.AI",
     "title": "Online Generative Hyper-Heuristics for Non-Stationary Perturbative Search Using Large Language Models",
     "title_norm": "online generative hyperheuristics for nonstationary perturbative search using large language models"
-  },
-  "f80f07ed81b97dc5721e6e24dcf8f7b5708be2b2bffebfbb0d76e43d921ffdf7": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273378+00:00",
-    "source": "arXiv cs.CL",
-    "title": "OOM@GermEval Shared Task 2026: Classical ML, ModernGBERT, and Few-Shot LLMs for German Offensive Language Detection",
-    "title_norm": "oomgermeval shared task 2026 classical ml moderngbert and fewshot llms for german offensive language detection"
   },
   "f81d18a7922992c434ed6501313fc5851e94cb7df75051dcca1f0aeba15d46b3": {
     "category": "research",
@@ -121670,14 +120302,6 @@
     "title": "Operations on concepts and their readers, Part 1: Compressing a representation or cutting its reader",
     "title_norm": "operations on concepts and their readers part 1 compressing a representation or cutting its reader"
   },
-  "fbf54e4c4322dce42c3d4e5b3fe1c42fa8458dc265ccb5025ed39d5d612a1801": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273452+00:00",
-    "source": "arXiv cs.CL",
-    "title": "AutoRankCS: Automatic Ranking of Clustering Systems through LLM Judges",
-    "title_norm": "autorankcs automatic ranking of clustering systems through llm judges"
-  },
   "fbf6cda44a5e642c4277da57399071896df3a780cd3fbbddb7160fba142f98ad": {
     "category": "research",
     "posted": false,
@@ -121885,14 +120509,6 @@
     "source": "arXiv cs.AI",
     "title": "AgenticRag-R1: Agentic Reinforcement Learning with Stack Memory for Multi-Step Reasoning, Retrieval and Memorizing",
     "title_norm": "agenticragr1 agentic reinforcement learning with stack memory for multistep reasoning retrieval and memorizing"
-  },
-  "fc73ee6e9443b42c30f33fc12e4567359704a5c4299db8eae88319f033fa1228": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273933+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Sequential Stopping Rules for LLM Reasoning",
-    "title_norm": "sequential stopping rules for llm reasoning"
   },
   "fc839c7feb52200ad5a40cb215e603419542d328c75bbb94b629548941870671": {
     "category": "community_signal",
@@ -122534,14 +121150,6 @@
     "title": "After AI backlash, a funder returned to human reviewers with different results",
     "title_norm": "after ai backlash a funder returned to human reviewers with different results"
   },
-  "fdd6683160f0df02494beb2bf6be2e31da683d388d50b63a3bd0e9759a2ebd57": {
-    "category": "community_signal",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.275480+00:00",
-    "source": "Hacker News AI keyword",
-    "title": "Show HN: Akshauhini \u2013 Watch your AI agents work and see why they fail",
-    "title_norm": "show hn akshauhini watch your ai agents work and see why they fail"
-  },
   "fdd82a386fc80cc6e911639a111fdf978d287defc8a186bf81575256d2b6b68d": {
     "category": "research",
     "posted": false,
@@ -122637,14 +121245,6 @@
     "source": "Hacker News AI keyword",
     "title": "Bitcoin drops to 2 year low after NSA warns AI discoveries threaten cryptography",
     "title_norm": "bitcoin drops to 2 year low after nsa warns ai discoveries threaten cryptography"
-  },
-  "fe15764316c03dc540815035eb30b21e05bd111ae1d1e2817b93ce23ac5fedad": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273947+00:00",
-    "source": "arXiv cs.CL",
-    "title": "StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL",
-    "title_norm": "stratedit curing overthinking via 03 weight edits without rl"
   },
   "fe1652f155793c0ca17285a396f1acd287380da5352e15fc301a5a811e76de25": {
     "category": "official_labs",
@@ -123437,14 +122037,6 @@
     "source": "Hacker News AI keyword",
     "title": "Show HN: Burn Check \u2013 estimate what your AI agents and routines cost, in-browser",
     "title_norm": "show hn burn check estimate what your ai agents and routines cost inbrowser"
-  },
-  "ffad3591c753550267db5de4da2559464d35de6fb45246de93135ca62612907d": {
-    "category": "research",
-    "posted": false,
-    "seen_at": "2026-12-03T07:24:04.273397+00:00",
-    "source": "arXiv cs.CL",
-    "title": "Pessimistic Process Supervision for Medical Reasoning",
-    "title_norm": "pessimistic process supervision for medical reasoning"
   },
   "ffaf99a31e543863942ac23cb29e2feb4dd1b132106217bef4dd9c259fffec91": {
     "category": "community_signal",
